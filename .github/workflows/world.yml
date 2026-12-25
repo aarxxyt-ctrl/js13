@@ -1,0 +1,57 @@
+name: Local news and translations
+on:
+  schedule:
+    - cron: '26 */2 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['local.py', 'translate.py', 'feeds.json', 'ui.json', 'ui_fix.json', 'news.json', '.github/workflows/world.yml']
+permissions:
+  contents: write
+concurrency:
+  group: world
+  cancel-in-progress: false
+jobs:
+  world:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q ctranslate2 sentencepiece huggingface_hub
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/model
+          key: madlad-3b-ct2-int8
+      - name: Get the translation model
+        run: |
+          [ -f /tmp/model/model.bin ] || python3 - <<'P'
+          from huggingface_hub import snapshot_download
+          for r in ('santhosh/madlad400-3b-ct2', 'Nextcloud-AI/madlad400-3b-mt-ct2-int8_float32'):
+              try:
+                  snapshot_download(r, local_dir='/tmp/model', allow_patterns=['*.bin', '*.json', '*.txt', '*.model']); print('got', r); break
+              except Exception as e: print(r, type(e).__name__, str(e)[:200])
+          P
+          ls -la /tmp/model
+      - name: Read local outlets
+        run: |
+          mkdir -p /tmp/old /tmp/w
+          git fetch --depth 1 origin world && git archive FETCH_HEAD | tar x -C /tmp/old || true
+          git fetch --depth 1 origin live && git show FETCH_HEAD:live.json > /tmp/old/live.json || true
+          python3 local.py /tmp/w
+      - name: Save local news
+        run: |
+          cat > /tmp/save.sh <<'S'
+          rm -rf /tmp/s && mkdir /tmp/s && cp -r /tmp/w/. /tmp/s/ && cd /tmp/s && git init -q -b world
+          git config user.name "JS13 checker"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "Local news and translations"
+          git push -qf "https://x-access-token:$TOKEN@github.com/$REPO.git" world
+          S
+          mkdir -p /tmp/w/i18n && cp /tmp/old/i18n/*.json /tmp/w/i18n/ 2>/dev/null || true
+          bash /tmp/save.sh
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+      - name: Translate
+        run: python3 translate.py /tmp/old /tmp/w /tmp/model 2700 && bash /tmp/save.sh
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
