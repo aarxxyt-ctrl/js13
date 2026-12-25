@@ -1,10 +1,10 @@
-name: Local news and translations
+name: Local news
 on:
   schedule:
-    - cron: '34 1-23/2 * * *'
+    - cron: '38 */2 * * *'
   workflow_dispatch:
   push:
-    paths: ['local.py', 'translate.py', 'feeds.json', 'ui.json', 'ui_fix.json', 'news.json', '.github/workflows/world.yml']
+    paths: ['local.py', 'translate.py', 'feeds.json', 'ui.json', 'ui_fix.json', 'news.json', '.github/workflows/local-news.yml']
 permissions:
   contents: write
 concurrency:
