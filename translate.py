@@ -1,5 +1,5 @@
 """Free machine translation on GitHub's computers with MADLAD-400 3B (Apache 2.0). Keeps earlier results, only translates what is new."""
-import json, os, re, sys, time
+import json, os, re, subprocess, sys, time
 LANG = 'es fr de pt it nl pl uk ru tr ar fa he hi ur bn zh ja ko vi id th'.split()
 def load(p, d):
     try: return json.load(open(p))
@@ -40,19 +40,24 @@ def main(old, out, model, budget):
         for o in d['out']: loc += [x['t'] for x in o['i'][:4]]
     keep = {l: set(ui) | set(a) | set(b) for l in LANG}; keep['en'] = set(loc)
     done = 0
+    last = [time.time()]
+    def dump():
+        os.makedirs(out + '/i18n', exist_ok=True)
+        for l, d in st.items():
+            d = {k: v for k, v in d.items() if k in keep[l]}; d.update(fix.get(l, {}))
+            json.dump(d, open(f'{out}/i18n/{l}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     def batch(l, src):
         nonlocal done
         src = [s for s in dict.fromkeys(src) if s not in st[l]]
         for i in range(0, len(src), 48):
             if time.time() - T0 > budget: return
             for s, t in zip(src[i:i+48], run(l, src[i:i+48])): st[l][s] = t; done += 1
+        print(l, len(src), round(time.time() - T0), 's', flush=True)
+        if time.time() - last[0] > 300: dump(); subprocess.run(['bash', '/tmp/save.sh']); last[0] = time.time()
     for l in LANG:
         batch(l, a if l == 'es' else ui + a)
     batch('en', loc)
     for l in LANG: batch(l, b)
-    os.makedirs(out + '/i18n', exist_ok=True)
-    for l, d in st.items():
-        d = {k: v for k, v in d.items() if k in keep[l]}; d.update(fix.get(l, {}))
-        json.dump(d, open(f'{out}/i18n/{l}.json', 'w'), ensure_ascii=False, separators=(',', ':')); print(l, len(d), 'rejected', sum(v is None for v in d.values()))
+    dump(); print({l: [sum(v is None for v in d.values()), len(d)] for l, d in st.items()})
     print('translated', done, 'in', round(time.time() - T0), 's'); print({l: list(st[l].items())[3] for l in ('fr', 'ar', 'zh', 'uk') if len(st[l]) > 3})
 if __name__ == '__main__': main(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]))

@@ -1,1 +1,107 @@
-{}
+{
+"fr": {
+"Left": "Gauche",
+"Center": "Centre",
+"Right": "Droite"
+},
+"de": {
+"Left": "Links",
+"Center": "Mitte",
+"Right": "Rechts"
+},
+"pt": {
+"Left": "Esquerda",
+"Center": "Centro",
+"Right": "Direita"
+},
+"it": {
+"Left": "Sinistra",
+"Center": "Centro",
+"Right": "Destra"
+},
+"nl": {
+"Left": "Links",
+"Center": "Midden",
+"Right": "Rechts"
+},
+"pl": {
+"Left": "Lewica",
+"Center": "Centrum",
+"Right": "Prawica"
+},
+"uk": {
+"Left": "Ліві",
+"Center": "Центр",
+"Right": "Праві"
+},
+"ru": {
+"Left": "Левые",
+"Center": "Центр",
+"Right": "Правые"
+},
+"tr": {
+"Left": "Sol",
+"Center": "Merkez",
+"Right": "Sağ"
+},
+"ar": {
+"Left": "اليسار",
+"Center": "الوسط",
+"Right": "اليمين"
+},
+"fa": {
+"Left": "چپ",
+"Center": "میانه",
+"Right": "راست"
+},
+"he": {
+"Left": "שמאל",
+"Center": "מרכז",
+"Right": "ימין"
+},
+"hi": {
+"Left": "वामपंथ",
+"Center": "मध्यमार्ग",
+"Right": "दक्षिणपंथ"
+},
+"ur": {
+"Left": "بائیں بازو",
+"Center": "اعتدال پسند",
+"Right": "دائیں بازو"
+},
+"bn": {
+"Left": "বামপন্থী",
+"Center": "মধ্যপন্থী",
+"Right": "ডানপন্থী"
+},
+"zh": {
+"Left": "左派",
+"Center": "中间派",
+"Right": "右派"
+},
+"ja": {
+"Left": "左派",
+"Center": "中道",
+"Right": "右派"
+},
+"ko": {
+"Left": "진보",
+"Center": "중도",
+"Right": "보수"
+},
+"vi": {
+"Left": "Cánh tả",
+"Center": "Trung dung",
+"Right": "Cánh hữu"
+},
+"id": {
+"Left": "Kiri",
+"Center": "Tengah",
+"Right": "Kanan"
+},
+"th": {
+"Left": "ฝ่ายซ้าย",
+"Center": "สายกลาง",
+"Right": "ฝ่ายขวา"
+}
+}
