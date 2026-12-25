@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:56:15-05:00",
+ "updated": "2026-12-25T07:20:43-05:00",
  "photos": {
   "cuba": [
    "Eastern Cuba from space, Dec 24, 2026",
@@ -46,15 +46,15 @@
   {
    "id": "cuba",
    "photo": "cuba",
-   "h": "Trump says a Cuba decision is weeks away",
-   "p": "In a Christmas Eve call with NBC News, the president said he will work out over the next few weeks whether military action against Cuba is needed. US forces are training off the island’s east coast, and Havana says it is ready to defend itself.",
+   "h": "Trump warns Cuba’s leaders as a decision nears",
+   "p": "Trump said on Christmas Eve that Cuba’s leaders will not be around too long if they don’t behave. He had said he will work out over the next few weeks whether military action is needed. Cuba’s UN ambassador says the country is ready to face any threat.",
    "agree": "No order has been given. The Pentagon is studying options.",
    "left": [
-    "Doubts the reassurances and gives space to Cuba’s own response.",
+    "HuffPost highlights a former defense secretary’s warning against military action. CBS gives space to Cuba’s response.",
     [
      [
-      "MS NOW",
-      "https://www.ms.now/rachel-maddow-show/maddowblog/cuba-trump-military-strikes-training-exercises-congress"
+      "HuffPost",
+      "https://www.huffpost.com/entry/former-defense-secretary-cuba-military-trump_n_6b2c71d1e4b03813b7a655b1"
      ],
      [
       "CBS News",
@@ -63,28 +63,28 @@
     ]
    ],
    "center": [
-    "Sticks to what the Pentagon is planning and who in Congress objects.",
+    "The Hill and NewsNation both lead with Trump’s warning in his own words.",
     [
      [
       "The Hill",
-      "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
+      "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/"
      ],
      [
       "NewsNation",
-      "https://www.newsnationnow.com/politics/trump-cuba-military-action-report/"
+      "https://www.newsnationnow.com/politics/trump-cuba-not-going-to-be-around-too-long/"
      ]
     ]
    ],
    "right": [
-    "Fox leads with Trump calling Cuba a failed nation. Newsmax reports Republicans warning it could hurt Vance in 2028.",
+    "Newsmax features a guest who says a deal requires regime change, and also reports Republican fears that a war could hurt Vance in 2028.",
     [
      [
-      "Fox News",
-      "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+      "Newsmax",
+      "https://www.newsmax.com/politics/brent-sadler-donald-trump-cuba/2026/12/24/id/1280690"
      ],
      [
       "Newsmax",
-      "https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673/"
+      "https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673"
      ]
     ]
    ],
@@ -104,21 +104,21 @@
     "Newsmax"
    ],
    "es": {
-    "h": "Trump dice que decidirá sobre Cuba en unas semanas",
-    "p": "En una llamada con NBC News en Nochebuena, el presidente dijo que en las próximas semanas verá si hace falta una acción militar contra Cuba. Fuerzas de EE. UU. entrenan frente a la costa este de la isla, y La Habana dice que está lista para defenderse.",
+    "h": "Trump advierte a los líderes de Cuba mientras se acerca una decisión",
+    "p": "Trump dijo en Nochebuena que los líderes de Cuba no van a durar mucho si no se portan bien. Antes dijo que en las próximas semanas verá si hace falta una acción militar. El embajador de Cuba ante la ONU dice que el país está listo para enfrentar cualquier amenaza.",
     "agree": "No se ha dado ninguna orden. El Pentágono estudia opciones.",
-    "left": "Duda de los mensajes de calma y da espacio a la respuesta de Cuba.",
-    "center": "Se centra en lo que planea el Pentágono y en quién se opone en el Congreso.",
-    "right": "Fox abre con Trump llamando a Cuba una nación fallida. Newsmax informa que republicanos advierten que podría perjudicar a Vance en 2028.",
+    "left": "HuffPost destaca la advertencia de un exsecretario de Defensa contra una acción militar. CBS da espacio a la respuesta de Cuba.",
+    "center": "The Hill y NewsNation abren con la advertencia de Trump, en sus propias palabras.",
+    "right": "Newsmax da voz a un invitado que dice que un acuerdo exige un cambio de régimen, y también informa que republicanos temen que una guerra perjudique a Vance en 2028.",
     "place": "Cuba"
    }
   },
   {
    "id": "truce",
    "photo": "kyiv",
-   "h": "Ukraine truce holds, but no deal to extend it",
-   "p": "The 48-hour Christmas ceasefire is mostly holding and runs out tonight. Ukraine’s president wants it kept going through the holidays, but the Kremlin has not agreed. Officials on both sides say attacks near the front line killed civilians.",
-   "agree": "Both sides claim violations, but no major long-range strikes have been reported.",
+   "h": "Ukraine truce ends tonight with no deal to extend it",
+   "p": "The 48-hour Christmas ceasefire is mostly holding and runs out tonight. Volodymyr Zelenskyy and European leaders want it to continue, but Vladimir Putin says Moscow has had no requests beyond the three short truces already agreed. Ukrainian officials say two people were killed in the Donetsk region on Thursday.",
+   "agree": "Both sides report violations, but Putin and Zelenskyy both describe the truce as largely holding.",
    "left": [
     "NBC says the truce is holding but an extension looks hard to get.",
     [
@@ -159,13 +159,12 @@
     "NBC News",
     "CBS News",
     "Euronews",
-    "Fox News",
     "Daily Caller"
    ],
    "es": {
-    "h": "La tregua en Ucrania aguanta, pero no hay acuerdo para extenderla",
-    "p": "El alto el fuego navideño de 48 horas se mantiene en su mayor parte y termina esta noche. El presidente de Ucrania quiere que siga durante las fiestas, pero el Kremlin no ha aceptado. Autoridades de ambos lados dicen que ataques cerca del frente mataron a civiles.",
-    "agree": "Ambos lados denuncian violaciones, pero no se han reportado grandes ataques de largo alcance.",
+    "h": "La tregua en Ucrania termina esta noche sin acuerdo para extenderla",
+    "p": "El alto el fuego navideño de 48 horas se mantiene en su mayor parte y termina esta noche. Volodímir Zelenski y líderes europeos quieren que continúe, pero Vladímir Putin dice que Moscú no ha recibido otras peticiones aparte de las tres treguas cortas acordadas. Autoridades ucranianas dicen que dos personas murieron en la región de Donetsk el jueves.",
+    "agree": "Ambos lados denuncian violaciones, pero tanto Putin como Zelenski dicen que la tregua se cumple en gran parte.",
     "left": "NBC dice que la tregua aguanta, pero que será difícil extenderla.",
     "center": "Euronews llama frágil a la tregua y pone las acusaciones junto a la afirmación de Putin de que se cumple.",
     "right": "The Daily Caller destaca lo rápido que empezaron las violaciones y dice que la tregua se desmoronó en horas.",
@@ -175,20 +174,12 @@
   {
    "id": "hormuz",
    "photo": "hormuz",
-   "h": "US disputes Iran’s claim that tankers hit mines",
-   "p": "Iran says two more oil tankers caught fire today after hitting mines near the Strait of Hormuz, on top of several others since Thursday. US Treasury Secretary Scott Bessent says Iran is lying. The reports have not been independently confirmed.",
-   "agree": "Shipping in the Gulf is getting more dangerous. How many ships were hit is disputed.",
-   "left": [
-    "Points to a war at a stalemate, with no clear plan to end it.",
-    [
-     [
-      "MS NOW",
-      "https://www.ms.now/news/israel-prime-minister-old-ally-first-ever-meeting-trump"
-     ]
-    ]
-   ],
+   "h": "Ships hit near Hormuz: Iran blames mines, US says it is lying",
+   "p": "Iran’s navy says 12 ships have struck mines east of the Strait of Hormuz in two days. US Treasury Secretary Scott Bessent says Iran is lying, and an AFP analysis points to drones and missiles instead. India’s shipping minister says a projectile hit a Nicaragua-flagged tanker off Oman, and two Indian sailors are missing.",
+   "agree": "Ships in the area are in danger. The cause and the number of hits are disputed.",
+   "left": null,
    "center": [
-    "Covers Iran’s statement and calls from world leaders to stop.",
+    "Euronews reports Iran’s mine claims. UPI highlights Macron condemning “hostile actions” in a call with Iran’s president.",
     [
      [
       "Euronews",
@@ -201,7 +192,7 @@
     ]
    ],
    "right": [
-    "Leads with Trump’s warning to Tehran.",
+    "Fox leads with Trump’s warning that Tehran had better behave.",
     [
      [
       "Fox News",
@@ -215,19 +206,17 @@
    ],
    "place": "Strait of Hormuz",
    "cov": [
-    "MS NOW",
     "Euronews",
     "UPI",
-    "Fox News",
-    "Daily Caller"
+    "Fox News"
    ],
    "es": {
-    "h": "EE. UU. rechaza la versión de Irán sobre petroleros y minas",
-    "p": "Irán dice que otros dos petroleros se incendiaron hoy tras chocar con minas cerca del estrecho de Ormuz, además de varios más desde el jueves. Scott Bessent, secretario del Tesoro de EE. UU., dice que Irán miente. Los reportes no se han confirmado de forma independiente.",
-    "agree": "Navegar por el Golfo es cada vez más peligroso. Se discute cuántos barcos fueron alcanzados.",
-    "left": "Habla de una guerra estancada, sin un plan claro para terminarla.",
-    "center": "Cubre el comunicado de Irán y los llamados de líderes mundiales a parar.",
-    "right": "Abre con la advertencia de Trump a Teherán.",
+    "h": "Ataques a barcos cerca de Ormuz: Irán culpa a minas y EE. UU. dice que miente",
+    "p": "La marina de Irán dice que 12 barcos chocaron con minas al este del estrecho de Ormuz en dos días. Scott Bessent, secretario del Tesoro de EE. UU., dice que Irán miente, y un análisis de AFP apunta a drones y misiles. El ministro de Navegación de India dice que un proyectil alcanzó a un petrolero con bandera de Nicaragua frente a Omán y que dos marineros indios están desaparecidos.",
+    "agree": "Los barcos en la zona corren peligro. La causa y el número de ataques están en disputa.",
+    "left": null,
+    "center": "Euronews informa de lo que afirma Irán sobre las minas. UPI destaca que Macron condenó “acciones hostiles” en una llamada con el presidente de Irán.",
+    "right": "Fox abre con la advertencia de Trump de que Teherán debe portarse mejor.",
     "place": "Estrecho de Ormuz"
    }
   },
@@ -238,29 +227,37 @@
    "p": "The president says he will approve a bill tightening China’s access to advanced American AI chips, despite his concerns about it. The news came a day after Washington and Beijing extended their trade truce by six months.",
    "agree": "He plans to sign it, even though he has reservations.",
    "left": [
-    "HuffPost’s headline stresses that he is approving the limits despite his own concerns.",
+    "MS NOW and NBC stress that he won’t veto it, and NBC notes his reservations.",
     [
      [
-      "HuffPost",
-      "https://www.huffpost.com/"
+      "MS NOW",
+      "https://www.ms.now/news/trump-ai-chip-export-bill-veto"
+     ],
+     [
+      "NBC News",
+      "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
      ]
     ]
    ],
    "center": [
-    "Reports the signing and the likely reaction from Beijing.",
+    "The Hill notes Trump’s claim that the “details” are up to him. UPI reports the plan to sign.",
     [
      [
+      "The Hill",
+      "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+     ],
+     [
       "UPI",
-      "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+      "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013/"
      ]
     ]
    ],
    "right": [
-    "The Daily Caller looks at a report that Nvidia chips turned up in Iranian drones.",
+    "Before the announcement, the Daily Caller stressed that Trump was noncommittal on a bill Congress passed unanimously.",
     [
      [
       "Daily Caller",
-      "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/"
+      "https://dailycaller.com/2026/12/23/trump-noncommittal-signing-ai-chip-export-bill-passed-unanimously-congress"
      ]
     ]
    ],
@@ -270,21 +267,20 @@
    ],
    "place": "China",
    "cov": [
-    "HuffPost",
+    "MS NOW",
     "NBC News",
+    "CBS News",
     "UPI",
     "The Hill",
-    "Fox News",
-    "Newsmax",
     "Daily Caller"
    ],
    "es": {
     "h": "Trump firmará los límites de chips a China que no le gustan",
     "p": "El presidente dice que aprobará una ley que limita el acceso de China a chips avanzados de IA, pese a sus dudas. La noticia llegó un día después de que Washington y Pekín extendieran seis meses su tregua comercial.",
     "agree": "Piensa firmarla, aunque tiene reservas.",
-    "left": "El titular de HuffPost destaca que aprueba los límites a pesar de sus propias dudas.",
-    "center": "Informa sobre la firma y la posible reacción de Pekín.",
-    "right": "The Daily Caller se fija en un reporte sobre chips de Nvidia hallados en drones iraníes.",
+    "left": "MS NOW y NBC destacan que no la vetará, y NBC menciona sus reservas.",
+    "center": "The Hill señala que Trump dice que los “detalles” dependen de él. UPI informa sobre el plan de firmarla.",
+    "right": "Antes del anuncio, The Daily Caller destacó que Trump no se comprometía a firmar una ley aprobada por unanimidad en el Congreso.",
     "place": "China"
    }
   },
@@ -301,10 +297,6 @@
      [
       "Euronews",
       "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
-     ],
-     [
-      "UPI",
-      "https://www.upi.com/Top_News/World-News/"
      ]
     ]
    ],
@@ -315,8 +307,7 @@
    ],
    "place": "Pakistan",
    "cov": [
-    "Euronews",
-    "UPI"
+    "Euronews"
    ],
    "es": {
     "h": "Un atacante suicida mata al menos a 27 personas en un funeral en Pakistán",
@@ -610,10 +601,10 @@
  "spots": [
   {
    "s": "left",
-   "n": "MS NOW",
-   "t": "The Justice Department subpoenaed a KKK lawyer over a civil rights group",
-   "es": "El Departamento de Justicia citó a un abogado del KKK por un grupo de derechos civiles",
-   "u": "https://www.ms.now/opinion/justice-department-splc-kkk-lawyer"
+   "n": "NBC News",
+   "t": "NBC reports rising Gaza deaths under Israel’s new government as the UN warns of dire winter conditions",
+   "es": "NBC informa de más muertes en Gaza con el nuevo gobierno israelí mientras la ONU advierte de un invierno muy duro",
+   "u": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267"
   },
   {
    "s": "center",

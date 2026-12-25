@@ -1,0 +1,654 @@
+{
+ "updated": "2026-12-25T07:20:43-05:00",
+ "photos": {
+  "cuba": [
+   "Eastern Cuba from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "hormuz": [
+   "Strait of Hormuz from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "taiwan": [
+   "Taiwan at night, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "china": [
+   "City lights of northern China, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "khyber": [
+   "Khyber region, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "gulf": [
+   "Eastern Saudi Arabia and Qatar, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "turkey": [
+   "Western Turkey at night, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "kyiv": [
+   "Red Cross office in Kyiv after a strike, Dec 23, 2026",
+   "State Emergency Service of Ukraine, CC BY 4.0",
+   "2026-12-23"
+  ]
+ },
+ "blend": [
+  {
+   "id": "cuba",
+   "photo": "cuba",
+   "h": "Trump warns Cuba’s leaders as a decision nears",
+   "p": "Trump said on Christmas Eve that Cuba’s leaders will not be around too long if they don’t behave. He had said he will work out over the next few weeks whether military action is needed. Cuba’s UN ambassador says the country is ready to face any threat.",
+   "agree": "No order has been given. The Pentagon is studying options.",
+   "left": [
+    "HuffPost highlights a former defense secretary’s warning against military action. CBS gives space to Cuba’s response.",
+    [
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/former-defense-secretary-cuba-military-trump_n_6b2c71d1e4b03813b7a655b1"
+     ],
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/"
+     ]
+    ]
+   ],
+   "center": [
+    "The Hill and NewsNation both lead with Trump’s warning in his own words.",
+    [
+     [
+      "The Hill",
+      "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/"
+     ],
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/politics/trump-cuba-not-going-to-be-around-too-long/"
+     ]
+    ]
+   ],
+   "right": [
+    "Newsmax features a guest who says a deal requires regime change, and also reports Republican fears that a war could hurt Vance in 2028.",
+    [
+     [
+      "Newsmax",
+      "https://www.newsmax.com/politics/brent-sadler-donald-trump-cuba/2026/12/24/id/1280690"
+     ],
+     [
+      "Newsmax",
+      "https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673"
+     ]
+    ]
+   ],
+   "at": [
+    -77.5,
+    21.2
+   ],
+   "place": "Cuba",
+   "cov": [
+    "MS NOW",
+    "HuffPost",
+    "NBC News",
+    "CBS News",
+    "The Hill",
+    "NewsNation",
+    "Fox News",
+    "Newsmax"
+   ],
+   "es": {
+    "h": "Trump advierte a los líderes de Cuba mientras se acerca una decisión",
+    "p": "Trump dijo en Nochebuena que los líderes de Cuba no van a durar mucho si no se portan bien. Antes dijo que en las próximas semanas verá si hace falta una acción militar. El embajador de Cuba ante la ONU dice que el país está listo para enfrentar cualquier amenaza.",
+    "agree": "No se ha dado ninguna orden. El Pentágono estudia opciones.",
+    "left": "HuffPost destaca la advertencia de un exsecretario de Defensa contra una acción militar. CBS da espacio a la respuesta de Cuba.",
+    "center": "The Hill y NewsNation abren con la advertencia de Trump, en sus propias palabras.",
+    "right": "Newsmax da voz a un invitado que dice que un acuerdo exige un cambio de régimen, y también informa que republicanos temen que una guerra perjudique a Vance en 2028.",
+    "place": "Cuba"
+   }
+  },
+  {
+   "id": "truce",
+   "photo": "kyiv",
+   "h": "Ukraine truce ends tonight with no deal to extend it",
+   "p": "The 48-hour Christmas ceasefire is mostly holding and runs out tonight. Volodymyr Zelenskyy and European leaders want it to continue, but Vladimir Putin says Moscow has had no requests beyond the three short truces already agreed. Ukrainian officials say two people were killed in the Donetsk region on Thursday.",
+   "agree": "Both sides report violations, but Putin and Zelenskyy both describe the truce as largely holding.",
+   "left": [
+    "NBC says the truce is holding but an extension looks hard to get.",
+    [
+     [
+      "NBC News",
+      "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+     ],
+     [
+      "CBS News",
+      "https://cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia"
+     ]
+    ]
+   ],
+   "center": [
+    "Euronews calls the truce fragile and sets the accusations next to Putin’s claim that it holds.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     ]
+    ]
+   ],
+   "right": [
+    "The Daily Caller stresses how fast the violations began, saying the truce crumbled within hours.",
+    [
+     [
+      "Daily Caller",
+      "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump"
+     ]
+    ]
+   ],
+   "at": [
+    32,
+    48.8
+   ],
+   "place": "Ukraine",
+   "cov": [
+    "NBC News",
+    "CBS News",
+    "Euronews",
+    "Daily Caller"
+   ],
+   "es": {
+    "h": "La tregua en Ucrania termina esta noche sin acuerdo para extenderla",
+    "p": "El alto el fuego navideño de 48 horas se mantiene en su mayor parte y termina esta noche. Volodímir Zelenski y líderes europeos quieren que continúe, pero Vladímir Putin dice que Moscú no ha recibido otras peticiones aparte de las tres treguas cortas acordadas. Autoridades ucranianas dicen que dos personas murieron en la región de Donetsk el jueves.",
+    "agree": "Ambos lados denuncian violaciones, pero tanto Putin como Zelenski dicen que la tregua se cumple en gran parte.",
+    "left": "NBC dice que la tregua aguanta, pero que será difícil extenderla.",
+    "center": "Euronews llama frágil a la tregua y pone las acusaciones junto a la afirmación de Putin de que se cumple.",
+    "right": "The Daily Caller destaca lo rápido que empezaron las violaciones y dice que la tregua se desmoronó en horas.",
+    "place": "Ucrania"
+   }
+  },
+  {
+   "id": "hormuz",
+   "photo": "hormuz",
+   "h": "Ships hit near Hormuz: Iran blames mines, US says it is lying",
+   "p": "Iran’s navy says 12 ships have struck mines east of the Strait of Hormuz in two days. US Treasury Secretary Scott Bessent says Iran is lying, and an AFP analysis points to drones and missiles instead. India’s shipping minister says a projectile hit a Nicaragua-flagged tanker off Oman, and two Indian sailors are missing.",
+   "agree": "Ships in the area are in danger. The cause and the number of hits are disputed.",
+   "left": null,
+   "center": [
+    "Euronews reports Iran’s mine claims. UPI highlights Macron condemning “hostile actions” in a call with Iran’s president.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+     ],
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/World-News/2026/12/24/france-iran-macron-pezeshkian-phone-call/6301798144459/"
+     ]
+    ]
+   ],
+   "right": [
+    "Fox leads with Trump’s warning that Tehran had better behave.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+     ]
+    ]
+   ],
+   "at": [
+    56.4,
+    26.4
+   ],
+   "place": "Strait of Hormuz",
+   "cov": [
+    "Euronews",
+    "UPI",
+    "Fox News"
+   ],
+   "es": {
+    "h": "Ataques a barcos cerca de Ormuz: Irán culpa a minas y EE. UU. dice que miente",
+    "p": "La marina de Irán dice que 12 barcos chocaron con minas al este del estrecho de Ormuz en dos días. Scott Bessent, secretario del Tesoro de EE. UU., dice que Irán miente, y un análisis de AFP apunta a drones y misiles. El ministro de Navegación de India dice que un proyectil alcanzó a un petrolero con bandera de Nicaragua frente a Omán y que dos marineros indios están desaparecidos.",
+    "agree": "Los barcos en la zona corren peligro. La causa y el número de ataques están en disputa.",
+    "left": null,
+    "center": "Euronews informa de lo que afirma Irán sobre las minas. UPI destaca que Macron condenó “acciones hostiles” en una llamada con el presidente de Irán.",
+    "right": "Fox abre con la advertencia de Trump de que Teherán debe portarse mejor.",
+    "place": "Estrecho de Ormuz"
+   }
+  },
+  {
+   "id": "chips",
+   "photo": "china",
+   "h": "Trump will sign the China chip limits he dislikes",
+   "p": "The president says he will approve a bill tightening China’s access to advanced American AI chips, despite his concerns about it. The news came a day after Washington and Beijing extended their trade truce by six months.",
+   "agree": "He plans to sign it, even though he has reservations.",
+   "left": [
+    "MS NOW and NBC stress that he won’t veto it, and NBC notes his reservations.",
+    [
+     [
+      "MS NOW",
+      "https://www.ms.now/news/trump-ai-chip-export-bill-veto"
+     ],
+     [
+      "NBC News",
+      "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+     ]
+    ]
+   ],
+   "center": [
+    "The Hill notes Trump’s claim that the “details” are up to him. UPI reports the plan to sign.",
+    [
+     [
+      "The Hill",
+      "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+     ],
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013/"
+     ]
+    ]
+   ],
+   "right": [
+    "Before the announcement, the Daily Caller stressed that Trump was noncommittal on a bill Congress passed unanimously.",
+    [
+     [
+      "Daily Caller",
+      "https://dailycaller.com/2026/12/23/trump-noncommittal-signing-ai-chip-export-bill-passed-unanimously-congress"
+     ]
+    ]
+   ],
+   "at": [
+    108,
+    34.5
+   ],
+   "place": "China",
+   "cov": [
+    "MS NOW",
+    "NBC News",
+    "CBS News",
+    "UPI",
+    "The Hill",
+    "Daily Caller"
+   ],
+   "es": {
+    "h": "Trump firmará los límites de chips a China que no le gustan",
+    "p": "El presidente dice que aprobará una ley que limita el acceso de China a chips avanzados de IA, pese a sus dudas. La noticia llegó un día después de que Washington y Pekín extendieran seis meses su tregua comercial.",
+    "agree": "Piensa firmarla, aunque tiene reservas.",
+    "left": "MS NOW y NBC destacan que no la vetará, y NBC menciona sus reservas.",
+    "center": "The Hill señala que Trump dice que los “detalles” dependen de él. UPI informa sobre el plan de firmarla.",
+    "right": "Antes del anuncio, The Daily Caller destacó que Trump no se comprometía a firmar una ley aprobada por unanimidad en el Congreso.",
+    "place": "China"
+   }
+  },
+  {
+   "id": "pakistan",
+   "photo": "khyber",
+   "h": "Suicide bomber kills at least 27 at a funeral in Pakistan",
+   "p": "The attacker struck mourners in the Khyber district of northwestern Pakistan. They had gathered for a member of a local peace committee who was shot dead the night before. Dozens more were wounded.",
+   "agree": "At least 27 people were killed, according to the provincial government.",
+   "left": null,
+   "center": [
+    "Reports the rising toll and why the victim’s peace committee was a target.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
+     ]
+    ]
+   ],
+   "right": null,
+   "at": [
+    71.4,
+    33.9
+   ],
+   "place": "Pakistan",
+   "cov": [
+    "Euronews"
+   ],
+   "es": {
+    "h": "Un atacante suicida mata al menos a 27 personas en un funeral en Pakistán",
+    "p": "El atacante golpeó a los dolientes en el distrito de Khyber, en el noroeste de Pakistán. Despedían a un miembro de un comité de paz local que fue asesinado a tiros la noche anterior. Hay decenas de heridos.",
+    "agree": "Murieron al menos 27 personas, según el gobierno provincial.",
+    "left": null,
+    "center": "Informa sobre el aumento de muertos y por qué el comité de paz era un blanco.",
+    "right": null,
+    "place": "Pakistán"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "n": "MS NOW",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.ms.now",
+   "i": [
+    {
+     "t": "Trump says he won’t veto legislation restricting AI chip exports",
+     "u": "https://www.ms.now/news/trump-ai-chip-export-bill-veto",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Trump’s would-be successors are already jockeying for his MAGA mantle",
+     "u": "https://www.ms.now/news/news-analysis/trump-maga-successors-2028-vance-rubio",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "‘He is marring our national town square’: Trump aims to extend his D.C. makeover with Red Cross sale",
+     "u": "https://www.ms.now/news/trump-red-cross-purchase-white-house-library-foundation-west-wing-democrats-investigations",
+     "d": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "n": "HuffPost",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.huffpost.com",
+   "i": [
+    {
+     "t": "Former Defense Secretary Issues Dire Warning To Trump About Military Action Against Cuba",
+     "u": "https://www.huffpost.com/entry/former-defense-secretary-cuba-military-trump_n_6b2c71d1e4b03813b7a655b1",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "SpaceX Says Satellite Speed Restrictions In Ukraine Are Tied To Drone Warfare Use",
+     "u": "https://www.huffpost.com/entry/russia-ukraine-war-starlink-elon-musk_n_6b2c6b12e4b08783e276b5d5",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Trump Administration Says The U.S. And China Agree To Extend Their Trade Truce For 6 Months",
+     "u": "https://www.huffpost.com/entry/us-trump-china-trade_n_6b2c4c77e4b08783e276b2b5",
+     "d": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "n": "NBC News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.nbcnews.com",
+   "i": [
+    {
+     "t": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+     "u": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+     "u": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
+     "u": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
+     "d": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.cbsnews.com",
+   "i": [
+    {
+     "t": "Cuban ambassador on talks with U.S., potential military action",
+     "u": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "U.S. military to provide planes to support Trump's deportation efforts",
+     "u": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+     "u": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+     "d": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "n": "The Hill",
+   "s": "center",
+   "r": "Center",
+   "w": "https://thehill.com",
+   "i": [
+    {
+     "t": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
+     "u": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+     "u": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
+     "u": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/",
+     "d": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "n": "UPI",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.upi.com",
+   "i": [
+    {
+     "t": "Dem leader Hakeem Jeffries, Israeli PM Eisenkot hold first phone call",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/24/Hakeem-Jeffries-Eisenkot-hold-first-phone-call/3261798161093/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "U.N. rights chief ‘appalled’ by U.S. plan to remove Somali refugees",
+     "u": "https://www.upi.com/Top_News/US/2026/12/24/un-human-rights-chief-turk-appalled-by-trump-somali-refugee-plan/4271798148220/",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Macron condemns ‘hostile actions’ in call to Iranian president",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/24/france-iran-macron-pezeshkian-phone-call/6301798144459/",
+     "d": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "n": "NewsNation",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.newsnationnow.com",
+   "i": [
+    {
+     "t": "6 arrested in killings of 2 US women on Panamanian farm",
+     "u": "https://www.newsnationnow.com/crime/6-arrested-murders-american-women-panama/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Trump on Cuba: 'If they don't behave, they're not going to be around too long'",
+     "u": "https://www.newsnationnow.com/politics/trump-cuba-not-going-to-be-around-too-long/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Iranian drones targeting US forces contained Nvidia chips: Report",
+     "u": "https://www.newsnationnow.com/politics/iranian-drones-targeting-us-forces-contained-nvidia-chips-report/",
+     "d": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "n": "Euronews",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.euronews.com",
+   "i": [
+    {
+     "t": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+     "u": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Syrian Christians celebrate third Christmas after al-Assad's fall",
+     "u": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+     "d": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "n": "Fox News",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.foxnews.com",
+   "i": [
+    {
+     "t": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+     "u": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
+     "u": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "How an iconic White House Christmas tradition honors fallen troops",
+     "u": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops",
+     "d": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "n": "Daily Wire",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.dailywire.com",
+   "i": [
+    {
+     "t": "Trump To Troops On Christmas: ‘I Love Being With All Of You’",
+     "u": "https://www.dailywire.com/news/trump-to-troops-on-christmas-i-love-being-with-all-of-you",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Jimmy Stewart: From Oscar Winner To War Hero To George Bailey, Part II",
+     "u": "https://www.dailywire.com/news/jimmy-stewart-from-oscar-winner-to-war-hero-to-george-bailey-part-ii",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "U.S. And China Extend Trade Truce Until July",
+     "u": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july",
+     "d": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "n": "Newsmax",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://www.newsmax.com",
+   "i": [
+    {
+     "t": "Sadler to Newsmax: Cuba Deal Requires Regime Change",
+     "u": "https://www.newsmax.com/politics/brent-sadler-donald-trump-cuba/2026/12/24/id/1280690",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Trump to McEntee: Get Your Iran Messaging Straight",
+     "u": "https://www.newsmax.com/politics/trump-john-mcEntee-jd-vance/2026/12/24/id/1280687",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Republicans Warn Cuba War Could Hurt Vance in 2028",
+     "u": "https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673",
+     "d": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "n": "Daily Caller",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://dailycaller.com",
+   "i": [
+    {
+     "t": "REPORT: Trump’s Christmas Truce Between Russia, Ukraine Crumbles Within Hours",
+     "u": "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "‘It’s A Mess’: US Ambassador Trashes European Airport Amid Holiday Travel",
+     "u": "https://dailycaller.com/2026/12/23/ambassador-european-airport-amid-holiday-belgium-bill-white-biometric-border-check",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
+     "u": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
+     "d": "2026-12-23"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "s": "left",
+   "n": "NBC News",
+   "t": "NBC reports rising Gaza deaths under Israel’s new government as the UN warns of dire winter conditions",
+   "es": "NBC informa de más muertes en Gaza con el nuevo gobierno israelí mientras la ONU advierte de un invierno muy duro",
+   "u": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267"
+  },
+  {
+   "s": "center",
+   "n": "UPI",
+   "t": "The UN rights chief says he is “appalled” by a US plan to remove Somali refugees",
+   "es": "El jefe de derechos humanos de la ONU critica el plan de EE. UU. de expulsar a refugiados somalíes",
+   "u": "https://www.upi.com/Top_News/US/2026/12/24/un-human-rights-chief-turk-appalled-by-trump-somali-refugee-plan/4271798148220/"
+  },
+  {
+   "s": "right",
+   "n": "Fox News",
+   "t": "Hezbollah pauses protests in Beirut over disarmament",
+   "es": "Hezbolá pausa las protestas en Beirut por el desarme",
+   "u": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff"
+  }
+ ],
+ "watch": [
+  {
+   "t": "Ukraine–Russia Christmas truce runs out",
+   "es": "Termina la tregua navideña entre Ucrania y Rusia",
+   "at": "2026-12-25T16:00:00-05:00",
+   "about": true
+  },
+  {
+   "t": "Second Ukraine–Russia holiday truce begins",
+   "es": "Empieza la segunda tregua entre Ucrania y Rusia",
+   "on": "2026-12-31"
+  },
+  {
+   "t": "Catherine Pollard takes over as interim UN chief",
+   "es": "Catherine Pollard asume como jefa interina de la ONU",
+   "on": "2027-01-01"
+  },
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
+  },
+  {
+   "t": "US–China trade truce expires",
+   "es": "Vence la tregua comercial entre EE. UU. y China",
+   "on": "2027-07-10"
+  }
+ ],
+ "alert": null,
+ "war": []
+}
