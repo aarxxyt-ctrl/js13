@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:50:50-05:00",
+ "updated": "2026-12-25T06:56:15-05:00",
  "photos": {
   "cuba": [
    "Eastern Cuba from space, Dec 24, 2026",
@@ -47,7 +47,7 @@
    "id": "cuba",
    "photo": "cuba",
    "h": "Trump says a Cuba decision is weeks away",
-   "p": "In a Christmas Eve call with NBC News, the president said his team will work out over the next few weeks whether military action against Cuba is needed. US forces are building up around Guantanamo Bay, and Havana says it is ready to defend itself.",
+   "p": "In a Christmas Eve call with NBC News, the president said he will work out over the next few weeks whether military action against Cuba is needed. US forces are training off the island’s east coast, and Havana says it is ready to defend itself.",
    "agree": "No order has been given. The Pentagon is studying options.",
    "left": [
     "Doubts the reassurances and gives space to Cuba’s own response.",
@@ -105,7 +105,7 @@
    ],
    "es": {
     "h": "Trump dice que decidirá sobre Cuba en unas semanas",
-    "p": "En una llamada con NBC News en Nochebuena, el presidente dijo que su equipo verá en las próximas semanas si hace falta una acción militar contra Cuba. Fuerzas de EE. UU. se concentran cerca de Guantánamo, y La Habana dice que está lista para defenderse.",
+    "p": "En una llamada con NBC News en Nochebuena, el presidente dijo que en las próximas semanas verá si hace falta una acción militar contra Cuba. Fuerzas de EE. UU. entrenan frente a la costa este de la isla, y La Habana dice que está lista para defenderse.",
     "agree": "No se ha dado ninguna orden. El Pentágono estudia opciones.",
     "left": "Duda de los mensajes de calma y da espacio a la respuesta de Cuba.",
     "center": "Se centra en lo que planea el Pentágono y en quién se opone en el Congreso.",
@@ -116,37 +116,37 @@
   {
    "id": "truce",
    "photo": "kyiv",
-   "h": "Ukraine truce mostly holds on its last day",
-   "p": "Russia and Ukraine accuse each other of breaking the 48-hour Christmas ceasefire, but no major long-range strikes have been reported since it began. Officials on both sides say attacks near the front line killed civilians. It is due to run out tonight.",
-   "agree": "Both sides claim violations, and the big missile attacks have paused.",
+   "h": "Ukraine truce holds, but no deal to extend it",
+   "p": "The 48-hour Christmas ceasefire is mostly holding and runs out tonight. Ukraine’s president wants it kept going through the holidays, but the Kremlin has not agreed. Officials on both sides say attacks near the front line killed civilians.",
+   "agree": "Both sides claim violations, but no major long-range strikes have been reported.",
    "left": [
-    "Leads with the accusations and the deadly barrage just before it began.",
+    "NBC says the truce is holding but an extension looks hard to get.",
     [
+     [
+      "NBC News",
+      "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+     ],
      [
       "CBS News",
       "https://cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia"
-     ],
-     [
-      "NBC News",
-      "https://www.nbcnews.com/video/ukraine-and-russia-both-claim-violations-to-christmas-ceasefire-275841093648"
      ]
     ]
    ],
    "center": [
-    "Euronews calls the truce fragile and stresses the deadly strikes that came first.",
+    "Euronews calls the truce fragile and sets the accusations next to Putin’s claim that it holds.",
     [
      [
       "Euronews",
-      "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-evening"
+      "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
      ]
     ]
    ],
    "right": [
-    "Fox covers it through Trump’s Christmas Eve remarks on the peace effort.",
+    "The Daily Caller stresses how fast the violations began, saying the truce crumbled within hours.",
     [
      [
-      "Fox News",
-      "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+      "Daily Caller",
+      "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump"
      ]
     ]
    ],
@@ -156,20 +156,79 @@
    ],
    "place": "Ukraine",
    "cov": [
-    "HuffPost",
     "NBC News",
     "CBS News",
     "Euronews",
-    "Fox News"
+    "Fox News",
+    "Daily Caller"
    ],
    "es": {
-    "h": "La tregua en Ucrania se mantiene casi por completo en su último día",
-    "p": "Rusia y Ucrania se acusan de romper el alto el fuego navideño de 48 horas, pero no se han reportado grandes ataques de largo alcance desde que empezó. Autoridades de ambos lados dicen que ataques cerca del frente mataron a civiles. Termina esta noche.",
-    "agree": "Ambos lados denuncian violaciones, y los grandes ataques con misiles se han detenido.",
-    "left": "Abre con las acusaciones y el ataque mortal que ocurrió justo antes.",
-    "center": "Euronews llama frágil a la tregua y destaca los ataques mortales previos.",
-    "right": "Fox lo cubre a través de lo que dijo Trump en Nochebuena sobre la paz.",
+    "h": "La tregua en Ucrania aguanta, pero no hay acuerdo para extenderla",
+    "p": "El alto el fuego navideño de 48 horas se mantiene en su mayor parte y termina esta noche. El presidente de Ucrania quiere que siga durante las fiestas, pero el Kremlin no ha aceptado. Autoridades de ambos lados dicen que ataques cerca del frente mataron a civiles.",
+    "agree": "Ambos lados denuncian violaciones, pero no se han reportado grandes ataques de largo alcance.",
+    "left": "NBC dice que la tregua aguanta, pero que será difícil extenderla.",
+    "center": "Euronews llama frágil a la tregua y pone las acusaciones junto a la afirmación de Putin de que se cumple.",
+    "right": "The Daily Caller destaca lo rápido que empezaron las violaciones y dice que la tregua se desmoronó en horas.",
     "place": "Ucrania"
+   }
+  },
+  {
+   "id": "hormuz",
+   "photo": "hormuz",
+   "h": "US disputes Iran’s claim that tankers hit mines",
+   "p": "Iran says two more oil tankers caught fire today after hitting mines near the Strait of Hormuz, on top of several others since Thursday. The US says Iran is lying about it. The reports have not been independently confirmed.",
+   "agree": "Shipping in the Gulf is getting more dangerous. How many ships were hit is disputed.",
+   "left": [
+    "Points to a war at a stalemate, with no clear plan to end it.",
+    [
+     [
+      "MS NOW",
+      "https://www.ms.now/news/israel-prime-minister-old-ally-first-ever-meeting-trump"
+     ]
+    ]
+   ],
+   "center": [
+    "Covers Iran’s statement and calls from world leaders to stop.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+     ],
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/World-News/2026/12/24/france-iran-macron-pezeshkian-phone-call/6301798144459/"
+     ]
+    ]
+   ],
+   "right": [
+    "Leads with Trump’s warning to Tehran.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+     ]
+    ]
+   ],
+   "at": [
+    56.4,
+    26.4
+   ],
+   "place": "Strait of Hormuz",
+   "cov": [
+    "MS NOW",
+    "Euronews",
+    "UPI",
+    "Fox News",
+    "Daily Caller"
+   ],
+   "es": {
+    "h": "EE. UU. niega que petroleros chocaran con minas, como dice Irán",
+    "p": "Irán dice que otros dos petroleros se incendiaron hoy tras chocar con minas cerca del estrecho de Ormuz, además de varios más desde el jueves. EE. UU. dice que Irán miente. Los reportes no se han confirmado de forma independiente.",
+    "agree": "Navegar por el Golfo es cada vez más peligroso. Se discute cuántos barcos fueron alcanzados.",
+    "left": "Habla de una guerra estancada, sin un plan claro para terminarla.",
+    "center": "Cubre el comunicado de Irán y los llamados de líderes mundiales a parar.",
+    "right": "Abre con la advertencia de Trump a Teherán.",
+    "place": "Estrecho de Ormuz"
    }
   },
   {
@@ -230,65 +289,6 @@
    }
   },
   {
-   "id": "hormuz",
-   "photo": "hormuz",
-   "h": "Iran claims more tankers hit mines in Hormuz",
-   "p": "Iran’s military says more oil tankers struck sea mines and caught fire near the Strait of Hormuz. The claims have not been independently verified. Trump warned that Iran won’t be around long if it doesn’t behave.",
-   "agree": "Shipping in the Gulf is getting more dangerous. The number of ships hit is Iran’s own claim.",
-   "left": [
-    "Points to a war at a stalemate, with no clear plan to end it.",
-    [
-     [
-      "MS NOW",
-      "https://www.ms.now/news/israel-prime-minister-old-ally-first-ever-meeting-trump"
-     ]
-    ]
-   ],
-   "center": [
-    "Covers Iran’s statement and calls from world leaders to stop.",
-    [
-     [
-      "Euronews",
-      "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
-     ],
-     [
-      "UPI",
-      "https://www.upi.com/Top_News/World-News/2026/12/24/france-iran-macron-pezeshkian-phone-call/6301798144459/"
-     ]
-    ]
-   ],
-   "right": [
-    "Leads with Trump’s warning to Tehran.",
-    [
-     [
-      "Fox News",
-      "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
-     ]
-    ]
-   ],
-   "at": [
-    56.4,
-    26.4
-   ],
-   "place": "Strait of Hormuz",
-   "cov": [
-    "MS NOW",
-    "Euronews",
-    "UPI",
-    "Fox News",
-    "Daily Caller"
-   ],
-   "es": {
-    "h": "Irán afirma que más petroleros chocaron con minas en Ormuz",
-    "p": "El ejército de Irán dice que más petroleros chocaron con minas y se incendiaron cerca del estrecho de Ormuz. No se ha verificado de forma independiente. Trump advirtió que Irán no durará mucho si no se porta bien.",
-    "agree": "Navegar por el Golfo es cada vez más peligroso. La cifra de barcos es de Irán.",
-    "left": "Habla de una guerra estancada, sin un plan claro para terminarla.",
-    "center": "Cubre el comunicado de Irán y los llamados de líderes mundiales a parar.",
-    "right": "Abre con la advertencia de Trump a Teherán.",
-    "place": "Estrecho de Ormuz"
-   }
-  },
-  {
    "id": "pakistan",
    "photo": "khyber",
    "h": "Suicide bomber kills at least 27 at a funeral in Pakistan",
@@ -337,20 +337,19 @@
    "w": "https://www.ms.now",
    "i": [
     {
-     "t": "Muslim communities like mine are still reeling after the Milwaukee shooting",
-     "u": "https://www.ms.now/opinion/milwaukee-wisconsin-shooting-muslim-community-center-islamophobia",
-     "d": "2026-12-24",
-     "k": "Opinion"
+     "t": "Trump says he won’t veto legislation restricting AI chip exports",
+     "u": "https://www.ms.now/news/trump-ai-chip-export-bill-veto",
+     "d": "2026-12-24"
     },
     {
-     "t": "Fears of possible military strikes in Cuba reach new levels, despite Trump’s claims",
-     "u": "https://www.ms.now/rachel-maddow-show/maddowblog/cuba-trump-military-strikes-training-exercises-congress",
-     "d": "2026-12-23"
+     "t": "Trump’s would-be successors are already jockeying for his MAGA mantle",
+     "u": "https://www.ms.now/news/news-analysis/trump-maga-successors-2028-vance-rubio",
+     "d": "2026-12-24"
     },
     {
-     "t": "Trump meets with Eisenkot, says ‘no immediate plan’ on Iran",
-     "u": "https://www.ms.now/news/israel-prime-minister-old-ally-first-ever-meeting-trump",
-     "d": "2026-12-23"
+     "t": "‘He is marring our national town square’: Trump aims to extend his D.C. makeover with Red Cross sale",
+     "u": "https://www.ms.now/news/trump-red-cross-purchase-white-house-library-foundation-west-wing-democrats-investigations",
+     "d": "2026-12-24"
     }
    ]
   },
@@ -361,18 +360,18 @@
    "w": "https://www.huffpost.com",
    "i": [
     {
-     "t": "El-Sayed Spars With WSJ Over Column, Thousands Of Christmas Eve Flights Delayed: Live Updates",
-     "u": "https://www.huffpost.com/entry/live-updates_n_6b28f6f2e4b0246dde09646b",
+     "t": "Former Defense Secretary Issues Dire Warning To Trump About Military Action Against Cuba",
+     "u": "https://www.huffpost.com/entry/former-defense-secretary-cuba-military-trump_n_6b2c71d1e4b03813b7a655b1",
      "d": "2026-12-24"
     },
     {
-     "t": "Trump Told His Supporters He Was Working Late In The Oval Office — He Wasn’t",
-     "u": "https://www.huffpost.com/entry/trump-fundraising-email_n_6b2bf8dae4b08783e2768323",
-     "d": "2026-12-23"
+     "t": "SpaceX Says Satellite Speed Restrictions In Ukraine Are Tied To Drone Warfare Use",
+     "u": "https://www.huffpost.com/entry/russia-ukraine-war-starlink-elon-musk_n_6b2c6b12e4b08783e276b5d5",
+     "d": "2026-12-24"
     },
     {
-     "t": "Pete Hegseth Shreds Tucker Carlson Over Claim About His Wife And Iran War",
-     "u": "https://www.huffpost.com/entry/pete-hegseth-tucker-carlson-wife-insult_n_6b2bdd48e4b0b00ab0501936",
+     "t": "Trump Administration Says The U.S. And China Agree To Extend Their Trade Truce For 6 Months",
+     "u": "https://www.huffpost.com/entry/us-trump-china-trade_n_6b2c4c77e4b08783e276b2b5",
      "d": "2026-12-23"
     }
    ]
@@ -384,19 +383,19 @@
    "w": "https://www.nbcnews.com",
    "i": [
     {
-     "t": "Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba",
-     "u": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+     "t": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+     "u": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+     "u": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
      "d": "2026-12-24"
     },
     {
-     "t": "Trump faces a new challenge in his presidency: sharing the spotlight",
-     "u": "https://www.nbcnews.com/politics/donald-trump/faces-2-years-sharing-spotlight-congress-democrats-2028-candidates-rcna616051",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Ukraine and Russia both claim violations to Christmas ceasefire",
-     "u": "https://www.nbcnews.com/video/ukraine-and-russia-both-claim-violations-to-christmas-ceasefire-275841093648",
-     "d": "2026-12-24"
+     "t": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
+     "u": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
+     "d": "2026-12-22"
     }
    ]
   },
@@ -407,17 +406,17 @@
    "w": "https://www.cbsnews.com",
    "i": [
     {
-     "t": "U.S. military to provide planes, National Guard troops to support Trump’s deportation efforts, Pentagon memos reveal",
+     "t": "Cuban ambassador on talks with U.S., potential military action",
+     "u": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "U.S. military to provide planes to support Trump's deportation efforts",
      "u": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
      "d": "2026-12-24"
     },
     {
-     "t": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
-     "u": "https://cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Cuba’s U.N. ambassador says they’re ready to face any military threat from U.S.",
+     "t": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
      "u": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
      "d": "2026-12-24"
     }
@@ -430,19 +429,19 @@
    "w": "https://thehill.com",
    "i": [
     {
-     "t": "Comer wishes Trump had focused on Cuba before Iran",
-     "u": "https://thehill.com/homenews/house/6301560-comer-wishes-trump-prioritized-cuba/",
-     "d": "2026-12-24"
+     "t": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
+     "u": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
+     "d": "2026-12-25"
     },
     {
-     "t": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
-     "u": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink",
-     "d": "2026-12-24"
+     "t": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+     "u": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
+     "d": "2026-12-25"
     },
     {
-     "t": "Pentagon deliberates Cuba military options as signs of action multiply",
-     "u": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
-     "d": "2026-12-23"
+     "t": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
+     "u": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/",
+     "d": "2026-12-24"
     }
    ]
   },
@@ -453,18 +452,18 @@
    "w": "https://www.upi.com",
    "i": [
     {
+     "t": "Dem leader Hakeem Jeffries, Israeli PM Eisenkot hold first phone call",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/24/Hakeem-Jeffries-Eisenkot-hold-first-phone-call/3261798161093/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "U.N. rights chief ‘appalled’ by U.S. plan to remove Somali refugees",
+     "u": "https://www.upi.com/Top_News/US/2026/12/24/un-human-rights-chief-turk-appalled-by-trump-somali-refugee-plan/4271798148220/",
+     "d": "2026-12-24"
+    },
+    {
      "t": "Macron condemns ‘hostile actions’ in call to Iranian president",
      "u": "https://www.upi.com/Top_News/World-News/2026/12/24/france-iran-macron-pezeshkian-phone-call/6301798144459/",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Trump says he will sign AI chip export control bill into law",
-     "u": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Dem leader Hakeem Jeffries, Israeli PM Eisenkot hold first phone call",
-     "u": "https://www.upi.com/Top_News/World-News/2026/12/24/Hakeem-Jeffries-Eisenkot-hold-first-phone-call/3261798161093",
      "d": "2026-12-24"
     }
    ]
@@ -476,18 +475,18 @@
    "w": "https://www.newsnationnow.com",
    "i": [
     {
-     "t": "Trump on Cuba: ‘If they don’t behave, they’re not going to be around too long’",
+     "t": "6 arrested in killings of 2 US women on Panamanian farm",
+     "u": "https://www.newsnationnow.com/crime/6-arrested-murders-american-women-panama/",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Trump on Cuba: 'If they don't behave, they're not going to be around too long'",
      "u": "https://www.newsnationnow.com/politics/trump-cuba-not-going-to-be-around-too-long/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     },
     {
-     "t": "Bill O’Reilly: Wrong time for Trump to flex US’s muscle in Cuba",
-     "u": "https://www.newsnationnow.com/prime/bill-oreilly-wrong-time-for-trump-to-flex-uss-muscle-in-cuba/",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-     "u": "https://www.newsnationnow.com/politics/marjorie-taylor-greene-trump-cuba-ai-china/",
+     "t": "Iranian drones targeting US forces contained Nvidia chips: Report",
+     "u": "https://www.newsnationnow.com/politics/iranian-drones-targeting-us-forces-contained-nvidia-chips-report/",
      "d": "2026-12-24"
     }
    ]
@@ -499,19 +498,19 @@
    "w": "https://www.euronews.com",
    "i": [
     {
-     "t": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
-     "u": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+     "t": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+     "u": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Syrian Christians celebrate third Christmas after al-Assad's fall",
+     "u": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
      "d": "2026-12-24"
     },
     {
-     "t": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-     "u": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+     "t": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+     "u": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
      "d": "2026-12-24"
-    },
-    {
-     "t": "UN appoints Catherine Pollard as interim secretary-general",
-     "u": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-     "d": "2026-12-23"
     }
    ]
   },
@@ -522,13 +521,18 @@
    "w": "https://www.foxnews.com",
    "i": [
     {
-     "t": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran ‘better behave’",
+     "t": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
      "u": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
      "d": "2026-12-24"
     },
     {
-     "t": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
-     "u": "https://www.foxnews.com/us/christmas-comes-early-trump-federal-judge-tosses-lawsuit-more-top-headlines",
+     "t": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
+     "u": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "How an iconic White House Christmas tradition honors fallen troops",
+     "u": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops",
      "d": "2026-12-24"
     }
    ]
@@ -540,10 +544,19 @@
    "w": "https://www.dailywire.com",
    "i": [
     {
-     "t": "James Talarico Rewrites The Christmas Story To Attack ICE — And Gets The Bible All Wrong",
-     "u": "https://www.dailywire.com/news/james-talarico-rewrites-the-christmas-story-to-attack-ice-and-gets-the-bible-all-wrong",
-     "d": "2026-12-23",
-     "k": "Opinion"
+     "t": "Trump To Troops On Christmas: ‘I Love Being With All Of You’",
+     "u": "https://www.dailywire.com/news/trump-to-troops-on-christmas-i-love-being-with-all-of-you",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Jimmy Stewart: From Oscar Winner To War Hero To George Bailey, Part II",
+     "u": "https://www.dailywire.com/news/jimmy-stewart-from-oscar-winner-to-war-hero-to-george-bailey-part-ii",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "U.S. And China Extend Trade Truce Until July",
+     "u": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july",
+     "d": "2026-12-23"
     }
    ]
   },
@@ -554,18 +567,18 @@
    "w": "https://www.newsmax.com",
    "i": [
     {
+     "t": "Sadler to Newsmax: Cuba Deal Requires Regime Change",
+     "u": "https://www.newsmax.com/politics/brent-sadler-donald-trump-cuba/2026/12/24/id/1280690",
+     "d": "2026-12-25"
+    },
+    {
      "t": "Trump to McEntee: Get Your Iran Messaging Straight",
-     "u": "https://www.newsmax.com/politics/trump-john-mcEntee-jd-vance/2026/12/24/id/1280687/",
-     "d": "2026-12-24"
+     "u": "https://www.newsmax.com/politics/trump-john-mcEntee-jd-vance/2026/12/24/id/1280687",
+     "d": "2026-12-25"
     },
     {
      "t": "Republicans Warn Cuba War Could Hurt Vance in 2028",
-     "u": "https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673/",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Cuban Aid Leader Warns US Intervention Could Worsen Crisis",
-     "u": "https://www.newsmax.com/world/globaltalk/cuba-aid-workers/2026/12/24/id/1280672/",
+     "u": "https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673",
      "d": "2026-12-24"
     }
    ]
@@ -577,18 +590,18 @@
    "w": "https://dailycaller.com",
    "i": [
     {
-     "t": "Here’s What Senate Democrat Committee Chairs Have In Store For Next Congress",
-     "u": "https://dailycaller.com/2026/12/24/senate-committee-democrats-next-congress/",
+     "t": "REPORT: Trump’s Christmas Truce Between Russia, Ukraine Crumbles Within Hours",
+     "u": "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump",
      "d": "2026-12-24"
     },
     {
-     "t": "Here’s List Of Miscellaneous Bills Congress Passed In 2026 You Probably Didn’t Notice",
-     "u": "https://dailycaller.com/2026/12/24/miscellaneous-bills-passed-congress/",
-     "d": "2026-12-24"
+     "t": "‘It’s A Mess’: US Ambassador Trashes European Airport Amid Holiday Travel",
+     "u": "https://dailycaller.com/2026/12/23/ambassador-european-airport-amid-holiday-belgium-bill-white-biometric-border-check",
+     "d": "2026-12-23"
     },
     {
-     "t": "Trump’s Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
-     "u": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/",
+     "t": "Trump Meets With New Israeli PM For First Time, Says ‘No Immediate Plan’ For More Iran Strikes",
+     "u": "https://dailycaller.com/2026/12/22/donald-trump-gadi-eisenkot-first-meeting-mar-a-lago-palm-beach-florida-no-immediate-plans-for-more-iran-strikes",
      "d": "2026-12-23"
     }
    ]
@@ -597,24 +610,24 @@
  "spots": [
   {
    "s": "left",
-   "n": "CBS News",
-   "t": "The military will supply planes and National Guard troops for deportation flights",
-   "es": "El ejército pondrá aviones y tropas de la Guardia Nacional para vuelos de deportación",
-   "u": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
+   "n": "MS NOW",
+   "t": "The Justice Department subpoenaed a KKK lawyer over a civil rights group",
+   "es": "El Departamento de Justicia citó a un abogado del KKK por un grupo de derechos civiles",
+   "u": "https://www.ms.now/opinion/justice-department-splc-kkk-lawyer"
   },
   {
    "s": "center",
    "n": "UPI",
-   "t": "France’s president condemns Iran’s “hostile actions” in a call with its leader",
-   "es": "El presidente de Francia condena las “acciones hostiles” de Irán en una llamada con su líder",
-   "u": "https://www.upi.com/Top_News/World-News/2026/12/24/france-iran-macron-pezeshkian-phone-call/6301798144459/"
+   "t": "The UN rights chief says he is “appalled” by a US plan to remove Somali refugees",
+   "es": "El jefe de derechos humanos de la ONU critica el plan de EE. UU. de expulsar a refugiados somalíes",
+   "u": "https://www.upi.com/Top_News/US/2026/12/24/un-human-rights-chief-turk-appalled-by-trump-somali-refugee-plan/4271798148220/"
   },
   {
    "s": "right",
-   "n": "Daily Caller",
-   "t": "What Senate Democrats plan to investigate once they take the gavels",
-   "es": "Lo que los demócratas del Senado planean investigar cuando tomen el control",
-   "u": "https://dailycaller.com/2026/12/24/senate-committee-democrats-next-congress/"
+   "n": "Fox News",
+   "t": "Hezbollah pauses protests in Beirut over disarmament",
+   "es": "Hezbolá pausa las protestas en Beirut por el desarme",
+   "u": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff"
   }
  ],
  "watch": [
@@ -633,6 +646,11 @@
    "t": "Catherine Pollard takes over as interim UN chief",
    "es": "Catherine Pollard asume como jefa interina de la ONU",
    "on": "2027-01-01"
+  },
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
   },
   {
    "t": "US–China trade truce expires",
