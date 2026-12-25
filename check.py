@@ -25,6 +25,7 @@ PLACE = {'Iran': r'iran\w*|tehran', 'Cuba': r'cuba\w*|havana', 'Taiwan': r'taiwa
  'Russia': r'russia\w*|moscow|kremlin', 'China': r'chin(?:a|ese)|beijing', 'NATO': r'nato|poland|polish|estonia\w*|latvia\w*|lithuania\w*|finland|baltic',
  'Korea': r'(?:north|south) korea\w*|pyongyang|seoul', 'India and Pakistan': r'india\w*|pakistan\w*', 'Israel': r'israel\w*', 'Venezuela': r'venezuela\w*|caracas',
  'Saudi Arabia': r'saudi\w*|riyadh', 'Turkey': r'turk(?:ey|ish)|ankara', 'United States': r'pentagon|u\.?s\.? (?:forces|troops|base)'}
+GEO = re.compile(r'\b(?:' + '|'.join(PLACE.values()) + r'|war|wars|truce|cease-?fire|military|troops|missiles?|drones?|strikes?|airstrikes?|sanctions?|tariffs?|nuclear|gaza\w*|hamas|hezbollah|houthis?|yemen\w*|leban\w*|syria\w*|sudan\w*|venezuel\w*|greenland|panama\w*|hormuz|tankers?|navy|army|hegseth|putin|zelensk\w*|xi|netanyahu|u\.?n\.?|european union|e\.?u\.?|foreign|embassy|ambassador|diplomat\w*|treaty|summit|invasion|coup|rebels?|terror\w*|border)\b', re.I)
 EVENT = re.compile(r"\b(invades?|invaded|invading|invasion (?:begins|began|starts|started|under ?way|launched)|(?:launch\w*|begin\w*|start\w*) (?:an? |its |the )?(?:\w+ )?invasion"
  r"|declares? war|declared war|war (?:begins|breaks out|erupts)|state of war|world war (?:3|iii|three) (?:begins|starts)"
  r"|troops (?:land|storm|cross|pour|enter)\w*|(?:massive|major|widespread|sweeping|large-scale|nationwide|waves? of|hundreds of) (?:\w+ ){0,2}(?:air ?)?(?:strikes?|attacks?|missiles?|bombing)"
@@ -98,7 +99,12 @@ def main(old, new):
     stale = not o.get('at') or now - datetime.fromisoformat(o['at']) > timedelta(minutes=52)
     if not stale and bool(c) == bool(o.get('check')) and (not c or c['place'] == o['check']['place']): return
     if not any(heads.values()): return
-    src = {n: [dict(t=x['t'], u=x['u'], d=x['at'], **({'k': x['k']} if 'k' in x else {})) for x in m[:3]] for n, m in heads.items() if m}
+    def pick(m):
+        m = [x for x in m if not re.match(r'on this day|watch:|photos?:|quiz', x['t'], re.I)]
+        m.sort(key=lambda x: x['at'], reverse=True)
+        new = lambda x: now - datetime.fromisoformat(x['at']) < timedelta(hours=36)
+        return sorted(m, key=lambda x: (not (GEO.search(x['t']) and new(x) and not x.get('k')), not GEO.search(x['t']), bool(x.get('k'))))[:3]
+    src = {n: [dict(t=x['t'], u=x['u'], d=x['at'], **({'k': x['k']} if 'k' in x else {})) for x in pick(m)] for n, m in heads.items() if m}
     more = {n: [dict(t=x['t'], u=x['u'], d=x['at']) for x in sorted(m, key=lambda x: x['at'], reverse=True)[:12]] for n, m in heads.items()}
     json.dump(dict(at=now.isoformat(timespec='seconds'), sources=src, check=c, more=more), open(new, 'w'), ensure_ascii=False, indent=1)
 
