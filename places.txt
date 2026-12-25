@@ -1,142 +1,142 @@
 CA|cbc.ca globalnews.ca nationalpost.com theglobeandmail.com
-MX|eluniversal.com.mx jornada.com.mx animalpolitico.com elfinanciero.com.mx
-BR|g1.globo.com cnnbrasil.com.br agenciabrasil.ebc.com.br folha.uol.com.br
+MX|eluniversal.com.mx jornada.com.mx animalpolitico.com elfinanciero.com.mx sinembargo.mx proceso.com.mx
+BR|g1.globo.com cnnbrasil.com.br agenciabrasil.ebc.com.br folha.uol.com.br metropoles.com veja.abril.com.br
 AR|clarin.com lanacion.com.ar infobae.com pagina12.com.ar
-CO|eltiempo.com elespectador.com semana.com bluradio.com
-CL|latercera.com elmostrador.cl cooperativa.cl biobiochile.cl
+CO|eltiempo.com elespectador.com semana.com bluradio.com pulzo.com elheraldo.co
+CL|latercera.com elmostrador.cl cooperativa.cl biobiochile.cl eldesconcierto.cl t13.cl emol.com
 PE|elcomercio.pe rpp.pe gestion.pe larepublica.pe
-EC|eluniverso.com primicias.ec elcomercio.com
-VE|vtv.gob.ve:s efectococuyo.com elnacional.com:x talcualdigital.com
+EC|eluniverso.com primicias.ec elcomercio.com gk.city radiopichincha.com
+VE|vtv.gob.ve:s efectococuyo.com elnacional.com:x talcualdigital.com runrun.es:x lapatilla.com:x
 CU|granma.cu:s cubadebate.cu:s 14ymedio.com:x cibercuba.com:x diariodecuba.com:x
-NI|confidencial.digital:x 100noticias.com.ni:x el19digital.com:s
-SV|laprensagrafica.com elfaro.net:x elsalvador.com
-GT|prensalibre.com lahora.gt plazapublica.com.gt
-DO|listindiario.com diariolibre.com eldinero.com.do
-HT|lenouvelliste.com haitilibre.com alterpresse.org
-GB|theguardian.com independent.co.uk telegraph.co.uk news.sky.com
+NI|confidencial.digital:x 100noticias.com.ni:x el19digital.com:s articulo66.com:x divergentes.com:x lajornadanet.com
+SV|laprensagrafica.com elfaro.net:x elsalvador.com diarioelmundo.com.sv ultimahora.sv
+GT|prensalibre.com lahora.gt plazapublica.com.gt prensacomunitaria.org agn.gt:s soy502.com
+DO|listindiario.com diariolibre.com eldinero.com.do acento.com.do hoy.com.do
+HT|lenouvelliste.com haitilibre.com alterpresse.org juno7.ht rezonodwes.com
+GB|theguardian.com independent.co.uk telegraph.co.uk news.sky.com huffingtonpost.co.uk standard.co.uk metro.co.uk
 IE|rte.ie irishtimes.com thejournal.ie
 FR|lemonde.fr lefigaro.fr france24.com liberation.fr
 DE|tagesschau.de spiegel.de welt.de faz.net
 ES|elpais.com elmundo.es rtve.es abc.es
-PT|publico.pt observador.pt rtp.pt
+PT|publico.pt observador.pt rtp.pt expresso.pt eco.sapo.pt sicnoticias.pt noticiasaominuto.com
 IT|ansa.it repubblica.it corriere.it ilfattoquotidiano.it
-NL|nos.nl nu.nl volkskrant.nl nrc.nl
-BE|vrt.be rtbf.be brusselstimes.com lesoir.be
-CH|swissinfo.ch nzz.ch 20min.ch rts.ch
+NL|nos.nl nu.nl volkskrant.nl nrc.nl dutchnews.nl nltimes.nl
+BE|vrt.be rtbf.be brusselstimes.com lesoir.be 7sur7.be hln.be demorgen.be rtl.be
+CH|swissinfo.ch nzz.ch 20min.ch rts.ch letemps.ch blick.ch lenews.ch
 AT|orf.at derstandard.at diepresse.com
 PL|tvn24.pl rmf24.pl notesfrompoland.com wyborcza.pl
 CZ|irozhlas.cz novinky.cz seznamzpravy.cz ct24.ceskatelevize.cz
-SE|svt.se aftonbladet.se dn.se svd.se
+SE|svt.se aftonbladet.se dn.se svd.se thelocal.se expressen.se
 NO|nrk.no vg.no aftenposten.no
-DK|dr.dk politiken.dk berlingske.dk
-FI|yle.fi hs.fi is.fi
-EE|news.err.ee postimees.ee delfi.ee
+DK|dr.dk politiken.dk berlingske.dk thelocal.dk information.dk tv2.dk
+FI|yle.fi hs.fi is.fi iltalehti.fi helsinkitimes.fi
+EE|news.err.ee postimees.ee delfi.ee estonianworld.com err.ee
 LV|eng.lsm.lv delfi.lv tvnet.lv
-LT|lrt.lt 15min.lt delfi.lt
-GR|kathimerini.gr tovima.gr protothema.gr
+LT|lrt.lt 15min.lt delfi.lt bns.lt lrytas.lt
+GR|kathimerini.gr tovima.gr protothema.gr ekathimerini.com naftemporiki.gr
 RO|digi24.ro hotnews.ro g4media.ro
 HU|telex.hu 444.hu index.hu
 RS|n1info.rs danas.rs b92.net
 UA|pravda.com.ua kyivindependent.com ukrinform.ua:s nv.ua
 RU|tass.ru:s ria.ru:s meduza.io:x themoscowtimes.com:x novayagazeta.eu:x
-BY|belta.by:s nashaniva.com:x euroradio.fm:x news.zerkalo.io:x
-GE|civil.ge oc-media.org interpressnews.ge
-AM|armenpress.am:s civilnet.am hetq.am
-AZ|report.az azertag.az:s meydan.tv:x
-KZ|tengrinews.kz vlast.kz inform.kz:s
+BY|belta.by:s nashaniva.com:x euroradio.fm:x news.zerkalo.io:x belsat.eu:x reform.news:x charter97.org:x
+GE|civil.ge oc-media.org interpressnews.ge georgiatoday.ge jam-news.net
+AM|armenpress.am:s civilnet.am hetq.am panarmenian.net aravot.am
+AZ|report.az azertag.az:s meydan.tv:x turan.az jam-news.net
+KZ|tengrinews.kz vlast.kz inform.kz:s kursiv.media orda.kz astanatimes.com
 TR|aa.com.tr:s hurriyet.com.tr cumhuriyet.com.tr t24.com.tr
-IL|timesofisrael.com ynet.co.il haaretz.com jpost.com
-PS|wafa.ps:s maannews.net palestinechronicle.com
-LB|lorientlejour.com naharnet.com the961.com
-JO|petra.gov.jo:s jordantimes.com roya.tv
-SY|sana.sy:s enabbaladi.net syriadirect.org
-IQ|ina.iq:s shafaq.com rudaw.net
+IL|timesofisrael.com ynet.co.il haaretz.com jpost.com 972mag.com israelhayom.co.il
+PS|wafa.ps:s maannews.net palestinechronicle.com imemc.org qudsnen.co
+LB|lorientlejour.com naharnet.com the961.com nowlebanon.com lbcgroup.tv beirut-today.com
+JO|petra.gov.jo:s jordantimes.com roya.tv ammonnews.net khaberni.com
+SY|sana.sy:s enabbaladi.net syriadirect.org npasyria.com halabtoday.com
+IQ|ina.iq:s shafaq.com rudaw.net kurdistan24.net iraqinews.com
 IR|irna.ir:s tasnimnews.com:s mehrnews.com:s iranintl.com:x radiofarda.com:x
-SA|arabnews.com spa.gov.sa:s saudigazette.com.sa
-AE|thenationalnews.com khaleejtimes.com wam.ae:s
-QA|aljazeera.com:s thepeninsulaqatar.com gulf-times.com
-YE|sabanew.net:s almasdaronline.com
+SA|arabnews.com spa.gov.sa:s saudigazette.com.sa aawsat.com english.alarabiya.net
+AE|thenationalnews.com khaleejtimes.com wam.ae:s gulfnews.com
+QA|aljazeera.com:s thepeninsulaqatar.com gulf-times.com dohanews.co qna.org.qa:s
+YE|sabanew.net:s almasdaronline.com yemenmonitor.com sanaacenter.org south24.net
 EG|ahram.org.eg:s madamasr.com egyptindependent.com dailynewsegypt.com
-LY|libyaherald.com libyaobserver.ly libyaupdate.com
-SD|sudantribune.com dabangasudan.org:x sudanakhbar.com
-ET|addisstandard.com thereporterethiopia.com fanamc.com:s borkena.com
-SO|garoweonline.com hiiraan.com goobjoog.com
-KE|nation.africa the-star.co.ke capitalfm.co.ke
+LY|libyaherald.com libyaobserver.ly libyaupdate.com libyareview.com
+SD|sudantribune.com dabangasudan.org:x sudanakhbar.com radiotamazuj.org ayinnetwork.com
+ET|addisstandard.com thereporterethiopia.com fanamc.com:s borkena.com ethiopianmonitor.com ethiopia-insight.com
+SO|garoweonline.com hiiraan.com goobjoog.com somaliguardian.com hornobserver.com
+KE|nation.africa the-star.co.ke capitalfm.co.ke kenyans.co.ke tuko.co.ke citizen.digital
 NG|premiumtimesng.com punchng.com vanguardngr.com
-GH|myjoyonline.com citinewsroom.com graphic.com.gh
+GH|myjoyonline.com citinewsroom.com graphic.com.gh 3news.com ghanaweb.com
 ZA|dailymaverick.co.za iol.co.za ewn.co.za news24.com
-CD|radiookapi.net actualite.cd 7sur7.cd
-MA|hespress.com le360.ma medias24.com
-DZ|aps.dz:s tsa-algerie.com elwatan-dz.com
-PK|dawn.com tribune.com.pk geo.tv
-AF|tolonews.com pajhwok.com amu.tv:x 8am.media:x bakhtarnews.af:s
+CD|radiookapi.net actualite.cd 7sur7.cd politico.cd
+MA|hespress.com le360.ma medias24.com moroccoworldnews.com
+DZ|aps.dz:s tsa-algerie.com elwatan-dz.com algerie360.com observalgerie.com
+PK|dawn.com tribune.com.pk geo.tv thenews.com.pk arynews.tv
+AF|tolonews.com pajhwok.com amu.tv:x 8am.media:x bakhtarnews.af:s khaama.com kabulnow.com:x ariananews.af
 IN|thehindu.com indianexpress.com ndtv.com timesofindia.indiatimes.com
-BD|thedailystar.net prothomalo.com bdnews24.com
-LK|dailymirror.lk adaderana.lk newsfirst.lk
-NP|kathmandupost.com onlinekhabar.com nepalitimes.com
-CN|news.cn:s globaltimes.cn:s chinadaily.com.cn:s chinadigitaltimes.net:x hongkongfp.com:x whatsonweibo.com:x
+BD|thedailystar.net prothomalo.com bdnews24.com dhakatribune.com newagebd.net
+LK|dailymirror.lk adaderana.lk newsfirst.lk economynext.com newswire.lk colombogazette.com
+NP|kathmandupost.com onlinekhabar.com nepalitimes.com setopati.com myrepublica.nagariknetwork.com
+CN|news.cn:s globaltimes.cn:s chinadaily.com.cn:s chinadigitaltimes.net:x hongkongfp.com:x whatsonweibo.com:x ecns.cn:s sixthtone.com:s people.com.cn:s rfi.fr:x dw.com:x
 HK|rthk.hk:s hongkongfp.com scmp.com
-TW|focustaiwan.tw taipeitimes.com ltn.com.tw
+TW|focustaiwan.tw taipeitimes.com ltn.com.tw taiwannews.com.tw thenewslens.com
 JP|nhk.or.jp asahi.com mainichi.jp japantimes.co.jp
-KR|yna.co.kr hani.co.kr chosun.com khan.co.kr
-KP|dailynk.com:x nknews.org:x 38north.org:x
-VN|vnexpress.net:s tuoitre.vn:s thevietnamese.org:x
-TH|bangkokpost.com prachatai.com nationthailand.com
+KR|yna.co.kr hani.co.kr chosun.com khan.co.kr koreaherald.com koreatimes.co.kr
+KP|dailynk.com:x nknews.org:x 38north.org:x rfa.org:x
+VN|vnexpress.net:s tuoitre.vn:s thevietnamese.org:x vietnamnet.vn:s
+TH|bangkokpost.com prachatai.com nationthailand.com khaosodenglish.com thaipbsworld.com thethaiger.com
 PH|rappler.com inquirer.net philstar.com gmanetwork.com
-ID|tempo.co antaranews.com:s cnnindonesia.com detik.com
-MY|freemalaysiatoday.com malaymail.com thestar.com.my
+ID|tempo.co antaranews.com:s cnnindonesia.com detik.com jakartaglobe.id kompas.com
+MY|freemalaysiatoday.com malaymail.com thestar.com.my malaysianow.com nst.com.my
 SG|channelnewsasia.com straitstimes.com mothership.sg
 MM|irrawaddy.com:x myanmar-now.org:x mizzima.com:x gnlm.com.mm:s
-AU|abc.net.au smh.com.au news.com.au sbs.com.au
-NZ|rnz.co.nz nzherald.co.nz newsroom.co.nz
-US-AL|alabamareflector.com cbs42.com
-US-AK|alaskabeacon.com alaskapublic.org
-US-AZ|azmirror.com kjzz.org
-US-AR|arkansasadvocate.com fox16.com
+AU|abc.net.au smh.com.au news.com.au sbs.com.au crikey.com.au theconversation.com
+NZ|rnz.co.nz nzherald.co.nz newsroom.co.nz thespinoff.co.nz stuff.co.nz
+US-AL|alabamareflector.com cbs42.com al.com wbhm.org
+US-AK|alaskabeacon.com alaskapublic.org adn.com ktoo.org
+US-AZ|azmirror.com kjzz.org tucsonsentinel.com kawc.org
+US-AR|arkansasadvocate.com fox16.com littlerockpublicradio.org
 US-CA|calmatters.org ktla.com
 US-CO|coloradonewsline.com kdvr.com
-US-CT|ctmirror.org wtnh.com
-US-DE|spotlightdelaware.org delawarepublic.org
-US-DC|dcnewsnow.com wamu.org 51st.news
+US-CT|ctmirror.org wtnh.com ctpublic.org
+US-DE|spotlightdelaware.org delawarepublic.org whyy.org delawarelive.com
+US-DC|dcnewsnow.com wamu.org 51st.news washingtoninformer.com
 US-FL|floridaphoenix.com wfla.com
-US-GA|georgiarecorder.com wsav.com
-US-HI|civilbeat.org khon2.com
-US-ID|idahocapitalsun.com boisestatepublicradio.org
-US-IL|capitolnewsillinois.com wgntv.com
-US-IN|indianacapitalchronicle.com wane.com
-US-IA|iowacapitaldispatch.com who13.com
-US-KS|kansasreflector.com ksn.com
-US-KY|kentuckylantern.com fox56news.com
+US-GA|georgiarecorder.com wsav.com gpb.org saportareport.com
+US-HI|civilbeat.org khon2.com hawaiipublicradio.org
+US-ID|idahocapitalsun.com boisestatepublicradio.org idahoednews.org ktvb.com
+US-IL|capitolnewsillinois.com wgntv.com wbez.org
+US-IN|indianacapitalchronicle.com wane.com wfyi.org
+US-IA|iowacapitaldispatch.com who13.com iowapublicradio.org
+US-KS|kansasreflector.com ksn.com kcur.org
+US-KY|kentuckylantern.com fox56news.com lpm.org
 US-LA|lailluminator.com wgno.com
-US-ME|mainemorningstar.com mainepublic.org
-US-MD|marylandmatters.org wypr.org
-US-MA|commonwealthbeacon.org wbur.org
-US-MI|michiganadvance.com woodtv.com
-US-MN|minnesotareformer.com mprnews.org
-US-MS|mississippitoday.org wjtv.com
-US-MO|missouriindependent.com fox2now.com
-US-MT|dailymontanan.com mtpr.org
-US-NE|nebraskaexaminer.com nebraskapublicmedia.org flatwaterfreepress.org
-US-NV|nevadacurrent.com 8newsnow.com
-US-NH|newhampshirebulletin.com nhpr.org
-US-NJ|newjerseymonitor.com njspotlightnews.org
-US-NM|sourcenm.com krqe.com
+US-ME|mainemorningstar.com mainepublic.org pressherald.com themainemonitor.org
+US-MD|marylandmatters.org wypr.org marylandreporter.com baltimorebrew.com
+US-MA|commonwealthbeacon.org wbur.org wwlp.com
+US-MI|michiganadvance.com woodtv.com bridgemi.com
+US-MN|minnesotareformer.com mprnews.org minnpost.com
+US-MS|mississippitoday.org wjtv.com supertalk.fm
+US-MO|missouriindependent.com fox2now.com stlpr.org fox4kc.com
+US-MT|dailymontanan.com mtpr.org montanafreepress.org
+US-NE|nebraskaexaminer.com nebraskapublicmedia.org flatwaterfreepress.org nebraska.tv northplattepost.com
+US-NV|nevadacurrent.com 8newsnow.com thenevadaindependent.com
+US-NH|newhampshirebulletin.com nhpr.org indepthnh.org
+US-NJ|newjerseymonitor.com njspotlightnews.org newjerseyglobe.com
+US-NM|sourcenm.com krqe.com krwg.org
 US-NY|nysfocus.com pix11.com
-US-NC|ncnewsline.com cbs17.com
-US-ND|northdakotamonitor.com kxnet.com
+US-NC|ncnewsline.com cbs17.com wunc.org
+US-ND|northdakotamonitor.com kxnet.com newsdakota.com
 US-OH|ohiocapitaljournal.com nbc4i.com
-US-OK|oklahomavoice.com kfor.com
-US-OR|oregoncapitalchronicle.com koin.com
+US-OK|oklahomavoice.com kfor.com readfrontier.org kgou.org
+US-OR|oregoncapitalchronicle.com koin.com opb.org
 US-PA|penncapital-star.com abc27.com
-US-RI|rhodeislandcurrent.com wpri.com
-US-SC|scdailygazette.com counton2.com
-US-SD|southdakotasearchlight.com keloland.com
-US-TN|tennesseelookout.com wkrn.com
+US-RI|rhodeislandcurrent.com wpri.com ecori.org
+US-SC|scdailygazette.com counton2.com wspa.com
+US-SD|southdakotasearchlight.com keloland.com sdpb.org
+US-TN|tennesseelookout.com wkrn.com wpln.org
 US-TX|texastribune.org kxan.com
-US-UT|utahnewsdispatch.com abc4.com
-US-VT|vtdigger.org mychamplainvalley.com
-US-VA|virginiamercury.com wric.com
-US-WA|washingtonstatestandard.com kuow.org
-US-WV|westvirginiawatch.com wboy.com
+US-UT|utahnewsdispatch.com abc4.com kuer.org
+US-VT|vtdigger.org mychamplainvalley.com vermontbiz.com
+US-VA|virginiamercury.com wric.com cardinalnews.org
+US-WA|washingtonstatestandard.com kuow.org mynorthwest.com
+US-WV|westvirginiawatch.com wboy.com wvmetronews.com
 US-WI|wisconsinexaminer.com wpr.org
-US-WY|wyofile.com wyomingpublicmedia.org
+US-WY|wyofile.com wyomingpublicmedia.org cowboystatedaily.com

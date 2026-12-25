@@ -9,7 +9,7 @@ def get(u, n=3_000_000):
 def good(u, dom):
     try:
         base = '.'.join(dom.split('.')[-3:] if len(dom.split('.')[-2]) <= 3 and len(dom.split('.')) > 2 else dom.split('.')[-2:])
-        x = parse(get(u)[1], base, datetime.now(timezone.utc)); return len(x) if len(x) >= 4 else 0
+        x = parse(get(u)[1], base, datetime.now(timezone.utc), 10); return len(x) if len(x) >= 3 else 0
     except Exception: return 0
 def find(job):
     cc, dom, tag, fixed = job
@@ -30,7 +30,7 @@ def find(job):
         n = good(u, dom)
         if n: return cc, dom, tag, u, n
     return cc, dom, tag, None, 0
-FIX = {'folha.uol.com.br': 'https://feeds.folha.uol.com.br/emcimadahora/rss091.xml', 'g1.globo.com': 'https://g1.globo.com/rss/g1/', 'nhk.or.jp': 'https://www3.nhk.or.jp/rss/news/cat0.xml', 'asahi.com': 'https://www.asahi.com/rss/asahi/newsheadlines.rdf',
+FIX = {'rfi.fr': 'https://www.rfi.fr/cn/rss', 'dw.com': 'https://rss.dw.com/rdf/rss-chi-all', 'ecns.cn': 'https://www.ecns.cn/rss/rss.xml', 'people.com.cn': 'http://www.people.com.cn/rss/politics.xml', 'folha.uol.com.br': 'https://feeds.folha.uol.com.br/emcimadahora/rss091.xml', 'g1.globo.com': 'https://g1.globo.com/rss/g1/', 'nhk.or.jp': 'https://www3.nhk.or.jp/rss/news/cat0.xml', 'asahi.com': 'https://www.asahi.com/rss/asahi/newsheadlines.rdf',
  'mainichi.jp': 'https://mainichi.jp/rss/etc/mainichi-flash.rss', 'lemonde.fr': 'https://www.lemonde.fr/rss/une.xml', 'lefigaro.fr': 'https://www.lefigaro.fr/rss/figaro_actualites.xml', 'france24.com': 'https://www.france24.com/fr/rss', 'spiegel.de': 'https://www.spiegel.de/schlagzeilen/index.rss',
  'tagesschau.de': 'https://www.tagesschau.de/index~rss2.xml', 'welt.de': 'https://www.welt.de/feeds/latest.rss', 'elpais.com': 'https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada', 'elmundo.es': 'https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml', 'ansa.it': 'https://www.ansa.it/sito/ansait_rss.xml',
  'repubblica.it': 'https://www.repubblica.it/rss/homepage/rss2.0.xml', 'nos.nl': 'https://feeds.nos.nl/nosnieuwsalgemeen', 'theguardian.com': 'https://www.theguardian.com/uk/rss', 'news.sky.com': 'https://feeds.skynews.com/feeds/rss/uk.xml', 'telegraph.co.uk': 'https://www.telegraph.co.uk/rss.xml', 'independent.co.uk': 'https://www.independent.co.uk/news/uk/rss',
@@ -50,9 +50,10 @@ if __name__ == '__main__':
             d, _, t = d.partition(':'); J.append((cc, d, t, FIX.get(d)))
     for s in ST.split(','):
         a, n = s.split(' '); J.append(('US-' + a, 'thecentersquare.com', '', f'https://www.thecentersquare.com/search/?f=rss&t=article&c={n.lower()}&l=25&s=start_time&sd=desc'))
+    for a2, slug in json.load(open('slugs.json')).items(): J.append((a2, 'theguardian.com', 'o', f'https://www.theguardian.com/world/{slug}/rss'))
     with ThreadPoolExecutor(24) as p: R = list(p.map(find, J))
     # a fixed address that failed gets one try the normal way
-    again = [i for i, r in enumerate(R) if not r[4] and J[i][3] and r[1] != 'thecentersquare.com']
+    again = [i for i, r in enumerate(R) if not r[4] and J[i][3] and r[1] not in ('thecentersquare.com', 'theguardian.com')]
     with ThreadPoolExecutor(24) as p:
         for i, r in zip(again, p.map(find, [J[i][:3] + (None,) for i in again])): R[i] = r
     out = {}

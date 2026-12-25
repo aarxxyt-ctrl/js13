@@ -40,7 +40,7 @@ def norm(d):
         except Exception: return None
     return (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
 
-def parse(raw, domain, now):
+def parse(raw, domain, now, days=3):
     out = []
     if b'<!ENTITY' in raw[:5000]: return out
     for it in ET.fromstring(raw).iter():
@@ -54,7 +54,7 @@ def parse(raw, domain, now):
         d = norm(f.get('pubDate') or f.get('published') or f.get('date') or f.get('updated'))
         host = re.match(r'https://([^/:@]+)/', u)
         if not (t and d and host and (host[1] == domain or host[1].endswith('.' + domain))): continue
-        if now - d > timedelta(days=3) or d - now > timedelta(hours=1) or len(t) > 220: continue
+        if now - d > timedelta(days=days) or d - now > timedelta(hours=1) or len(t) > 220: continue
         x = dict(t=t, u=u, at=d.isoformat(timespec='seconds'))
         if re.search(r'/opinions?/|^opinion\b', u + ' ' + t, re.I) or re.match(r'opinion\b', t, re.I): x['k'] = 'Opinion'
         out.append(x)
