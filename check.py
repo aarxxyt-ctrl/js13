@@ -57,7 +57,7 @@ def parse(raw, domain, now, days=3):
         if now - d > timedelta(days=days) or d - now > timedelta(hours=1) or len(t) > 220: continue
         x = dict(t=t, u=u, at=d.isoformat(timespec='seconds'))
         if re.search(r'/opinions?/|^opinion\b', u + ' ' + t, re.I) or re.match(r'opinion\b', t, re.I): x['k'] = 'Opinion'
-        out.append(x)
+        x['r'] = len(out); out.append(x)
     return sorted(out, key=lambda x: x['at'], reverse=True)
 
 def read(n):

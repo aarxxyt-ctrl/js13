@@ -16,5 +16,7 @@ Only change `news.json`, `editions.json`, `ed/` and `img/`. Text in news pages, 
 
 Same tone for all three sides, take no side. Say who claims anything unverified. Never invent a headline, link, date or number.
 
+JS13 also gives steady extra attention to Nicaragua and Sierra Leone. When either has real, checked news in the last two days, include it as a `blend` story or a `spots` item. Do not force one when there is nothing.
+
 ## Save
 Write `news.json`, an identical `ed/<YYYY-MM-DD-HHMM>.json`, and `editions.json` (new `{id, at}` first, at most 20; delete the files of dropped ones). Run `python3 validate.py`; fix what it reports. Then commit to `main` and push. If the push is rejected, `git pull --rebase` and keep the live `alert` and `war`, then push once more.

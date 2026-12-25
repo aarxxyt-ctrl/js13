@@ -8,7 +8,7 @@ PE|elcomercio.pe rpp.pe gestion.pe larepublica.pe
 EC|eluniverso.com primicias.ec elcomercio.com gk.city radiopichincha.com
 VE|vtv.gob.ve:s efectococuyo.com elnacional.com:x talcualdigital.com runrun.es:x lapatilla.com:x
 CU|granma.cu:s cubadebate.cu:s 14ymedio.com:x cibercuba.com:x diariodecuba.com:x
-NI|confidencial.digital:x 100noticias.com.ni:x el19digital.com:s articulo66.com:x divergentes.com:x lajornadanet.com
+NI|confidencial.digital:x laprensani.com:x articulo66.com:x nicaraguainvestiga.com:x divergentes.com:x despacho505.com:x 100noticias.com.ni:x el19digital.com:s elnuevodiario.com.ni vostv.com.ni
 SV|laprensagrafica.com elfaro.net:x elsalvador.com diarioelmundo.com.sv ultimahora.sv
 GT|prensalibre.com lahora.gt plazapublica.com.gt prensacomunitaria.org agn.gt:s soy502.com
 DO|listindiario.com diariolibre.com eldinero.com.do acento.com.do hoy.com.do
@@ -140,3 +140,4 @@ US-WA|washingtonstatestandard.com kuow.org mynorthwest.com
 US-WV|westvirginiawatch.com wboy.com wvmetronews.com
 US-WI|wisconsinexaminer.com wpr.org
 US-WY|wyofile.com wyomingpublicmedia.org cowboystatedaily.com
+SL|thesierraleonetelegraph.com sierraloaded.sl awokonewspaper.sl politicosl.com sierraexpressmedia.com thecalabashnewspaper.com ayvnews.com slconcordtimes.com cocorioko.net
