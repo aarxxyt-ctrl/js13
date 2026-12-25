@@ -22,13 +22,14 @@ def lead(out):
         for b, x in enumerate(o['i']):
             w = words(x['t']); share = sum(max((len(w & words(y['t'])) for y in p['i']), default=0) >= 2 for c, p in enumerate(out) if c != a)
             age = (now - datetime.fromisoformat(x['d'])).total_seconds() / 3600
-            s = share * 3 - age / 12 - min(x['r'], 20) / 8 - a / 4
+            soft = bool(re.search(r'sport|deport|futbol|football|soccer|cultur|entret|entertain|lifestyle|celeb|opini|column|horosc|cinema|cine/|music|recipe|receta|travel|viaj|blog|cienc|science|tech|estilo|people/|foto|gallery|video|podcast', x['u'], re.I))
+            s = share * 3 - 4 * soft - age / 12 - min(x['r'], 20) / 8 - a / 4
             if s > best[0]: best = (s, a, b)
     return best[1:]
-def pick(v, n=None):
+def pick(v, most=None):
     """3 per place. Where the press is censored: at least one state-run and at least two independent, when they can be read."""
     s = [x for x in v if x[1] == 's']; i = [x for x in v if x[1] == 'x']; n = [x for x in v if x[1] == '']; o = [x for x in v if x[1] == 'o']
-    if n: return (s[:1] + i + [x for x in v if x[1] == ''])[:n]
+    if most: return (s[:1] + i + n)[:most]
     if i: return (s[:1] + i[:2] + n[:1] + s[1:2])[:4] if len(i) > 1 else (s[:1] + i + n + o + s[1:])[:4]
     return (n + s + o)[:3] if len(n) >= 2 else (n + o + s)[:3]
 if __name__ == '__main__':
