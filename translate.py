@@ -20,7 +20,7 @@ def sane(s, t, lang):
     a, b = n(s), n(t)
     return lang in ('zh', 'ja', 'ko', 'hi', 'bn', 'ur') and len(b) >= min(1, len(a)) or a == b or not a
 def tidy(s, t):
-    t = re.sub(r'^(.{2,}?)\s*\1$', r'\1', t.strip())
+    t = re.sub(r'^(.{2,}?)(?:\s*\1)+$', r'\1', t.strip())
     # one sentence in, one sentence out: drop anything the model adds
     m = re.match(r'^(.{8,}?(?:[^\W\d_]{3,}|\d|[)"»”])[.!?])\s+\S', t)
     if m and not re.search(r'[.!?]\s+\S', s): t = m[1]
@@ -53,7 +53,7 @@ def main(old, out, model, budget):
     def dump():
         os.makedirs(out + '/i18n', exist_ok=True)
         for l, d in st.items():
-            d = {k: v for k, v in d.items() if k in keep[l]}; d.update(fix.get(l, {}))
+            d = {k: v and tidy(k, v) for k, v in d.items() if k in keep[l]}; d.update(fix.get(l, {}))
             json.dump(d, open(f'{out}/i18n/{l}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
         json.dump(dict(v=3), open(out + '/i18n/v.json', 'w'))
     def batch(l, src):
