@@ -1,0 +1,32 @@
+name: News check
+on:
+  schedule:
+    - cron: '3-59/10 * * * *'
+  workflow_dispatch:
+  push:
+    paths: ['check.py', '.github/workflows/check.yml']
+permissions:
+  contents: write
+concurrency:
+  group: check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the last result
+        run: |
+          mkdir -p /tmp/live
+          git fetch --depth 1 origin live && git show FETCH_HEAD:live.json > /tmp/live/old.json || rm -f /tmp/live/old.json
+      - name: Read the feeds
+        run: python3 test_check.py && python3 check.py /tmp/live/old.json /tmp/live/live.json
+      - name: Save to the live branch
+        run: |
+          [ -f /tmp/live/live.json ] || { echo "Nothing new"; exit 0; }
+          cd /tmp/live && rm -f old.json && git init -q -b live
+          git config user.name "JS13 checker"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live.json && git commit -qm "Live headlines"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" live
