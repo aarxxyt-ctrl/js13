@@ -48,7 +48,9 @@
 "Lean left": "Plutôt à gauche",
 "Lean right": "Plutôt à droite",
 "Off by": "Écart",
-"Back to the stories": "Retour aux articles"
+"Back to the stories": "Retour aux articles",
+"From next door": "Du pays voisin",
+"How each side tells it": "Comment chaque camp le raconte"
 },
 "de": {
 "Left": "Links",
@@ -99,7 +101,9 @@
 "Lean left": "Eher links",
 "Lean right": "Eher rechts",
 "Off by": "Daneben um",
-"Back to the stories": "Zurück zu den Meldungen"
+"Back to the stories": "Zurück zu den Meldungen",
+"From next door": "Aus dem Nachbarland",
+"How each side tells it": "So erzählt es jede Seite"
 },
 "pt": {
 "Left": "Esquerda",
@@ -150,7 +154,9 @@
 "Lean left": "Centro-esquerda",
 "Lean right": "Centro-direita",
 "Off by": "Diferença",
-"Back to the stories": "Voltar às notícias"
+"Back to the stories": "Voltar às notícias",
+"From next door": "Do país vizinho",
+"How each side tells it": "Como cada lado conta"
 },
 "it": {
 "Left": "Sinistra",
@@ -201,7 +207,9 @@
 "Lean left": "Centrosinistra",
 "Lean right": "Centrodestra",
 "Off by": "Distanza",
-"Back to the stories": "Torna alle notizie"
+"Back to the stories": "Torna alle notizie",
+"From next door": "Dal Paese vicino",
+"How each side tells it": "Come lo racconta ogni parte"
 },
 "nl": {
 "Left": "Links",
@@ -252,7 +260,9 @@
 "Lean left": "Eerder links",
 "Lean right": "Eerder rechts",
 "Off by": "Ernaast met",
-"Back to the stories": "Terug naar het nieuws"
+"Back to the stories": "Terug naar het nieuws",
+"From next door": "Van de buren",
+"How each side tells it": "Hoe elke kant het vertelt"
 },
 "pl": {
 "Left": "Lewica",
@@ -303,7 +313,9 @@
 "Lean left": "Raczej lewica",
 "Lean right": "Raczej prawica",
 "Off by": "Różnica",
-"Back to the stories": "Wróć do wiadomości"
+"Back to the stories": "Wróć do wiadomości",
+"From next door": "Od sąsiadów",
+"How each side tells it": "Jak opowiada to każda strona"
 },
 "uk": {
 "Left": "Ліві",
@@ -354,7 +366,9 @@
 "Lean left": "Радше ліві",
 "Lean right": "Радше праві",
 "Off by": "Відхилення",
-"Back to the stories": "Назад до новин"
+"Back to the stories": "Назад до новин",
+"From next door": "Від сусідів",
+"How each side tells it": "Як це подає кожна сторона"
 },
 "ru": {
 "Left": "Левые",
@@ -405,7 +419,9 @@
 "Lean left": "Скорее левые",
 "Lean right": "Скорее правые",
 "Off by": "Отклонение",
-"Back to the stories": "Назад к новостям"
+"Back to the stories": "Назад к новостям",
+"From next door": "От соседей",
+"How each side tells it": "Как это подаёт каждая сторона"
 },
 "tr": {
 "Left": "Sol",
@@ -456,7 +472,9 @@
 "Lean left": "Sola yakın",
 "Lean right": "Sağa yakın",
 "Off by": "Sapma",
-"Back to the stories": "Haberlere dön"
+"Back to the stories": "Haberlere dön",
+"From next door": "Komşu ülkeden",
+"How each side tells it": "Her taraf nasıl anlatıyor"
 },
 "ar": {
 "Left": "اليسار",
@@ -507,7 +525,9 @@
 "Lean left": "يميل إلى اليسار",
 "Lean right": "يميل إلى اليمين",
 "Off by": "المسافة",
-"Back to the stories": "العودة إلى الأخبار"
+"Back to the stories": "العودة إلى الأخبار",
+"From next door": "من بلد مجاور",
+"How each side tells it": "كيف يرويه كل طرف"
 },
 "fa": {
 "Left": "چپ",
@@ -558,7 +578,9 @@
 "Lean left": "متمایل به چپ",
 "Lean right": "متمایل به راست",
 "Off by": "فاصله",
-"Back to the stories": "بازگشت به خبرها"
+"Back to the stories": "بازگشت به خبرها",
+"From next door": "از کشور همسایه",
+"How each side tells it": "روایت هر طرف"
 },
 "he": {
 "Left": "שמאל",
@@ -609,7 +631,9 @@
 "Lean left": "נוטה שמאלה",
 "Lean right": "נוטה ימינה",
 "Off by": "סטייה",
-"Back to the stories": "חזרה לידיעות"
+"Back to the stories": "חזרה לידיעות",
+"From next door": "ממדינה שכנה",
+"How each side tells it": "איך כל צד מספר את זה"
 },
 "hi": {
 "Left": "वामपंथ",
@@ -660,7 +684,9 @@
 "Lean left": "वाम झुकाव",
 "Lean right": "दक्षिण झुकाव",
 "Off by": "दूरी",
-"Back to the stories": "ख़बरों पर वापस"
+"Back to the stories": "ख़बरों पर वापस",
+"From next door": "पड़ोसी देश से",
+"How each side tells it": "हर पक्ष इसे कैसे बताता है"
 },
 "ur": {
 "Left": "بائیں بازو",
@@ -711,7 +737,9 @@
 "Lean left": "بائیں جانب جھکاؤ",
 "Lean right": "دائیں جانب جھکاؤ",
 "Off by": "فاصلہ",
-"Back to the stories": "خبروں پر واپس"
+"Back to the stories": "خبروں پر واپس",
+"From next door": "پڑوسی ملک سے",
+"How each side tells it": "ہر فریق اسے کیسے بیان کرتا ہے"
 },
 "bn": {
 "Left": "বামপন্থী",
@@ -762,7 +790,9 @@
 "Lean left": "বাম ঘেঁষা",
 "Lean right": "ডান ঘেঁষা",
 "Off by": "দূরত্ব",
-"Back to the stories": "খবরে ফিরে যান"
+"Back to the stories": "খবরে ফিরে যান",
+"From next door": "প্রতিবেশী দেশ থেকে",
+"How each side tells it": "প্রতিটি পক্ষ যেভাবে বলছে"
 },
 "zh": {
 "Left": "左派",
@@ -813,7 +843,9 @@
 "Lean left": "偏左",
 "Lean right": "偏右",
 "Off by": "误差",
-"Back to the stories": "返回新闻"
+"Back to the stories": "返回新闻",
+"From next door": "来自邻国",
+"How each side tells it": "各方怎么说"
 },
 "ja": {
 "Left": "左派",
@@ -864,7 +896,9 @@
 "Lean left": "やや左派",
 "Lean right": "やや右派",
 "Off by": "誤差",
-"Back to the stories": "ニュースに戻る"
+"Back to the stories": "ニュースに戻る",
+"From next door": "隣国から",
+"How each side tells it": "それぞれの立場の伝え方"
 },
 "ko": {
 "Left": "진보",
@@ -915,7 +949,9 @@
 "Lean left": "진보 성향",
 "Lean right": "보수 성향",
 "Off by": "오차",
-"Back to the stories": "뉴스로 돌아가기"
+"Back to the stories": "뉴스로 돌아가기",
+"From next door": "이웃 나라 소식",
+"How each side tells it": "각 진영의 보도 방식"
 },
 "vi": {
 "Left": "Cánh tả",
@@ -966,7 +1002,9 @@
 "Lean left": "Hơi thiên tả",
 "Lean right": "Hơi thiên hữu",
 "Off by": "Lệch",
-"Back to the stories": "Quay lại tin tức"
+"Back to the stories": "Quay lại tin tức",
+"From next door": "Từ nước láng giềng",
+"How each side tells it": "Mỗi bên kể thế nào"
 },
 "id": {
 "Left": "Kiri",
@@ -1017,7 +1055,9 @@
 "Lean left": "Cenderung kiri",
 "Lean right": "Cenderung kanan",
 "Off by": "Meleset",
-"Back to the stories": "Kembali ke berita"
+"Back to the stories": "Kembali ke berita",
+"From next door": "Dari negara tetangga",
+"How each side tells it": "Cara tiap pihak menceritakannya"
 },
 "th": {
 "Left": "ฝ่ายซ้าย",
@@ -1068,6 +1108,8 @@
 "Lean left": "ค่อนไปทางซ้าย",
 "Lean right": "ค่อนไปทางขวา",
 "Off by": "คลาดเคลื่อน",
-"Back to the stories": "กลับไปที่ข่าว"
+"Back to the stories": "กลับไปที่ข่าว",
+"From next door": "จากประเทศเพื่อนบ้าน",
+"How each side tells it": "แต่ละฝ่ายเล่าอย่างไร"
 }
 }

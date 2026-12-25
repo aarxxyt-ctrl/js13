@@ -12,3 +12,5 @@ Site: https://aarxxyt-ctrl.github.io/js13/
 - `assets.py`: NASA pictures and World Bank facts for the globe.
 
 Credits: globe pictures from NASA GIBS and Worldview. Country facts from the World Bank (CC BY 4.0) and world-countries (ODbL). Borders from Natural Earth. Flags from flag-icons (MIT). Front line from DeepState. Earthquakes from USGS, storms from NASA EONET. Location guess from GeoJS. Fonts: Barlow (OFL).
+
+After changing `app.js` or `index.html`, run `python3 stamp.py` before pushing. Open tabs then refresh themselves.
