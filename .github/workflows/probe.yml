@@ -1,0 +1,17 @@
+name: Find local feeds
+on:
+  workflow_dispatch:
+  push:
+    paths: ['places.txt', 'probe.py']
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p /tmp/p && python3 probe.py /tmp/p/feeds.json && cd /tmp/p && git init -q -b feeds
+          git config user.name "JS13 checker"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm feeds && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feeds
