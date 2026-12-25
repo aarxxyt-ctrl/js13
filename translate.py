@@ -19,19 +19,23 @@ def sane(s, t, lang):
     n = lambda x: sorted(re.findall(r'\d+', x.translate(str.maketrans('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९০১২৩৪৫৬৭৮৯', '0123456789' * 4))))
     a, b = n(s), n(t)
     return lang in ('zh', 'ja', 'ko', 'hi', 'bn', 'ur') and len(b) >= min(1, len(a)) or a == b or not a
+def tidy(s, t):
+    t = re.sub(r'^(.{2,}?)\s*\1$', r'\1', t.strip())
+    return t.rstrip('.。।?؟ ') if s and s[-1] not in '.?!' else t
 def main(old, out, model, budget):
     import ctranslate2, sentencepiece
     T0 = time.time(); tr = ctranslate2.Translator(model, compute_type='int8', intra_threads=4)
     sp = sentencepiece.SentencePieceProcessor(next(os.path.join(model, f) for f in os.listdir(model) if f.endswith('.model')))
     fix = load('ui_fix.json', {}); ui = load('ui.json', []); a, b = texts(load('news.json', {}), load(old + '/live.json', {}))
     st = {l: load(f'{old}/i18n/{l}.json', {}) for l in LANG + ['en']}
+    if load(old + '/i18n/v.json', {}).get('v') != 2: st = {l: {} for l in st}
     def run(l, src):
-        parts = [[s] if len(s) < 170 else re.split(r'(?<=[.!?]) (?=[A-Z])', s) for s in src]; flat = [x for p in parts for x in p]
+        parts = [re.split(r'(?<=[a-z0-9)][.!?]) (?=[A-Z])', s) for s in src]; flat = [x for p in parts for x in p]
         r = tr.translate_batch([sp.encode(f'<2{l}> ' + x, out_type=str) for x in flat], batch_type='tokens', max_batch_size=1600, beam_size=2, repetition_penalty=1.1, max_decoding_length=220)
         o = iter([sp.decode(x.hypotheses[0]).strip() for x in r])
         res = []
         for s, p in zip(src, parts):
-            t = [next(o) for _ in p]; ok = all(sane(x, y, l) for x, y in zip(p, t)); res.append((' ' if l not in ('zh', 'ja', 'th') else '').join(t) if ok else None)
+            t = [tidy(x, next(o)) for x in p]; ok = all(sane(x, y, l) for x, y in zip(p, t)); res.append((' ' if l not in ('zh', 'ja', 'th') else '').join(t) if ok else None)
         return res
     loc = []
     for f in sorted(os.listdir(out + '/local')):
@@ -46,9 +50,10 @@ def main(old, out, model, budget):
         for l, d in st.items():
             d = {k: v for k, v in d.items() if k in keep[l]}; d.update(fix.get(l, {}))
             json.dump(d, open(f'{out}/i18n/{l}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+        json.dump(dict(v=2), open(out + '/i18n/v.json', 'w'))
     def batch(l, src):
         nonlocal done
-        src = [s for s in dict.fromkeys(src) if s not in st[l]]
+        src = [s for s in dict.fromkeys(src) if s not in st[l] and s not in fix.get(l, {})]
         for i in range(0, len(src), 48):
             if time.time() - T0 > budget: return
             for s, t in zip(src[i:i+48], run(l, src[i:i+48])): st[l][s] = t; done += 1
