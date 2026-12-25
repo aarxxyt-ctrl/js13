@@ -1,7 +1,7 @@
 name: News check
 on:
   schedule:
-    - cron: '3-59/10 * * * *'
+    - cron: '7,17,27,37,47,57 * * * *'
   workflow_dispatch:
   push:
     paths: ['check.py', '.github/workflows/check.yml']
