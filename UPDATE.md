@@ -16,7 +16,7 @@ If its `at` is more than 70 minutes old, GitHub's timer is late. Start the check
 - `watch`: 3 to 6 verified dated events `{t, es, on: YYYY-MM-DD}` or `{t, es, at: ISO, about?: true}`. Drop passed ones.
 - `photos`: `key: [caption, credit, YYYY-MM-DD]`. The page hides photos older than 4 days. Only NASA satellite images, no people, no news agency photos.
 
-Same tone for all three sides, take no side. Say who claims anything unverified. Never invent a headline, link, date or number.
+Same tone for all three sides, take no side. Say who claims anything unverified. Check facts in the article text itself, not just its headline or link, and name who said it. Never invent a headline, link, date or number.
 
 JS13 also gives steady extra attention to Nicaragua and Sierra Leone. When either has real, checked news in the last two days, include it as a `blend` story or a `spots` item. Do not force one when there is nothing.
 
