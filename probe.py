@@ -51,9 +51,10 @@ if __name__ == '__main__':
     for s in ST.split(','):
         a, n = s.split(' '); J.append(('US-' + a, 'thecentersquare.com', '', f'https://www.thecentersquare.com/search/?f=rss&t=article&c={n.lower()}&l=25&s=start_time&sd=desc'))
     for a2, slug in json.load(open('slugs.json')).items(): J.append((a2, 'theguardian.com', 'o', f'https://www.theguardian.com/world/{slug}/rss'))
+    for a3, d, u in json.load(open('regional.json')): J.append((a3, d, 'o', u))
     with ThreadPoolExecutor(24) as p: R = list(p.map(find, J))
     # a fixed address that failed gets one try the normal way
-    again = [i for i, r in enumerate(R) if not r[4] and J[i][3] and r[1] not in ('thecentersquare.com', 'theguardian.com')]
+    again = [i for i, r in enumerate(R) if not r[4] and J[i][3] and J[i][2] != 'o' and r[1] not in ('thecentersquare.com', 'theguardian.com', 'allafrica.com', 'caribbeannationalweekly.com')]
     with ThreadPoolExecutor(24) as p:
         for i, r in zip(again, p.map(find, [J[i][:3] + (None,) for i in again])): R[i] = r
     out = {}

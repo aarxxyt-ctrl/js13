@@ -48,7 +48,7 @@ TR|aa.com.tr:s hurriyet.com.tr cumhuriyet.com.tr t24.com.tr
 IL|timesofisrael.com ynet.co.il haaretz.com jpost.com 972mag.com israelhayom.co.il
 PS|wafa.ps:s maannews.net palestinechronicle.com imemc.org qudsnen.co
 LB|lorientlejour.com naharnet.com the961.com nowlebanon.com lbcgroup.tv beirut-today.com
-JO|petra.gov.jo:s jordantimes.com roya.tv ammonnews.net khaberni.com
+JO|petra.gov.jo:s jordantimes.com roya.tv ammonnews.net khaberni.com jordannews.jo ammannet.net
 SY|sana.sy:s enabbaladi.net syriadirect.org npasyria.com halabtoday.com
 IQ|ina.iq:s shafaq.com rudaw.net kurdistan24.net iraqinews.com
 IR|irna.ir:s tasnimnews.com:s mehrnews.com:s iranintl.com:x radiofarda.com:x
@@ -141,3 +141,108 @@ US-WV|westvirginiawatch.com wboy.com wvmetronews.com
 US-WI|wisconsinexaminer.com wpr.org
 US-WY|wyofile.com wyomingpublicmedia.org cowboystatedaily.com
 SL|thesierraleonetelegraph.com sierraloaded.sl awokonewspaper.sl politicosl.com sierraexpressmedia.com thecalabashnewspaper.com ayvnews.com slconcordtimes.com cocorioko.net
+AD|diariandorra.ad altaveu.com bondia.ad
+AG|antiguaobserver.com antiguanewsroom.com
+AL|top-channel.tv balkanweb.com gazetatema.net
+AO|novojornal.co.ao jornaldeangola.ao:s angop.ao:s opais.co.ao
+BA|klix.ba n1info.ba sarajevotimes.com oslobodjenje.ba
+BB|barbadostoday.bb nationnews.com
+BF|lefaso.net burkina24.com sidwaya.info:s
+BG|novinite.com dnevnik.bg bta.bg:s mediapool.bg
+BH|gdnonline.com newsofbahrain.com bna.bh:s
+BI|iwacu-burundi.org:x sosmediasburundi.org:x burundi-eco.com
+BJ|lanouvelletribune.info beninwebtv.com
+BN|borneobulletin.com.bn thescoop.co
+BO|eldeber.com.bo la-razon.com lostiempos.com correodelsur.com
+BS|thenassauguardian.com tribune242.com ewnews.com
+BT|kuenselonline.com thebhutanese.bt
+BW|mmegi.bw thegazette.news guardiansun.co.bw
+BZ|breakingbelizenews.com amandala.com.bz lovefm.com
+CF|corbeaunews-centrafrique.org oubanguimedias.com ndjonisango.com
+CG|adiac-congo.com vox.cg
+CI|fratmat.info abidjan.net koaci.com linfodrome.com
+CM|journalducameroun.com actucameroun.com cameroon-tribune.cm:s mimimefoinfos.com
+CR|nacion.com ticotimes.net crhoy.com semanariouniversidad.com
+CV|expressodasilhas.cv anacao.cv inforpress.cv:s
+CY|cyprus-mail.com philenews.com in-cyprus.philenews.com
+DJ|lanation.dj:s adi.dj:s
+DM|dominicanewsonline.com
+ER|shabait.com:s asmarino.com:x awate.com:x erena.org:x
+FJ|fijitimes.com.fj fbcnews.com.fj fijivillage.com
+FM|kpress.info
+GA|gabonreview.com gabonmediatime.com
+GD|nowgrenada.com
+GL|knr.gl sermitsiaq.ag
+GM|standard.gm thepoint.gm foroyaa.net fatunetwork.net
+GN|guineematin.com africaguinee.com mediaguinee.com
+GQ|diariorombe.es:x ahoraeg.com realequatorialguinea.com:x
+GW|odemocratagb.com
+GY|stabroeknews.com kaieteurnewsonline.com guyanachronicle.com:s newsroom.gy
+HN|laprensa.hn elheraldo.hn proceso.hn criterio.hn
+HR|index.hr vecernji.hr hrt.hr total-croatia-news.com
+IS|icelandreview.com visir.is ruv.is mbl.is
+JM|jamaica-gleaner.com jamaicaobserver.com
+KG|24.kg akipress.com kloop.kg:x timesca.com
+KH|phnompenhpost.com cambodianess.com khmertimeskh.com:s cambojanews.com:x vodenglish.news:x
+KI|rnz.co.nz
+KM|alwatwan.net:s lagazettedescomores.com
+KN|thestkittsnevisobserver.com sknvibes.com winnmediaskn.com
+KW|arabtimesonline.com timeskuwait.com kuna.net.kw:s
+LA|laotiantimes.com vientianetimes.org.la:s
+LC|stluciatimes.com thevoiceslu.com
+LI|vaterland.li
+LR|frontpageafricaonline.com thenewdawnliberia.com liberianobserver.com
+LS|lestimes.com thereporter.co.ls
+LU|luxtimes.lu today.rtl.lu lessentiel.lu wort.lu
+MC|monaco-tribune.com monacolife.net
+MD|moldova1.md:s agora.md newsmaker.md zdg.md
+ME|vijesti.me cdm.me dan.co.me
+MG|lexpress.mg midi-madagasikara.mg newsmada.com
+MH|marshallislandsjournal.com
+MK|mia.mk:s sdk.mk 360stepeni.mk meta.mk
+ML|maliweb.net malijet.com studiotamani.org
+MN|montsame.mn:s gogo.mn news.mn ikon.mn
+MR|cridem.org ami.mr:s alakhbar.info
+MT|timesofmalta.com maltatoday.com.mt independent.com.mt newsbook.com.mt
+MU|lexpress.mu defimedia.info lemauricien.com
+MV|edition.mv sun.mv psmnews.mv:s
+MW|nyasatimes.com mwnation.com malawi24.com
+MZ|clubofmozambique.com cartamz.com opais.co.mz
+NA|namibian.com.na neweralive.na:s thevillager.com.na
+NE|actuniger.com airinfoagadez.com lesahel.org:s
+OM|timesofoman.com muscatdaily.com omanobserver.om:s
+PA|prensa.com panamaamerica.com.pa laestrella.com.pa newsroompanama.com
+PG|postcourier.com.pg thenational.com.pg
+PR|elnuevodia.com noticel.com periodismoinvestigativo.com metro.pr
+PW|islandtimes.org
+PY|abc.com.py ultimahora.com hoy.com.py lanacion.com.py
+RW|newtimes.co.rw:s ktpress.rw:s therwandan.com:x igihe.com
+SB|solomonstarnews.com sibconline.com.sb
+SC|seychellesnewsagency.com:s nation.sc:s
+SI|24ur.com delo.si rtvslo.si sloveniatimes.com
+SK|sme.sk dennikn.sk spectator.sme.sk aktuality.sk
+SM|sanmarinortv.sm:s libertas.sm
+SN|seneweb.com dakaractu.com senenews.com
+SR|starnieuws.com dwtonline.com waterkant.net
+SS|eyeradio.org radiotamazuj.org sudanspost.com
+ST|telanon.info
+SZ|times.co.sz swazilandnews.co.za:x
+TD|tchadinfos.com alwihdainfo.com journaldutchad.com
+TG|togofirst.com icilome.com republicoftogo.com:s lomegraph.com
+TJ|asiaplustj.info khovar.tj:s pamirdaily.com
+TL|tatoli.tl:s dili-weekly.com thediliweekly.com
+TM|turkmenportal.com:s hronikatm.com:x turkmen.news:x
+TN|tap.info.tn:s kapitalis.com businessnews.com.tn webdo.tn
+TO|matangitonga.to kanivatonga.co.nz
+TT|newsday.co.tt guardian.co.tt trinidadexpress.com looptt.com
+TZ|thecitizen.co.tz dailynews.co.tz:s thechanzo.com ippmedia.com
+UG|monitor.co.ug observer.ug independent.co.ug newvision.co.ug:s
+UY|elpais.com.uy elobservador.com.uy ladiaria.com.uy montevideo.com.uy
+UZ|gazeta.uz kun.uz daryo.uz uza.uz:s
+VA|vaticannews.va:s catholicnewsagency.com
+VC|searchlight.vc stvincenttimes.com iwnsvg.com
+VU|dailypost.vu
+WS|samoaobserver.ws talamua.com
+XK|koha.net prishtinainsight.com gazetaexpress.com kosovapress.com
+ZM|lusakatimes.com zambianobserver.com diggers.news
+ZW|herald.co.zw:s newzimbabwe.com newsday.co.zw zimlive.com

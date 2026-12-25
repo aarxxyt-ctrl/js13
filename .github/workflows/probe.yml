@@ -2,7 +2,7 @@ name: Find local feeds
 on:
   workflow_dispatch:
   push:
-    paths: ['places.txt', 'probe.py']
+    paths: ['places.txt', 'probe.py', 'regional.json']
 permissions:
   contents: write
 jobs:
