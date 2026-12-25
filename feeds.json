@@ -31,6 +31,11 @@
 "elfinanciero.com.mx",
 "",
 "https://www.elfinanciero.com.mx/rss"
+],
+[
+"theguardian.com",
+"o",
+"https://www.theguardian.com/world/mexico/rss"
 ]
 ],
 "BR": [
@@ -162,6 +167,11 @@
 "https://www.elnacional.com/feed/"
 ],
 [
+"talcualdigital.com",
+"",
+"https://talcualdigital.com/feed/"
+],
+[
 "runrun.es",
 "x",
 "https://runrun.es/feed/"
@@ -176,7 +186,7 @@
 [
 "granma.cu",
 "s",
-"https://www.granma.cu/feed/"
+"https://www.granma.cu/feed"
 ],
 [
 "14ymedio.com",
@@ -206,9 +216,19 @@
 "https://confidencial.digital/feed/"
 ],
 [
+"nicaraguainvestiga.com",
+"x",
+"https://nicaraguainvestiga.com/feed/"
+],
+[
 "divergentes.com",
 "x",
 "https://www.divergentes.com/feed/"
+],
+[
+"despacho505.com",
+"x",
+"https://despacho505.com/feed/"
 ],
 [
 "lajornadanet.com",
@@ -264,14 +284,14 @@
 "https://lenouvelliste.com/rss.xml"
 ],
 [
-"haitilibre.com",
-"",
-"https://www.haitilibre.com/rss-flash.php"
-],
-[
 "juno7.ht",
 "",
 "https://www.juno7.ht/feed/"
+],
+[
+"haitilibre.com",
+"",
+"https://www.haitilibre.com/rss-flash.php"
 ],
 [
 "rezonodwes.com",
@@ -431,6 +451,11 @@
 "ilfattoquotidiano.it",
 "",
 "https://www.ilfattoquotidiano.it/feed/"
+],
+[
+"theguardian.com",
+"o",
+"https://www.theguardian.com/world/italy/rss"
 ]
 ],
 "NL": [
@@ -574,11 +599,6 @@
 "https://www.dr.dk/nyheder/service/feeds/allenyheder"
 ],
 [
-"thelocal.dk",
-"",
-"https://feeds.thelocal.com/rss/builder/dk"
-],
-[
 "information.dk",
 "",
 "https://www.information.dk/feed/"
@@ -587,6 +607,11 @@
 "theguardian.com",
 "o",
 "https://www.theguardian.com/world/denmark/rss"
+],
+[
+"thelocal.dk",
+"",
+"https://feeds.thelocal.com/rss/builder/dk"
 ]
 ],
 "FI": [
@@ -642,11 +667,6 @@
 ],
 "LT": [
 [
-"lrt.lt",
-"",
-"https://www.lrt.lt/?rss"
-],
-[
 "15min.lt",
 "",
 "https://www.15min.lt/rss"
@@ -655,6 +675,11 @@
 "lrytas.lt",
 "",
 "https://www.lrytas.lt/rss.xml"
+],
+[
+"lrt.lt",
+"",
+"https://www.lrt.lt/?rss"
 ]
 ],
 "GR": [
@@ -681,11 +706,6 @@
 ],
 "RO": [
 [
-"digi24.ro",
-"",
-"https://www.digi24.ro/rss"
-],
-[
 "hotnews.ro",
 "",
 "https://hotnews.ro/feed"
@@ -694,6 +714,11 @@
 "g4media.ro",
 "",
 "https://www.g4media.ro/feed"
+],
+[
+"digi24.ro",
+"",
+"https://www.digi24.ro/rss"
 ]
 ],
 "HU": [
@@ -745,6 +770,11 @@
 "nv.ua",
 "",
 "https://nv.ua/ukr/rss/all.xml"
+],
+[
+"theguardian.com",
+"o",
+"https://www.theguardian.com/world/ukraine/rss"
 ]
 ],
 "RU": [
@@ -837,9 +867,14 @@
 ],
 "AZ": [
 [
+"report.az",
+"",
+"https://report.az/rss"
+],
+[
 "meydan.tv",
 "x",
-"https://www.meydan.tv/az/feed/"
+"https://www.meydan.tv/feed/"
 ],
 [
 "jam-news.net",
@@ -851,7 +886,7 @@
 [
 "vlast.kz",
 "",
-"https://vlast.kz/feed"
+"https://vlast.kz/feed/"
 ],
 [
 "kursiv.media",
@@ -922,17 +957,22 @@
 "https://www.enabbaladi.net/feed/"
 ],
 [
-"syriadirect.org",
-"",
-"https://syriadirect.org/feed/"
-],
-[
 "npasyria.com",
 "",
 "https://npasyria.com/feed/"
+],
+[
+"syriadirect.org",
+"",
+"https://syriadirect.org/feed/"
 ]
 ],
 "IQ": [
+[
+"ina.iq",
+"s",
+"https://ina.iq/rssdzen.xml"
+],
 [
 "iraqinews.com",
 "",
@@ -954,6 +994,11 @@
 "radiofarda.com",
 "x",
 "https://www.radiofarda.com/api/"
+],
+[
+"theguardian.com",
+"o",
+"https://www.theguardian.com/world/iran/rss"
 ]
 ],
 "SA": [
@@ -1057,11 +1102,6 @@
 ],
 "ET": [
 [
-"thereporterethiopia.com",
-"",
-"https://www.thereporterethiopia.com/feed"
-],
-[
 "fanamc.com",
 "s",
 "https://www.fanamc.com/feed"
@@ -1070,6 +1110,11 @@
 "ethiopia-insight.com",
 "",
 "https://www.ethiopia-insight.com/feed/"
+],
+[
+"thereporterethiopia.com",
+"",
+"https://www.thereporterethiopia.com/feed"
 ]
 ],
 "SO": [
@@ -1212,11 +1257,6 @@
 "https://amu.tv/feed/"
 ],
 [
-"khaama.com",
-"",
-"https://www.khaama.com/feed/"
-],
-[
 "kabulnow.com",
 "x",
 "https://kabulnow.com/feed/"
@@ -1225,6 +1265,11 @@
 "theguardian.com",
 "o",
 "https://www.theguardian.com/world/afghanistan/rss"
+],
+[
+"khaama.com",
+"",
+"https://www.khaama.com/feed/"
 ]
 ],
 "IN": [
@@ -1232,6 +1277,11 @@
 "thehindu.com",
 "",
 "https://www.thehindu.com/news/national/feeder/default.rss"
+],
+[
+"indianexpress.com",
+"",
+"https://indianexpress.com/section/india/feed/"
 ],
 [
 "ndtv.com",
@@ -1253,14 +1303,19 @@
 ],
 "LK": [
 [
-"economynext.com",
+"adaderana.lk",
 "",
-"https://economynext.com/feed/"
+"https://adaderana.lk/rss.xml"
 ],
 [
 "newswire.lk",
 "",
 "https://www.newswire.lk/feed/"
+],
+[
+"economynext.com",
+"",
+"https://economynext.com/feed/"
 ]
 ],
 "NP": [
@@ -1349,6 +1404,11 @@
 "thenewslens.com",
 "",
 "https://www.thenewslens.com/feed/feedly"
+],
+[
+"theguardian.com",
+"o",
+"https://www.theguardian.com/world/taiwan/rss"
 ]
 ],
 "JP": [
@@ -1443,6 +1503,11 @@
 "https://newsinfo.inquirer.net/feed"
 ],
 [
+"philstar.com",
+"",
+"https://www.philstar.com/rss/headlines"
+],
+[
 "gmanetwork.com",
 "",
 "https://www.gmanetwork.com/rss"
@@ -1496,14 +1561,14 @@
 "https://www.irrawaddy.com/feed"
 ],
 [
-"myanmar-now.org",
-"x",
-"https://myanmar-now.org/en/feed/"
-],
-[
 "gnlm.com.mm",
 "s",
 "https://www.gnlm.com.mm/feed/"
+],
+[
+"myanmar-now.org",
+"x",
+"https://myanmar-now.org/en/feed/"
 ]
 ],
 "AU": [
@@ -1581,14 +1646,14 @@
 "https://azmirror.com/feed/localFeed/"
 ],
 [
-"tucsonsentinel.com",
-"",
-"https://www.tucsonsentinel.com/index.php/site/rss"
-],
-[
 "thecentersquare.com",
 "",
 "https://www.thecentersquare.com/search/?f=rss&t=article&c=arizona&l=25&s=start_time&sd=desc"
+],
+[
+"tucsonsentinel.com",
+"",
+"https://www.tucsonsentinel.com/index.php/site/rss"
 ]
 ],
 "US-AR": [
@@ -2395,6 +2460,28 @@
 "cowboystatedaily.com",
 "",
 "https://cowboystatedaily.com/rss.xml"
+]
+],
+"SL": [
+[
+"thesierraleonetelegraph.com",
+"",
+"https://www.thesierraleonetelegraph.com/feed/"
+],
+[
+"sierraloaded.sl",
+"",
+"https://sierraloaded.sl/feed/"
+],
+[
+"ayvnews.com",
+"",
+"https://ayvnews.com/feed/"
+],
+[
+"cocorioko.net",
+"",
+"https://cocorioko.net/feed/"
 ]
 ],
 "BE": [

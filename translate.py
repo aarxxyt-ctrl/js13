@@ -14,13 +14,18 @@ def texts(news, live):
     for v in (live.get('sources') or {}).values(): b += [x['t'] for x in v[:3]]
     return [t for t in a if t], b
 def sane(s, t, lang):
-    if not t or len(t) > 3.2 * len(s) + 30 or len(t) < len(s) * .12: return False
+    if not t or len(t) > 2 * len(s) + 14 or len(t) < len(s) * .12: return False
     if re.search(r'(.{4,}?)\1{3,}', t): return False
     n = lambda x: sorted(re.findall(r'\d+', x.translate(str.maketrans('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९০১২৩৪৫৬৭৮৯', '0123456789' * 4))))
     a, b = n(s), n(t)
     return lang in ('zh', 'ja', 'ko', 'hi', 'bn', 'ur') and len(b) >= min(1, len(a)) or a == b or not a
 def tidy(s, t):
     t = re.sub(r'^(.{2,}?)\s*\1$', r'\1', t.strip())
+    # one sentence in, one sentence out: drop anything the model adds
+    m = re.match(r'^(.{8,}?(?:[^\W\d_]{3,}|\d|[)"»”])[.!?])\s+\S', t)
+    if m and not re.search(r'[.!?]\s+\S', s): t = m[1]
+    m = re.match(r'^(.{4,}?[。！？।؟])\s*\S', t)
+    if m and not re.search(r'[.!?]\s+\S', s): t = m[1]
     return t.rstrip('.。।?؟ ') if s and s[-1] not in '.?!' else t
 def main(old, out, model, budget):
     import ctranslate2, sentencepiece
@@ -28,10 +33,10 @@ def main(old, out, model, budget):
     sp = sentencepiece.SentencePieceProcessor(next(os.path.join(model, f) for f in os.listdir(model) if f.endswith('.model')))
     fix = load('ui_fix.json', {}); ui = load('ui.json', []); a, b = texts(load('news.json', {}), load(old + '/live.json', {}))
     st = {l: load(f'{old}/i18n/{l}.json', {}) for l in LANG + ['en']}
-    if load(old + '/i18n/v.json', {}).get('v') != 2: st = {l: {} for l in st}
+    if load(old + '/i18n/v.json', {}).get('v') != 3: st = {l: {} for l in st}
     def run(l, src):
         parts = [re.split(r'(?<=[a-z0-9)][.!?]) (?=[A-Z])', s) for s in src]; flat = [x for p in parts for x in p]
-        r = tr.translate_batch([sp.encode(f'<2{l}> ' + x, out_type=str) for x in flat], batch_type='tokens', max_batch_size=1600, beam_size=2, repetition_penalty=1.1, max_decoding_length=220)
+        r = tr.translate_batch([sp.encode(f'<2{l}> ' + x, out_type=str) for x in flat], batch_type='tokens', max_batch_size=1600, beam_size=2, max_decoding_length=220)
         o = iter([sp.decode(x.hypotheses[0]).strip() for x in r])
         res = []
         for s, p in zip(src, parts):
@@ -50,7 +55,7 @@ def main(old, out, model, budget):
         for l, d in st.items():
             d = {k: v for k, v in d.items() if k in keep[l]}; d.update(fix.get(l, {}))
             json.dump(d, open(f'{out}/i18n/{l}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
-        json.dump(dict(v=2), open(out + '/i18n/v.json', 'w'))
+        json.dump(dict(v=3), open(out + '/i18n/v.json', 'w'))
     def batch(l, src):
         nonlocal done
         src = [s for s in dict.fromkeys(src) if s not in st[l] and s not in fix.get(l, {})]
