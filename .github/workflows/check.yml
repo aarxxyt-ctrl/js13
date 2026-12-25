@@ -20,6 +20,9 @@ jobs:
         run: |
           mkdir -p /tmp/live
           git fetch --depth 1 origin live && git show FETCH_HEAD:live.json > /tmp/live/old.json || rm -f /tmp/live/old.json
+      - name: Start fresh after a code change
+        if: github.event_name == 'push'
+        run: rm -f /tmp/live/old.json
       - name: Read the feeds
         run: python3 test_check.py && python3 check.py /tmp/live/old.json /tmp/live/live.json
       - name: Save to the live branch

@@ -1,5 +1,5 @@
 """Reads the outlets' public news feeds. Refreshes headlines about once an hour, and
-flags possible major war news for a human-style check. It never turns the bar red itself."""
+flags possible major war news for a second check by Claude. It never turns the bar red itself."""
 import json, re, sys, html, urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -99,6 +99,7 @@ def main(old, new):
     if not stale and bool(c) == bool(o.get('check')) and (not c or c['place'] == o['check']['place']): return
     if not any(heads.values()): return
     src = {n: [dict(t=x['t'], u=x['u'], d=x['at'], **({'k': x['k']} if 'k' in x else {})) for x in m[:3]] for n, m in heads.items() if m}
-    json.dump(dict(at=now.isoformat(timespec='seconds'), sources=src, check=c), open(new, 'w'), ensure_ascii=False, indent=1)
+    more = {n: [dict(t=x['t'], u=x['u'], d=x['at']) for x in sorted(m, key=lambda x: x['at'], reverse=True)[:12]] for n, m in heads.items()}
+    json.dump(dict(at=now.isoformat(timespec='seconds'), sources=src, check=c, more=more), open(new, 'w'), ensure_ascii=False, indent=1)
 
 if __name__ == '__main__': main(*sys.argv[1:3])
