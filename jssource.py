@@ -181,7 +181,11 @@ def main():
     old = read('news.json')
     live = read(args.live, {})
     editions = read('editions.json', [])
+    if live.get('at') and old.get('feedAt') == live['at']:
+        print('Live feed unchanged; keeping the current edition')
+        return
     news = build(old, live, read('countries.json', {}), read(args.translations, {}) if args.translations else {}, now)
+    news['feedAt'] = live['at']
     ident = now.strftime('%Y-%m-%d-%H%M')
     new_editions = [dict(id=ident, at=news['updated'])] + [x for x in editions if x['id'] != ident]
     save('news.json', news)
