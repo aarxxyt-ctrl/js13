@@ -68,20 +68,25 @@ def build(old, live, countries, translations, now):
             t, u = x.get('t', ''), x.get('u', '')
             if not d or not timedelta(hours=-1) <= now - d <= timedelta(hours=48):
                 continue
-            if not t or not u.startswith('https://') or re.search(r'/opinions?/|/opinion/|^opinion\b', u + ' ' + t, re.I):
+            if not t or ';' in t or not u.startswith('https://') or re.search(r'/opinions?/|/opinion/|^opinion\b', u + ' ' + t, re.I):
                 continue
             matched = [l for l in locs if l[4].search(t)]
             matched.sort(key=lambda l: l[4].search(t).start())
+            codes = {l[0] for l in matched}
+            if 'US' in codes and len(codes) > 1:
+                matched.sort(key=lambda l: l[0] == 'US')
+            if {'RU', 'UA'} <= codes:
+                matched.sort(key=lambda l: l[0] == 'RU')
             items.append(dict(n=n, s=side[n], t=t, u=u, d=d, rank=rank, w=words(t), loc=matched))
     def related(a, b):
         if not a['loc'] or not b['loc'] or a['loc'][0][0] != b['loc'][0][0]:
             return False
         shared = a['w'] & b['w']
         # Require specific shared terms or a matching event category within the same country.
-        names = words(a['loc'][0][1]) | {'russian', 'ukrainian', 'chinese', 'iranian', 'israeli'}
-        shared -= names | {'trump', 'biden', 'president', 'government', 'military', 'action', 'warning', 'fears'}
+        names = set().union(*(words(l[1]) for l in a['loc'] + b['loc']))
+        shared -= names | {'russian', 'ukrainian', 'chinese', 'iranian', 'israeli', 'trump', 'biden', 'president', 'government', 'military', 'action', 'warning', 'fears', 'claims', 'says', 'again'}
         same_topic = any(rx.search(a['t']) and rx.search(b['t']) for rx in TOPIC_RX)
-        return len(shared) >= 2 or (len(shared) >= 1 and same_topic)
+        return (same_topic and len(shared) >= 1) or len(shared) >= 3
     def translated(t):
         v = translations.get(t)
         return v if isinstance(v, str) and v else t
@@ -123,6 +128,8 @@ def build(old, live, countries, translations, now):
             b['es'][s] = 'Titulares: ' + ' '.join(f"{x['n']}: “{translated(x['t'])}”." for x in rows)
         blend.append(b)
         used_places.add(code)
+        if code in ('RU', 'UA'):
+            used_places.update(('RU', 'UA'))
         used.update(x['u'] for x in group)
         used_words.append(a['w'])
         if len(blend) == 6:
