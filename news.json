@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:59:18+00:00",
+ "updated": "2026-12-26T21:15:02+00:00",
  "photos": {
   "cuba": [
    "Eastern Cuba from space, Dec 24, 2026",
@@ -55,20 +55,20 @@
    "cov": [
     "NBC News",
     "Daily Wire",
-    "UPI",
     "CBS News",
+    "UPI",
     "Fox News"
    ],
    "es": {
     "h": "NBC News: Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad",
     "place": "Ucrania",
-    "p": "Titulares relacionados: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
+    "p": "Titulares relacionados: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. CBS News: “Rusia ataca Kiev con misiles después de que finalice el alto el fuego, dice el alcalde”.",
     "agree": "5 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
     "left": "Titulares: NBC News: “Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad”. CBS News: “Rusia ataca Kiev con misiles después de que finalice el alto el fuego, dice el alcalde”.",
     "center": "Titulares: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
     "right": "Titulares: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. Fox News: “Rusia lanza un ataque mortal con misiles balísticos contra Ucrania inmediatamente después de que termine el alto el fuego de Navidad”."
    },
-   "p": "Related headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”.",
+   "p": "Related headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. CBS News: “Russia attacks Kyiv with missiles after ceasefire ends, mayor says”.",
    "agree": "5 outlets have related headlines in this feed sample. Open the reports to check the details.",
    "left": [
     "Headlines: NBC News: “Russian strikes pummel Ukraine as Christmas ceasefire expires”. CBS News: “Russia attacks Kyiv with missiles after ceasefire ends, mayor says”.",
@@ -231,6 +231,11 @@
    "w": "https://www.huffpost.com",
    "i": [
     {
+     "t": "'This Quagmire Must End': Sen. Duckworth Renews Calls To End Iran War",
+     "u": "https://www.huffpost.com/entry/tammy-duckworth-iran-war-christmas-day-post_n_6b2f2009e4b08783e2774661",
+     "d": "2026-12-26T04:49:04+00:00"
+    },
+    {
      "t": "U.S. Warship Spotted Off Coast Of Cuba",
      "u": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
      "d": "2026-12-26T01:33:49+00:00"
@@ -239,11 +244,6 @@
      "t": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
      "u": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
      "d": "2026-12-26T01:19:58+00:00"
-    },
-    {
-     "t": "Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends",
-     "u": "https://www.huffpost.com/entry/russia-ukraine-war-christmas-ceasefire-ends_n_6b2f04ece4b08783e2773b3c",
-     "d": "2026-12-26T00:14:40+00:00"
     }
    ]
   },
@@ -323,19 +323,19 @@
    "w": "https://www.upi.com",
    "i": [
     {
+     "t": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/26/pakistan-al-jazeera-banned/9741798318174/",
+     "d": "2026-12-26T20:55:22+00:00"
+    },
+    {
+     "t": "Trump administration signals moves on Cuba; senators ally against it",
+     "u": "https://www.upi.com/Top_News/US/2026/12/26/trump-signals-cuba-senators-ally/7311798316335/",
+     "d": "2026-12-26T20:36:43+00:00"
+    },
+    {
      "t": "4 dead in Ukraine as Russia attacks after Christmas truce ends",
      "u": "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/",
      "d": "2026-12-26T16:16:53+00:00"
-    },
-    {
-     "t": "Finland suspects Russian military craft of violating airspace",
-     "u": "https://www.upi.com/Top_News/World-News/2026/12/25/finland-suspects-Russian-military-craft-violating-airspace/3241798238255/",
-     "d": "2026-12-25T23:24:04+00:00"
-    },
-    {
-     "t": "China again threatens retaliation if Trump signs chip export bill",
-     "u": "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243/",
-     "d": "2026-12-25T21:23:48+00:00"
     }
    ]
   },
@@ -439,11 +439,11 @@
    "i": [
     {
      "t": "Michael Savage to Newsmax: Eisenkot 'a Real War Hero'",
-     "u": "https://www.newsmax.com/politics/savage-israel-eisenkot/2026/12/26/id/1280770",
+     "u": "https://www.newsmax.com/politics/michael-savage-israel-gadi-eisenkot/2026/12/26/id/1280770",
      "d": "2026-12-26T18:23:55+00:00"
     },
     {
-     "t": "El-Sayed: Cuba Buildup Is a Diversion From Epstein Files",
+     "t": "Abdul El Sayed: Cuba Invasion About Epstein Files",
      "u": "https://www.newsmax.com/politics/abdul-el-sayed-cuba-epstein-files/2026/12/26/id/1280769",
      "d": "2026-12-26T18:23:17+00:00"
     },
@@ -480,6 +480,13 @@
  ],
  "spots": [
   {
+   "s": "center",
+   "n": "UPI",
+   "t": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
+   "es": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
+   "u": "https://www.upi.com/Top_News/World-News/2026/12/26/pakistan-al-jazeera-banned/9741798318174/"
+  },
+  {
    "s": "left",
    "n": "CBS News",
    "t": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
@@ -499,22 +506,9 @@
    "t": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
    "es": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
    "u": "https://www.ms.now/news/kwanzaa-holiday-black-history-christmas"
-  },
-  {
-   "s": "center",
-   "n": "UPI",
-   "t": "Olivia Rodrigo's 'You Seem Pretty Sad' tops U.S. album chart",
-   "es": "Olivia Rodrigo's 'You Seem Pretty Sad' tops U.S. album chart",
-   "u": "https://www.upi.com/Entertainment_News/Music/2026/12/26/olivia-rodrigo-you-seem-pretty-sad-tops-album-chart/4551798301901/"
   }
  ],
  "watch": [
-  {
-   "t": "Ukraine–Russia Christmas truce runs out",
-   "es": "Termina la tregua navideña entre Ucrania y Rusia",
-   "at": "2026-12-25T16:00:00-05:00",
-   "about": true
-  },
   {
    "t": "Second Ukraine–Russia holiday truce begins",
    "es": "Empieza la segunda tregua entre Ucrania y Rusia",
@@ -537,5 +531,6 @@
   }
  ],
  "alert": null,
- "war": []
+ "war": [],
+ "feedAt": "2026-12-26T21:14:21+00:00"
 }
