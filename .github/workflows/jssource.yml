@@ -1,0 +1,74 @@
+name: JSSource editions
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['jssource.py', 'test_jssource.py', '.github/workflows/jssource.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: jssource-editions
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test edition generation
+        run: python3 -m unittest test_jssource.py
+      - name: Read live headlines and translation cache
+        run: |
+          git fetch --depth 1 origin live
+          git show FETCH_HEAD:live.json > "$RUNNER_TEMP/live.json"
+          if git fetch --depth 1 origin world; then
+            git show FETCH_HEAD:i18n/es.json > "$RUNNER_TEMP/es.json" || echo '{}' > "$RUNNER_TEMP/es.json"
+          else
+            echo '{}' > "$RUNNER_TEMP/es.json"
+          fi
+      - name: Generate and validate edition
+        run: |
+          python3 jssource.py --live "$RUNNER_TEMP/live.json" --translations "$RUNNER_TEMP/es.json"
+          python3 validate.py
+      - name: Describe automatic editions on the site
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess
+          pairs = [
+              ('The 13th source. It blends the other 12 into one plain summary, then shows how each side tells the story. Written by AI, so open the links to check.', 'The 13th source groups related headlines from the other 12 outlets and shows coverage by side. Editions refresh automatically from public feeds. Open the links to check the reporting.'),
+              ('La fuente número 13. Mezcla las otras 12 en un resumen claro y muestra cómo lo cuenta cada lado. Lo escribe una IA, así que abre los enlaces para comprobarlo.', 'La fuente número 13 agrupa titulares relacionados de los otros 12 medios y muestra su cobertura por lado. Las ediciones se actualizan automáticamente con fuentes públicas.'),
+              ('JSSource is rewritten four times a day, and headlines refresh about once an hour.', 'JSSource editions refresh about every six hours, and headlines refresh about once an hour.'),
+              ('JSSource se reescribe cuatro veces al día y los titulares se actualizan más o menos cada hora.', 'Las ediciones de JSSource se actualizan cada seis horas y los titulares más o menos cada hora.'),
+              ('JSSource reads all 12 and writes the short version: what they agree on, then how each side frames it.', 'JSSource groups related headlines and shows linked coverage from each side. Headlines alone cannot establish agreement on the facts.'),
+              ('JSSource lee los 12 medios y escribe la versión corta: en qué coinciden y cómo lo enfoca cada lado.', 'JSSource agrupa titulares relacionados y muestra los enlaces de cada lado. Los titulares por sí solos no permiten establecer un acuerdo sobre los hechos.')]
+          changed = False
+          for name in ('app.js', 'index.html'):
+              p = Path(name)
+              s = p.read_text(encoding='utf-8')
+              for a, b in pairs:
+                  s = s.replace(a, b)
+              if s != p.read_text(encoding='utf-8'):
+                  p.write_text(s, encoding='utf-8')
+                  changed = True
+          if changed:
+              subprocess.run(['python3', 'stamp.py'], check=True)
+          PY
+      - name: Publish edition to main
+        run: |
+          git config user.name 'JS13 edition bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- news.json editions.json ed app.js index.html v.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish automated JSSource edition'
+          git push origin HEAD:main
+      - name: Request a Pages build for site changes
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo 'Pages build request unavailable; data is served from main.'
+
