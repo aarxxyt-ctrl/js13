@@ -7,7 +7,17 @@ from pathlib import Path
 
 SIDES = ('left', 'center', 'right')
 STOP = set('about after again against also amid and are says said says the this that with from for into over under than have has his her their they will would could should may new news report reports says its was were not but how why what who when where amid more out off all his she him you your now just first last says us world today after before amid live updates update people year years day days one two three says told'.split())
-ALIASES = {'US': ['United States', 'U.S.', 'America', 'American', 'Trump', 'Washington'], 'GB': ['UK', 'Britain', 'British', 'London'], 'RU': ['Russia', 'Russian', 'Moscow', 'Putin'], 'UA': ['Ukraine', 'Ukrainian', 'Kyiv', 'Zelenskyy'], 'CN': ['China', 'Chinese', 'Beijing'], 'IR': ['Iran', 'Iranian', 'Tehran'], 'IL': ['Israel', 'Israeli'], 'PS': ['Gaza', 'Palestinian', 'Palestine'], 'KP': ['North Korea', 'Pyongyang'], 'KR': ['South Korea', 'Seoul']}
+ALIASES = {'US': ['United States', 'U.S.', 'America', 'American'], 'GB': ['UK', 'Britain', 'British', 'London'], 'RU': ['Russia', 'Russian', 'Moscow'], 'UA': ['Ukraine', 'Ukrainian', 'Kyiv'], 'CN': ['China', 'Chinese', 'Beijing'], 'IR': ['Iran', 'Iranian', 'Tehran'], 'IL': ['Israel', 'Israeli'], 'PS': ['Gaza', 'Palestinian', 'Palestine'], 'KP': ['North Korea', 'Pyongyang'], 'KR': ['South Korea', 'Seoul']}
+TOPICS = [
+    r'warship|warships|navy|naval|carrier|carriers|tanker|tankers',
+    r'ceasefire|truce|armistice|cease-fire',
+    r'strikes|strike|attacks|attack|bombing|missiles|missile|drones|drone',
+    r'invasion|invade|invading|intervention',
+    r'tariffs|tariff|trade|exports|imports|sanctions',
+    r'election|elections|vote|voting|ballot|ballots',
+    r'budget|spending|funding',
+    r'earthquake|earthquakes|flood|floods|storm|hurricane']
+TOPIC_RX = [re.compile(r'\b(?:' + t + r')\b', re.I) for t in TOPICS]
 
 def read(path, default=None):
     try:
@@ -61,16 +71,23 @@ def build(old, live, countries, translations, now):
             if not t or not u.startswith('https://') or re.search(r'/opinions?/|/opinion/|^opinion\b', u + ' ' + t, re.I):
                 continue
             matched = [l for l in locs if l[4].search(t)]
+            matched.sort(key=lambda l: l[4].search(t).start())
             items.append(dict(n=n, s=side[n], t=t, u=u, d=d, rank=rank, w=words(t), loc=matched))
     def related(a, b):
+        if not a['loc'] or not b['loc'] or a['loc'][0][0] != b['loc'][0][0]:
+            return False
         shared = a['w'] & b['w']
-        return len(shared) >= 3 or (len(shared) >= 2 and bool({l[0] for l in a['loc']} & {l[0] for l in b['loc']}))
+        # Require specific shared terms or a matching event category within the same country.
+        names = words(a['loc'][0][1]) | {'russian', 'ukrainian', 'chinese', 'iranian', 'israeli'}
+        shared -= names | {'trump', 'biden', 'president', 'government', 'military', 'action', 'warning', 'fears'}
+        same_topic = any(rx.search(a['t']) and rx.search(b['t']) for rx in TOPIC_RX)
+        return len(shared) >= 2 or (len(shared) >= 1 and same_topic)
     def translated(t):
         v = translations.get(t)
         return v if isinstance(v, str) and v else t
     candidates = []
     for a in items:
-        if not a['loc']:
+        if not a['loc'] or ';' in a['t']:
             continue
         group = [a]
         for b in sorted(items, key=lambda x: (x['rank'], -x['d'].timestamp())):
@@ -82,9 +99,9 @@ def build(old, live, countries, translations, now):
         score = 4 * sides + len(group) - a['rank'] / 5 - (now - a['d']).total_seconds() / 86400
         candidates.append((score, a, group))
     candidates.sort(key=lambda x: x[0], reverse=True)
-    blend, used, used_words = [], set(), []
+    blend, used, used_words, used_places = [], set(), [], set()
     for _, a, group in candidates:
-        if any(len(a['w'] & w) >= 3 for w in used_words) or a['u'] in used:
+        if a['loc'][0][0] in used_places or any(len(a['w'] & w) >= 3 for w in used_words) or a['u'] in used:
             continue
         loc = a['loc'][0]
         code, place, place_es, coords, _ = loc
@@ -105,6 +122,7 @@ def build(old, live, countries, translations, now):
             b[s] = ('Headlines: ' + ' '.join(f"{x['n']}: “{x['t']}”." for x in rows), [[x['n'], x['u']] for x in rows])
             b['es'][s] = 'Titulares: ' + ' '.join(f"{x['n']}: “{translated(x['t'])}”." for x in rows)
         blend.append(b)
+        used_places.add(code)
         used.update(x['u'] for x in group)
         used_words.append(a['w'])
         if len(blend) == 6:
