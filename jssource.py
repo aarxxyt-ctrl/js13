@@ -174,9 +174,6 @@ def main():
     old = read('news.json')
     live = read(args.live, {})
     editions = read('editions.json', [])
-    if editions and date(editions[0].get('at')) and now - date(editions[0]['at']) < timedelta(hours=2):
-        print('An edition was published recently; skipping')
-        return
     news = build(old, live, read('countries.json', {}), read(args.translations, {}) if args.translations else {}, now)
     ident = now.strftime('%Y-%m-%d-%H%M')
     new_editions = [dict(id=ident, at=news['updated'])] + [x for x in editions if x['id'] != ident]
