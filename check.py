@@ -1,4 +1,4 @@
-"""Reads the outlets' public news feeds. Refreshes headlines about once an hour, and
+"""Reads the outlets' public news feeds. Refreshes headlines about every 30 minutes, and
 flags possible major war news for a second check by Claude. It never turns the bar red itself."""
 import json, re, sys, html, urllib.request
 import xml.etree.ElementTree as ET
@@ -96,7 +96,7 @@ def main(old, new):
     c = spot(heads, now)
     if c: c['since'] = (o.get('check') or {}).get('since') or now.isoformat(timespec='seconds')
     print('Possible major event:', c)
-    stale = not o.get('at') or now - datetime.fromisoformat(o['at']) > timedelta(minutes=52)
+    stale = not o.get('at') or now - datetime.fromisoformat(o['at']) > timedelta(minutes=25)
     if not stale and bool(c) == bool(o.get('check')) and (not c or c['place'] == o['check']['place']): return
     if not any(heads.values()): return
     def pick(m):
@@ -109,3 +109,4 @@ def main(old, new):
     json.dump(dict(at=now.isoformat(timespec='seconds'), sources=src, check=c, more=more), open(new, 'w'), ensure_ascii=False, indent=1)
 
 if __name__ == '__main__': main(*sys.argv[1:3])
+
