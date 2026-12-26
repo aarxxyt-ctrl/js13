@@ -1,7 +1,7 @@
 name: JSSource editions
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
   push:
     paths: ['jssource.py', 'test_jssource.py', '.github/workflows/jssource.yml']
@@ -40,6 +40,8 @@ jobs:
           from pathlib import Path
           import subprocess
           pairs = [
+              ('JSSource editions refresh about every six hours, and headlines refresh about once an hour.', 'JSSource checks for new editions every 30 minutes. Headlines refresh about every 30 minutes.'),
+              ('Las ediciones de JSSource se actualizan cada seis horas y los titulares más o menos cada hora.', 'JSSource busca nuevas ediciones cada 30 minutos. Los titulares se actualizan aproximadamente cada 30 minutos.'),
               ('The 13th source. It blends the other 12 into one plain summary, then shows how each side tells the story. Written by AI, so open the links to check.', 'The 13th source groups related headlines from the other 12 outlets and shows coverage by side. Editions refresh automatically from public feeds. Open the links to check the reporting.'),
               ('La fuente número 13. Mezcla las otras 12 en un resumen claro y muestra cómo lo cuenta cada lado. Lo escribe una IA, así que abre los enlaces para comprobarlo.', 'La fuente número 13 agrupa titulares relacionados de los otros 12 medios y muestra su cobertura por lado. Las ediciones se actualizan automáticamente con fuentes públicas.'),
               ('JSSource is rewritten four times a day, and headlines refresh about once an hour.', 'JSSource editions refresh about every six hours, and headlines refresh about once an hour.'),
