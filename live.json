@@ -1,0 +1,946 @@
+{
+ "at": "2026-12-26T21:14:21+00:00",
+ "sources": {
+  "MS NOW": [
+   {
+    "t": "U.S. sends warning shot to Cuba, raising fears of military action",
+    "u": "https://www.ms.now/news/mike-waltz-trump-cuba-us-military-action",
+    "d": "2026-12-26T18:28:48+00:00"
+   },
+   {
+    "t": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
+    "u": "https://www.ms.now/news/kwanzaa-holiday-black-history-christmas",
+    "d": "2026-12-26T19:14:49+00:00"
+   },
+   {
+    "t": "Course-correcting at the Justice Department",
+    "u": "https://www.ms.now/criminal-justice/rachel-maddow-book-justice-department-integrity",
+    "d": "2026-12-26T12:32:02+00:00"
+   }
+  ],
+  "HuffPost": [
+   {
+    "t": "'This Quagmire Must End': Sen. Duckworth Renews Calls To End Iran War",
+    "u": "https://www.huffpost.com/entry/tammy-duckworth-iran-war-christmas-day-post_n_6b2f2009e4b08783e2774661",
+    "d": "2026-12-26T04:49:04+00:00"
+   },
+   {
+    "t": "U.S. Warship Spotted Off Coast Of Cuba",
+    "u": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+    "d": "2026-12-26T01:33:49+00:00"
+   },
+   {
+    "t": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+    "u": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
+    "d": "2026-12-26T01:19:58+00:00"
+   }
+  ],
+  "NBC News": [
+   {
+    "t": "U.S. warship spotted near Cuba as Trump weighs military action",
+    "u": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+    "d": "2026-12-26T16:37:42+00:00"
+   },
+   {
+    "t": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+    "u": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+    "d": "2026-12-26T11:17:02+00:00"
+   },
+   {
+    "t": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+    "u": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+    "d": "2026-12-25T13:59:48+00:00"
+   }
+  ],
+  "CBS News": [
+   {
+    "t": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
+    "u": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
+    "d": "2026-12-26T20:01:47+00:00"
+   },
+   {
+    "t": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+    "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+    "d": "2026-12-26T15:53:03+00:00"
+   },
+   {
+    "t": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+    "u": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+    "d": "2026-12-26T15:50:00+00:00"
+   }
+  ],
+  "The Hill": [
+   {
+    "t": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+    "u": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+    "d": "2026-12-26T19:39:27+00:00"
+   },
+   {
+    "t": "El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues",
+    "u": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
+    "d": "2026-12-26T17:05:06+00:00"
+   },
+   {
+    "t": "Trump enters lame-duck era with depleted ambassador corps",
+    "u": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
+    "d": "2026-12-26T17:00:00+00:00"
+   }
+  ],
+  "UPI": [
+   {
+    "t": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
+    "u": "https://www.upi.com/Top_News/World-News/2026/12/26/pakistan-al-jazeera-banned/9741798318174/",
+    "d": "2026-12-26T20:55:22+00:00"
+   },
+   {
+    "t": "Trump administration signals moves on Cuba; senators ally against it",
+    "u": "https://www.upi.com/Top_News/US/2026/12/26/trump-signals-cuba-senators-ally/7311798316335/",
+    "d": "2026-12-26T20:36:43+00:00"
+   },
+   {
+    "t": "4 dead in Ukraine as Russia attacks after Christmas truce ends",
+    "u": "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/",
+    "d": "2026-12-26T16:16:53+00:00"
+   }
+  ],
+  "NewsNation": [
+   {
+    "t": "Trump enters lame-duck era with depleted ambassador corps",
+    "u": "https://www.newsnationnow.com/politics/trump-lame-duck-presidency-embassy-ambassador/",
+    "d": "2026-12-26T18:55:45+00:00"
+   },
+   {
+    "t": "Four tankers catch fire near Strait of Hormuz, Iran's military says",
+    "u": "https://www.newsnationnow.com/world/four-tankers-fire-strait-of-hormuz/",
+    "d": "2026-12-26T14:24:19+00:00"
+   },
+   {
+    "t": "Russian attacks kill 1, injure 13 as Christmas ceasefire ends",
+    "u": "https://www.newsnationnow.com/world/russia-at-war/russian-attacks-christmas-ceasefire-ends/",
+    "d": "2026-12-26T11:45:31+00:00"
+   }
+  ],
+  "Euronews": [
+   {
+    "t": "Ukrainian families honour fallen soldiers in Lviv cemetery on Christmas Eve",
+    "u": "https://www.euronews.com/video/2026/12/25/ukrainian-families-honour-fallen-soldiers-in-lviv-cemetery-on-christmas-eve",
+    "d": "2026-12-25T09:59:02+00:00"
+   },
+   {
+    "t": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+    "u": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+    "d": "2026-12-25T09:03:19+00:00"
+   },
+   {
+    "t": "Syrian Christians celebrate third Christmas after al-Assad's fall",
+    "u": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
+    "d": "2026-12-24T16:11:33+00:00"
+   }
+  ],
+  "Fox News": [
+   {
+    "t": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+    "u": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+    "d": "2026-12-26T18:57:04+00:00"
+   },
+   {
+    "t": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+    "u": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+    "d": "2026-12-26T15:25:28+00:00"
+   },
+   {
+    "t": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+    "u": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+    "d": "2026-12-26T13:32:25+00:00"
+   }
+  ],
+  "Daily Wire": [
+   {
+    "t": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+    "u": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
+    "d": "2026-12-26T09:44:43+00:00"
+   },
+   {
+    "t": "Qatari Cash Backs Hollywood Studio Pushing Anti-Israel Documentary",
+    "u": "https://www.dailywire.com/news/qatari-cash-backs-hollywood-studio-pushing-anti-israel-documentary",
+    "d": "2026-12-25T09:16:45+00:00"
+   },
+   {
+    "t": "Trump To Troops On Christmas: ‘I Love Being With All Of You’",
+    "u": "https://www.dailywire.com/news/trump-to-troops-on-christmas-i-love-being-with-all-of-you",
+    "d": "2026-12-24T20:05:23+00:00"
+   }
+  ],
+  "Newsmax": [
+   {
+    "t": "Michael Savage to Newsmax: Eisenkot 'a Real War Hero'",
+    "u": "https://www.newsmax.com/politics/michael-savage-israel-gadi-eisenkot/2026/12/26/id/1280770",
+    "d": "2026-12-26T18:23:55+00:00"
+   },
+   {
+    "t": "Abdul El Sayed: Cuba Invasion About Epstein Files",
+    "u": "https://www.newsmax.com/politics/abdul-el-sayed-cuba-epstein-files/2026/12/26/id/1280769",
+    "d": "2026-12-26T18:23:17+00:00"
+   },
+   {
+    "t": "Report: Carmakers Doubt Canada Car Tariff Will Double",
+    "u": "https://www.newsmax.com/politics/donald-trump-auto-canada/2026/12/25/id/1280728",
+    "d": "2026-12-25T21:50:00+00:00"
+   }
+  ],
+  "Daily Caller": [
+   {
+    "t": "Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
+    "u": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation",
+    "d": "2026-12-26T20:00:33+00:00"
+   },
+   {
+    "t": "Russia Decrees Massive Military Draft On Christmas Day",
+    "u": "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree",
+    "d": "2026-12-26T16:34:17+00:00"
+   },
+   {
+    "t": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
+    "u": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
+    "d": "2026-12-25T17:05:40+00:00"
+   }
+  ]
+ },
+ "check": null,
+ "more": {
+  "MS NOW": [
+   {
+    "t": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
+    "u": "https://www.ms.now/news/kwanzaa-holiday-black-history-christmas",
+    "d": "2026-12-26T19:14:49+00:00"
+   },
+   {
+    "t": "U.S. sends warning shot to Cuba, raising fears of military action",
+    "u": "https://www.ms.now/news/mike-waltz-trump-cuba-us-military-action",
+    "d": "2026-12-26T18:28:48+00:00"
+   },
+   {
+    "t": "Course-correcting at the Justice Department",
+    "u": "https://www.ms.now/criminal-justice/rachel-maddow-book-justice-department-integrity",
+    "d": "2026-12-26T12:32:02+00:00"
+   },
+   {
+    "t": "Your credit card interest rate will be a major battle in Congress next year",
+    "u": "https://www.ms.now/opinion/congress-credit-card-interest-rate-cap",
+    "d": "2026-12-26T11:00:00+00:00"
+   },
+   {
+    "t": "The hegemonic masculinity of Nick Cannon",
+    "u": "https://www.ms.now/opinion/nick-cannon-netflix-raising-the-cannons-toxic-masculinity",
+    "d": "2026-12-26T11:00:00+00:00"
+   },
+   {
+    "t": "House Democrats’ biggest majority in decades could set the 2028 agenda",
+    "u": "https://www.ms.now/news/house-democrats-majority-2028-blue-dogs-dsa",
+    "d": "2026-12-26T10:00:00+00:00"
+   },
+   {
+    "t": "Why Americans need ‘Emily in Paris’ so much right now",
+    "u": "https://www.ms.now/opinion/netflix-emily-in-paris-lily-collins-series-finale-season-6",
+    "d": "2026-12-25T12:00:00+00:00"
+   },
+   {
+    "t": "DOJ says fraud is a priority, but Trump has pardoned more than 100 of those convicted of it",
+    "u": "https://www.ms.now/news/doj-says-fraud-is-a-priority-but-trump-has-pardoned-more-than-100-of-those-convicted-of-it",
+    "d": "2026-12-25T11:00:00+00:00"
+   },
+   {
+    "t": "The 50-year-old law putting Trump’s immigration crackdown to the test",
+    "u": "https://www.ms.now/news/news-analysis/trump-immigration-crackdown-doj-ice-lawsuit",
+    "d": "2026-12-25T11:00:00+00:00"
+   },
+   {
+    "t": "John McEntee is well-positioned to make JD Vance’s life very hard",
+    "u": "https://www.ms.now/opinion/john-mcentee-2028-president-dark-horse-jd-vance-rubio",
+    "d": "2026-12-25T11:00:00+00:00"
+   }
+  ],
+  "HuffPost": [
+   {
+    "t": "After Stunning Blue Wave, Trump Remains Fixated On One Thing",
+    "u": "https://www.huffpost.com/entry/trump-fixation-construction-white-house_n_6b2065e9e4b0a3b641e96722",
+    "d": "2026-12-26T12:00:17+00:00"
+   },
+   {
+    "t": "'This Quagmire Must End': Sen. Duckworth Renews Calls To End Iran War",
+    "u": "https://www.huffpost.com/entry/tammy-duckworth-iran-war-christmas-day-post_n_6b2f2009e4b08783e2774661",
+    "d": "2026-12-26T04:49:04+00:00"
+   },
+   {
+    "t": "U.S. Warship Spotted Off Coast Of Cuba",
+    "u": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+    "d": "2026-12-26T01:33:49+00:00"
+   },
+   {
+    "t": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+    "u": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
+    "d": "2026-12-26T01:19:58+00:00"
+   },
+   {
+    "t": "Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends",
+    "u": "https://www.huffpost.com/entry/russia-ukraine-war-christmas-ceasefire-ends_n_6b2f04ece4b08783e2773b3c",
+    "d": "2026-12-26T00:14:40+00:00"
+   },
+   {
+    "t": "Pope Leo Issues Christmas 'Wake-up' Call Over AI And Global Wars",
+    "u": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
+    "d": "2026-12-25T18:57:09+00:00"
+   },
+   {
+    "t": "Trump Questions Suspected Russian Sabotage Behind Serbia Blasts",
+    "u": "https://www.huffpost.com/entry/trump-serbia-blast_n_6b2eb490e4b0a3316b8646ff",
+    "d": "2026-12-25T18:37:02+00:00"
+   },
+   {
+    "t": "A Running List Of The Totally Real, Not At All Fake Awards Donald Trump Has Received",
+    "u": "https://www.huffpost.com/entry/running-list-of-fake-awards-donald-trump-has-received_n_6b295f0ee4b0abd3a8e83983",
+    "d": "2026-12-25T14:40:17+00:00"
+   },
+   {
+    "t": "'He Doesn't Know Where He Is': Trump's Awareness Makes For A Perfect Christmas Gaffe",
+    "u": "https://www.huffpost.com/entry/trump-christmas-white-house-mar-a-lago_n_6b2e4aebe4b03813b7a6c316",
+    "d": "2026-12-25T14:26:00+00:00"
+   },
+   {
+    "t": "How Hot Rotisserie Chickens Conquered Capitol Hill",
+    "u": "https://www.huffpost.com/entry/how-hot-rotisserie-chickens-conquered-capitol-hill_n_6b202d09e4b0ae36ddec161c",
+    "d": "2026-12-25T13:00:18+00:00"
+   },
+   {
+    "t": "Trump Says 'That's Terrible' When Kid Hits Him And Melania With Humbling Reply",
+    "u": "https://www.huffpost.com/entry/trump-did-you-ever-hear-of-melania-santa-claus-christmas_n_6b2e4455e4b08783e277237d",
+    "d": "2026-12-25T12:48:13+00:00"
+   },
+   {
+    "t": "Finnish President Says Downed Object Was Likely A Russian Cruise Missile",
+    "u": "https://www.huffpost.com/entry/finland-russia-downed-object_n_6b2e617ee4b08783e2772782",
+    "d": "2026-12-25T12:36:33+00:00"
+   }
+  ],
+  "NBC News": [
+   {
+    "t": "U.S. warship spotted near Cuba as Trump weighs military action",
+    "u": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+    "d": "2026-12-26T16:37:42+00:00"
+   },
+   {
+    "t": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+    "u": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+    "d": "2026-12-26T11:17:02+00:00"
+   },
+   {
+    "t": "King Charles calls for humanity amid the growth of AI in Christmas message",
+    "u": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
+    "d": "2026-12-25T20:06:18+00:00"
+   },
+   {
+    "t": "New law on Epstein files sparks fight between Democrats and DOJ",
+    "u": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
+    "d": "2026-12-25T19:59:01+00:00"
+   },
+   {
+    "t": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+    "u": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
+    "d": "2026-12-25T18:31:56+00:00"
+   },
+   {
+    "t": "King Charles delivers Christmas message from his home for the first time",
+    "u": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+    "d": "2026-12-25T15:01:40+00:00"
+   },
+   {
+    "t": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+    "u": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+    "d": "2026-12-25T13:59:48+00:00"
+   },
+   {
+    "t": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+    "u": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+    "d": "2026-12-25T11:20:31+00:00"
+   },
+   {
+    "t": "Trump says he will sign chips export control bill",
+    "u": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
+    "d": "2026-12-24T23:52:34+00:00"
+   },
+   {
+    "t": "Trump tells NBC News he won't veto chip export controls bill",
+    "u": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
+    "d": "2026-12-24T18:45:53+00:00"
+   },
+   {
+    "t": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+    "u": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+    "d": "2026-12-24T14:40:44+00:00"
+   },
+   {
+    "t": "Massachusetts Gov. Maura Healey opts in to Trump-backed school tax credit program",
+    "u": "https://www.nbcnews.com/politics/trump-administration/massachusetts-gov-maura-healey-opts-trump-backed-school-tax-credit-pro-rcna616215",
+    "d": "2026-12-23T23:00:59+00:00"
+   }
+  ],
+  "CBS News": [
+   {
+    "t": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
+    "u": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
+    "d": "2026-12-26T20:01:47+00:00"
+   },
+   {
+    "t": "Busy beavers protect a London tube station from floodwaters",
+    "u": "https://www.cbsnews.com/video/busy-beavers-protect-a-london-tube-station-from-floodwaters/",
+    "d": "2026-12-26T17:03:24+00:00"
+   },
+   {
+    "t": "20 women killed in Nigeria stampede during Christmas food distribution",
+    "u": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+    "d": "2026-12-26T16:20:44+00:00"
+   },
+   {
+    "t": "The biggest headlines from 2026",
+    "u": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026/",
+    "d": "2026-12-26T16:07:13+00:00"
+   },
+   {
+    "t": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+    "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+    "d": "2026-12-26T15:53:03+00:00"
+   },
+   {
+    "t": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+    "u": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+    "d": "2026-12-26T15:50:00+00:00"
+   },
+   {
+    "t": "Russia resumes strikes on Ukraine as holiday truce ends",
+    "u": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
+    "d": "2026-12-26T15:43:00+00:00"
+   },
+   {
+    "t": "12/26: CBS Saturday Morning",
+    "u": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+    "d": "2026-12-26T14:00:00+00:00"
+   },
+   {
+    "t": "Boko Haram attack kills 56 Chadian soldiers, army says",
+    "u": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
+    "d": "2026-12-26T10:49:23+00:00"
+   },
+   {
+    "t": "Ukrainian mother determined to keep holiday spirit despite war",
+    "u": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+    "d": "2026-12-26T05:15:20+00:00"
+   },
+   {
+    "t": "\"60 Minutes\" reports on the human towers of Catalonia, Spain",
+    "u": "https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/",
+    "d": "2026-12-26T00:53:55+00:00"
+   },
+   {
+    "t": "Trump marks Christmas with holiday greetings and political grievances",
+    "u": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
+    "d": "2026-12-26T00:40:51+00:00"
+   }
+  ],
+  "The Hill": [
+   {
+    "t": "Carville says Rubio has 'more skill' than he thought",
+    "u": "https://thehill.com/homenews/campaign/6302754-carville-praises-rubio-skill/",
+    "d": "2026-12-26T20:00:17+00:00"
+   },
+   {
+    "t": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+    "u": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+    "d": "2026-12-26T19:39:27+00:00"
+   },
+   {
+    "t": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
+    "u": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/",
+    "d": "2026-12-26T18:16:13+00:00"
+   },
+   {
+    "t": "2027 could be the year America falls apart",
+    "u": "https://thehill.com/opinion/technology/6301644-ai-cyberattack-threat-2027/",
+    "d": "2026-12-26T18:00:00+00:00"
+   },
+   {
+    "t": "El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues",
+    "u": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
+    "d": "2026-12-26T17:05:06+00:00"
+   },
+   {
+    "t": "Trump enters lame-duck era with depleted ambassador corps",
+    "u": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
+    "d": "2026-12-26T17:00:00+00:00"
+   },
+   {
+    "t": "Right and left should unite to defend Melania Trump against Massie's smear",
+    "u": "https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/",
+    "d": "2026-12-26T17:00:00+00:00"
+   },
+   {
+    "t": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
+    "u": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+    "d": "2026-12-26T16:14:11+00:00"
+   },
+   {
+    "t": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+    "u": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
+    "d": "2026-12-26T16:01:09+00:00"
+   },
+   {
+    "t": "End the economic war on Iran too",
+    "u": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+    "d": "2026-12-26T16:00:00+00:00"
+   },
+   {
+    "t": "The taxman cometh: Democrats move to ensure free speech is not free",
+    "u": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+    "d": "2026-12-26T15:00:00+00:00"
+   },
+   {
+    "t": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+    "u": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+    "d": "2026-12-26T14:58:04+00:00"
+   }
+  ],
+  "UPI": [
+   {
+    "t": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
+    "u": "https://www.upi.com/Top_News/World-News/2026/12/26/pakistan-al-jazeera-banned/9741798318174/",
+    "d": "2026-12-26T20:55:22+00:00"
+   },
+   {
+    "t": "Trump administration signals moves on Cuba; senators ally against it",
+    "u": "https://www.upi.com/Top_News/US/2026/12/26/trump-signals-cuba-senators-ally/7311798316335/",
+    "d": "2026-12-26T20:36:43+00:00"
+   },
+   {
+    "t": "Olivia Rodrigo's 'You Seem Pretty Sad' tops U.S. album chart",
+    "u": "https://www.upi.com/Entertainment_News/Music/2026/12/26/olivia-rodrigo-you-seem-pretty-sad-tops-album-chart/4551798301901/",
+    "d": "2026-12-26T18:04:36+00:00"
+   },
+   {
+    "t": "39 dead after back-to-back stampedes for Christmas food",
+    "u": "https://www.upi.com/Top_News/World-News/2026/12/26/nigeria-2-stampedes-39-dead/8981798306699/",
+    "d": "2026-12-26T17:44:35+00:00"
+   },
+   {
+    "t": "Look: Hilary Swank gives birth to third child",
+    "u": "https://www.upi.com/Entertainment_News/2026/12/26/hilary-swank-gives-birth-baby-number-three/2251798297874/",
+    "d": "2026-12-26T16:17:25+00:00"
+   },
+   {
+    "t": "4 dead in Ukraine as Russia attacks after Christmas truce ends",
+    "u": "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/",
+    "d": "2026-12-26T16:16:53+00:00"
+   },
+   {
+    "t": "On This Day, Dec. 26: Shenandoah National Park established in Virginia",
+    "u": "https://www.upi.com/Top_News/2026/12/26/On-This-Day-Shenandoah-National-Park-established-in-Virginia/3871798252419/",
+    "d": "2026-12-26T08:00:06+00:00"
+   },
+   {
+    "t": "Famous birthdays for Dec. 26: Temuera Morrison, Eden Sher",
+    "u": "https://www.upi.com/Entertainment_News/2026/12/26/Famous-birthdays-for-Dec-26-Temuera-Morrison-Eden-Sher/4601798252452/",
+    "d": "2026-12-26T08:00:06+00:00"
+   },
+   {
+    "t": "1 likely killed, 10 hurt in two Christmas house explosions in Germany",
+    "u": "https://www.upi.com/Top_News/World-News/2026/12/25/germany-1-likely-killed-10-hurt-two-Christmas-house-explosions/7931798245038/",
+    "d": "2026-12-26T01:41:39+00:00"
+   },
+   {
+    "t": "Finland suspects Russian military craft of violating airspace",
+    "u": "https://www.upi.com/Top_News/World-News/2026/12/25/finland-suspects-Russian-military-craft-violating-airspace/3241798238255/",
+    "d": "2026-12-25T23:24:04+00:00"
+   },
+   {
+    "t": "Virginia zoo welcomes male pygmy hippo born ahead of Christmas",
+    "u": "https://www.upi.com/Top_News/US/2026/12/25/virginia-richmond-metro-zoo-pygmy-hippo/3561798234751/",
+    "d": "2026-12-25T21:47:17+00:00"
+   },
+   {
+    "t": "China again threatens retaliation if Trump signs chip export bill",
+    "u": "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243/",
+    "d": "2026-12-25T21:23:48+00:00"
+   }
+  ],
+  "NewsNation": [
+   {
+    "t": "68 deaths reported among GLP-1 users with pancreatitis, analysis finds",
+    "u": "https://www.newsnationnow.com/health/weight-loss-ozempic-mounjaro-pancreatitis-deaths/",
+    "d": "2026-12-26T20:46:16+00:00"
+   },
+   {
+    "t": "Trump enters lame-duck era with depleted ambassador corps",
+    "u": "https://www.newsnationnow.com/politics/trump-lame-duck-presidency-embassy-ambassador/",
+    "d": "2026-12-26T18:55:45+00:00"
+   },
+   {
+    "t": "Insurance refused to pay for a toddler’s $335,000 heart surgery",
+    "u": "https://www.newsnationnow.com/health/insurance-toddler-heart-surgery/",
+    "d": "2026-12-26T18:49:24+00:00"
+   },
+   {
+    "t": "Trump and Federal Reserve set for confrontation in 2027",
+    "u": "https://www.newsnationnow.com/politics/trump-federal-reserve/",
+    "d": "2026-12-26T18:41:25+00:00"
+   },
+   {
+    "t": "Virginia’s former governor struck deal to preserve Confederate statues: Report",
+    "u": "https://www.newsnationnow.com/politics/virginia-governor-confederate-statue/",
+    "d": "2026-12-26T18:36:12+00:00"
+   },
+   {
+    "t": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
+    "u": "https://www.newsnationnow.com/cybersecurity/linkedin-founder-cybersecurity-apocalypse-2027/",
+    "d": "2026-12-26T18:29:05+00:00"
+   },
+   {
+    "t": "NASA rolls out its moon rocket ahead of Artemis III test",
+    "u": "https://www.newsnationnow.com/space/nasa-space-artemis-iii-rocket-moon/",
+    "d": "2026-12-26T17:57:14+00:00"
+   },
+   {
+    "t": "Woman uses secret hand signal to escape abuse while shopping",
+    "u": "https://www.newsnationnow.com/crime/woman-domestic-violence-hand-signal-store-man-arrest-england/",
+    "d": "2026-12-26T17:53:07+00:00"
+   },
+   {
+    "t": "Most Gen Z-ers turning 30 are renting, single and optimistic about life: Survey",
+    "u": "https://www.newsnationnow.com/business/your-money/gen-z-survey-30/",
+    "d": "2026-12-26T17:41:25+00:00"
+   },
+   {
+    "t": "These are the gifts that are returned the most after Christmas",
+    "u": "https://www.newsnationnow.com/business/your-money/returns-gifts-christmas-shopping/",
+    "d": "2026-12-26T14:34:35+00:00"
+   },
+   {
+    "t": "Four tankers catch fire near Strait of Hormuz, Iran's military says",
+    "u": "https://www.newsnationnow.com/world/four-tankers-fire-strait-of-hormuz/",
+    "d": "2026-12-26T14:24:19+00:00"
+   },
+   {
+    "t": "Russian attacks kill 1, injure 13 as Christmas ceasefire ends",
+    "u": "https://www.newsnationnow.com/world/russia-at-war/russian-attacks-christmas-ceasefire-ends/",
+    "d": "2026-12-26T11:45:31+00:00"
+   }
+  ],
+  "Euronews": [
+   {
+    "t": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+    "u": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
+    "d": "2026-12-26T19:36:14+00:00"
+   },
+   {
+    "t": "Latest news bulletin | December 26th, 2026 – Evening",
+    "u": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
+    "d": "2026-12-26T17:00:26+00:00"
+   },
+   {
+    "t": "Japan agrees in principle to raise US troop-hosting payments by 57%",
+    "u": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
+    "d": "2026-12-26T13:34:44+00:00"
+   },
+   {
+    "t": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+    "u": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+    "d": "2026-12-26T13:09:31+00:00"
+   },
+   {
+    "t": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+    "u": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+    "d": "2026-12-26T11:16:16+00:00"
+   },
+   {
+    "t": "Latest news bulletin | December 26th, 2026 – Midday",
+    "u": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
+    "d": "2026-12-26T11:00:15+00:00"
+   },
+   {
+    "t": "Latest news bulletin | December 26th, 2026 – Morning",
+    "u": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-morning",
+    "d": "2026-12-26T06:00:32+00:00"
+   },
+   {
+    "t": "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
+    "u": "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake",
+    "d": "2026-12-25T19:36:27+00:00"
+   },
+   {
+    "t": "Latest news bulletin | December 25th, 2026 – Evening",
+    "u": "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening",
+    "d": "2026-12-25T17:00:26+00:00"
+   },
+   {
+    "t": "Japan approves a record €77.3 billion defence budget",
+    "u": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+    "d": "2026-12-25T16:29:51+00:00"
+   },
+   {
+    "t": "King Charles III leads royal family at Sandringham Christmas service",
+    "u": "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
+    "d": "2026-12-25T15:00:53+00:00"
+   },
+   {
+    "t": "Uzbekistan's president honours world chess champion Sindarov and sets €430bn GDP target in annual address",
+    "u": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
+    "d": "2026-12-25T14:42:15+00:00"
+   }
+  ],
+  "Fox News": [
+   {
+    "t": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+    "u": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
+    "d": "2026-12-26T19:36:39+00:00"
+   },
+   {
+    "t": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings",
+    "u": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
+    "d": "2026-12-26T19:00:07+00:00"
+   },
+   {
+    "t": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+    "u": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+    "d": "2026-12-26T18:57:04+00:00"
+   },
+   {
+    "t": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+    "u": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
+    "d": "2026-12-26T17:44:10+00:00"
+   },
+   {
+    "t": "Trump administration warns American tourists of reported Christmas ban in Maldives",
+    "u": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives",
+    "d": "2026-12-26T16:36:45+00:00"
+   },
+   {
+    "t": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
+    "u": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
+    "d": "2026-12-26T16:00:31+00:00"
+   },
+   {
+    "t": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
+    "u": "https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
+    "d": "2026-12-26T15:50:20+00:00"
+   },
+   {
+    "t": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+    "u": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+    "d": "2026-12-26T15:25:28+00:00"
+   },
+   {
+    "t": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+    "u": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+    "d": "2026-12-26T13:32:25+00:00"
+   },
+   {
+    "t": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+    "u": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+    "d": "2026-12-26T13:06:43+00:00"
+   },
+   {
+    "t": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+    "u": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
+    "d": "2026-12-26T13:00:05+00:00"
+   },
+   {
+    "t": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+    "u": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
+    "d": "2026-12-26T11:00:07+00:00"
+   }
+  ],
+  "Daily Wire": [
+   {
+    "t": "Trump Administration Offers Help To Americans As Maldives Christmas Ban Sparks Outcry",
+    "u": "https://www.dailywire.com/news/trump-administration-offers-help-to-americans-as-maldives-christmas-ban-sparks-outcry",
+    "d": "2026-12-26T15:02:47+00:00"
+   },
+   {
+    "t": "Talarico’s Church Scrubs ‘King’ And ‘Lord’ Jesus From Christmas Hymns For ‘Inclusive Language’",
+    "u": "https://www.dailywire.com/news/talaricos-church-scrubs-king-and-lord-jesus-from-christmas-hymns-for-inclusive-language",
+    "d": "2026-12-26T12:03:30+00:00"
+   },
+   {
+    "t": "The Hollywood Couple Who Found God’s Grace In Their Darkest Hour",
+    "u": "https://www.dailywire.com/news/the-hollywood-couple-who-found-gods-grace-in-their-darkest-hour",
+    "d": "2026-12-26T10:00:20+00:00"
+   },
+   {
+    "t": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+    "u": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
+    "d": "2026-12-26T09:44:43+00:00"
+   },
+   {
+    "t": "Actor Defends His Character On ‘The Pitt’ After Backlash Over Treatment Of Black Women",
+    "u": "https://www.dailywire.com/news/actor-defends-his-character-on-the-pitt-after-backlash-over-treatment-of-black-women",
+    "d": "2026-12-26T07:00:25+00:00"
+   },
+   {
+    "t": "Best Of Upstream: What Happened To The Girl Scouts So Many Americans Grew Up With?",
+    "u": "https://www.dailywire.com/news/best-of-upstream-what-happened-to-the-girl-scouts-so-many-americans-grew-up-with",
+    "d": "2026-12-26T06:00:05+00:00"
+   },
+   {
+    "t": "The Political Mysteries We’re Carrying Into 2027",
+    "u": "https://www.dailywire.com/news/the-political-mysteries-were-carrying-into-2027",
+    "d": "2026-12-26T05:00:59+00:00"
+   },
+   {
+    "t": "Best Of 2026: EXCLUSIVE — Talarico’s Pastor Says Jesus Didn’t Die For Sins, Slanders Virgin Mary",
+    "u": "https://www.dailywire.com/news/best-of-2026-exclusive-talaricos-pastor-says-jesus-didnt-die-for-sins-slanders-virgin-mary",
+    "d": "2026-12-26T05:00:34+00:00"
+   },
+   {
+    "t": "Weekend Plans: The Most Memorable Words Of Wisdom This Year",
+    "u": "https://www.dailywire.com/news/weekend-plans-the-most-memorable-words-of-wisdom-this-year",
+    "d": "2026-12-26T05:00:10+00:00"
+   },
+   {
+    "t": "How George Washington’s Darkest Hour Set The Stage For Christmas 1776",
+    "u": "https://www.dailywire.com/news/how-george-washingtons-darkest-hour-set-the-stage-for-christmas-1776",
+    "d": "2026-12-26T04:30:30+00:00"
+   },
+   {
+    "t": "Why It’s Good For Your Kids To Play Video Games",
+    "u": "https://www.dailywire.com/news/why-its-good-for-your-kids-to-play-video-games-2",
+    "d": "2026-12-26T04:15:42+00:00"
+   },
+   {
+    "t": "Best of 2026: Woman Finds Painful Way To Teach Passenger Next To Her Lesson About Personal Space",
+    "u": "https://www.dailywire.com/news/best-of-2026-woman-finds-painful-way-to-teach-passenger-next-to-her-lesson-about-personal-space",
+    "d": "2026-12-25T18:00:53+00:00"
+   }
+  ],
+  "Newsmax": [
+   {
+    "t": "Michael Savage to Newsmax: Eisenkot 'a Real War Hero'",
+    "u": "https://www.newsmax.com/politics/michael-savage-israel-gadi-eisenkot/2026/12/26/id/1280770",
+    "d": "2026-12-26T18:23:55+00:00"
+   },
+   {
+    "t": "Abdul El Sayed: Cuba Invasion About Epstein Files",
+    "u": "https://www.newsmax.com/politics/abdul-el-sayed-cuba-epstein-files/2026/12/26/id/1280769",
+    "d": "2026-12-26T18:23:17+00:00"
+   },
+   {
+    "t": "Report: GOP Faces Economic Identity Crisis Ahead of 2028",
+    "u": "https://www.newsmax.com/politics/republicans-economy-jd-vance/2026/12/26/id/1280767",
+    "d": "2026-12-26T17:07:52+00:00"
+   },
+   {
+    "t": "Trump-Fed Feud Poised to Intensify in 2027",
+    "u": "https://www.newsmax.com/politics/federal-reserve-donald-trump-interest-rates/2026/12/26/id/1280762",
+    "d": "2026-12-26T15:29:37+00:00"
+   },
+   {
+    "t": "AI Bill 'Explosion' Has Congress Scrambling to Hire Lawyers",
+    "u": "https://www.newsmax.com/politics/ai-bills-joe-morelle/2026/12/26/id/1280756",
+    "d": "2026-12-26T14:23:04+00:00"
+   },
+   {
+    "t": "Intelligence Chief: US to Act If NYC Can't Curb Crime",
+    "u": "https://www.newsmax.com/politics/jay-clayton-nyc-subway/2026/12/25/id/1280740",
+    "d": "2026-12-26T01:45:27+00:00"
+   },
+   {
+    "t": "Rep. Roy to Newsmax: Congress Should Return to Pass Defense Bill",
+    "u": "https://www.newsmax.com/politics/chip-roy-congress-national-defense-authorization-act/2026/12/25/id/1280738",
+    "d": "2026-12-26T00:49:37+00:00"
+   },
+   {
+    "t": "US Companies Revisit DEI After Democrats' Wins",
+    "u": "https://www.newsmax.com/politics/u-s-companies-dei-policies-midterms/2026/12/25/id/1280736",
+    "d": "2026-12-26T00:32:09+00:00"
+   },
+   {
+    "t": "Democrats Seek Medicaid Coverage for All Children",
+    "u": "https://www.newsmax.com/politics/democrats-medicaid-medicare/2026/12/25/id/1280733",
+    "d": "2026-12-25T23:51:18+00:00"
+   },
+   {
+    "t": "Report: Carmakers Doubt Canada Car Tariff Will Double",
+    "u": "https://www.newsmax.com/politics/donald-trump-auto-canada/2026/12/25/id/1280728",
+    "d": "2026-12-25T21:50:00+00:00"
+   },
+   {
+    "t": "Marc Beckman to Newsmax: Melania Trump 'Most Consequential First Lady'",
+    "u": "https://www.newsmax.com/politics/marc-beckman-melania-trump-achievements/2026/12/25/id/1280726",
+    "d": "2026-12-25T21:28:30+00:00"
+   },
+   {
+    "t": "Gabbard, Greene Blast Automatic Draft Registration",
+    "u": "https://www.newsmax.com/politics/tulsi-gabbard-marjorie-taylor-greene-katie-zacharia/2026/12/25/id/1280725",
+    "d": "2026-12-25T20:47:33+00:00"
+   }
+  ],
+  "Daily Caller": [
+   {
+    "t": "Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
+    "u": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation",
+    "d": "2026-12-26T20:00:33+00:00"
+   },
+   {
+    "t": "Russia Decrees Massive Military Draft On Christmas Day",
+    "u": "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree",
+    "d": "2026-12-26T16:34:17+00:00"
+   },
+   {
+    "t": "Philadelphia Gives Google Control Over Traffic, Critics Say ‘Nothing In Life Is Free’",
+    "u": "https://dailycaller.com/2026/12/26/philadelphia-google-control-traffic-green-light-artificial-intelligence",
+    "d": "2026-12-26T16:00:27+00:00"
+   },
+   {
+    "t": "The 5 Most Memorable White House Christmas Displays In Recent History",
+    "u": "https://dailycaller.com/2026/12/25/memorable-white-house-christmas-displays-recent-history-bush-clinton-trump",
+    "d": "2026-12-25T19:30:00+00:00"
+   },
+   {
+    "t": "The Economy Of Salvation",
+    "u": "https://dailycaller.com/2026/12/25/opinion-the-economy-of-salvation-ej-antoni",
+    "d": "2026-12-25T17:49:06+00:00"
+   },
+   {
+    "t": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
+    "u": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
+    "d": "2026-12-25T17:05:40+00:00"
+   },
+   {
+    "t": "PETA Demands US Military Ruin Beloved Christmas Tradition",
+    "u": "https://dailycaller.com/2026/12/25/peta-military-christmas-santa-sleigh-reindeer-norad",
+    "d": "2026-12-25T16:30:00+00:00"
+   },
+   {
+    "t": "He Sees You When You’re Sleeping?: AI-Powered Santa Toy Quietly Builds Data Profiles On Kids",
+    "u": "https://dailycaller.com/2026/12/25/chinese-made-artificial-toys-intelligence-santa-snooping-kids",
+    "d": "2026-12-25T15:30:11+00:00"
+   },
+   {
+    "t": "Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits",
+    "u": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa",
+    "d": "2026-12-25T15:05:00+00:00"
+   },
+   {
+    "t": "South Carolina County Leader Stands By Flock Limits As Misuse Cases Pile Up",
+    "u": "https://dailycaller.com/2026/12/25/south-carolina-sheriff-state-investigate-flock-misuse",
+    "d": "2026-12-25T15:01:02+00:00"
+   },
+   {
+    "t": "One Year After Trump’s Christmas Strikes, What Has Actually Changed For Nigeria’s Christians?",
+    "u": "https://dailycaller.com/2026/12/25/nigeria-christian-persecution-continues-one-year-later-donald-trump-strike-christmas-sean-nelson-judd-saul-scott-morgan",
+    "d": "2026-12-25T14:20:00+00:00"
+   },
+   {
+    "t": "The Kardashians Splash Out With Custom Christmas Wrapping Paper While Americans Struggle To Make Ends Meet",
+    "u": "https://dailycaller.com/2026/12/25/kardashians-flaunt-over-the-top-christmas-wrapping-paper-tone-deaf-holiday-display",
+    "d": "2026-12-25T12:29:57+00:00"
+   }
+  ]
+ }
+}
