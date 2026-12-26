@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:54:45+00:00",
+ "updated": "2026-12-26T20:57:56+00:00",
  "photos": {
   "cuba": [
    "Eastern Cuba from space, Dec 24, 2026",
@@ -44,35 +44,33 @@
  },
  "blend": [
   {
-   "id": "4-dead-in-ukraine-as-russia-attacks-after-christmas-tru",
+   "id": "russian-strikes-pummel-ukraine-as-christmas-ceasefire-e",
    "photo": null,
-   "h": "UPI: 4 dead in Ukraine as Russia attacks after Christmas truce ends",
+   "h": "NBC News: Russian strikes pummel Ukraine as Christmas ceasefire expires",
    "at": [
     100,
     60
    ],
    "place": "Russia",
    "cov": [
-    "UPI",
-    "Daily Caller",
     "NBC News",
-    "Fox News",
     "Daily Wire",
     "HuffPost",
     "CBS News",
+    "Fox News",
     "NewsNation"
    ],
    "es": {
-    "h": "UPI: 4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad",
+    "h": "NBC News: Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad",
     "place": "Rusia",
-    "p": "Titulares relacionados: Daily Caller: “Russia Decrees Massive Military Draft On Christmas Day”. NBC News: “Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad”.",
-    "agree": "8 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "p": "Titulares relacionados: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. HuffPost: “Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends”.",
+    "agree": "6 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
     "left": "Titulares: NBC News: “Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad”. HuffPost: “Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends”.",
-    "center": "Titulares: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”. NewsNation: “Los ataques rusos matan a 1 persona e hirieron a 13 al finalizar el alto el fuego de Navidad”.",
-    "right": "Titulares: Daily Caller: “Russia Decrees Massive Military Draft On Christmas Day”. Fox News: “Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'”."
+    "center": "Titulares: NewsNation: “Los ataques rusos matan a 1 persona e hirieron a 13 al finalizar el alto el fuego de Navidad”.",
+    "right": "Titulares: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. Fox News: “Rusia lanza un ataque mortal con misiles balísticos contra Ucrania inmediatamente después de que termine el alto el fuego de Navidad”."
    },
-   "p": "Related headlines: Daily Caller: “Russia Decrees Massive Military Draft On Christmas Day”. NBC News: “Russian strikes pummel Ukraine as Christmas ceasefire expires”.",
-   "agree": "8 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "p": "Related headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. HuffPost: “Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends”.",
+   "agree": "6 outlets have related headlines in this feed sample. Open the reports to check the details.",
    "left": [
     "Headlines: NBC News: “Russian strikes pummel Ukraine as Christmas ceasefire expires”. HuffPost: “Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends”.",
     [
@@ -87,12 +85,8 @@
     ]
    ],
    "center": [
-    "Headlines: UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”. NewsNation: “Russian attacks kill 1, injure 13 as Christmas ceasefire ends”.",
+    "Headlines: NewsNation: “Russian attacks kill 1, injure 13 as Christmas ceasefire ends”.",
     [
-     [
-      "UPI",
-      "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/"
-     ],
      [
       "NewsNation",
       "https://www.newsnationnow.com/world/russia-at-war/russian-attacks-christmas-ceasefire-ends/"
@@ -100,12 +94,65 @@
     ]
    ],
    "right": [
-    "Headlines: Daily Caller: “Russia Decrees Massive Military Draft On Christmas Day”. Fox News: “Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'”.",
+    "Headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. Fox News: “Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends”.",
     [
      [
-      "Daily Caller",
-      "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree"
+      "Daily Wire",
+      "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends"
      ],
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ukraine-s-zelenskyy-warns-russia-could-launch-massive-a",
+   "photo": null,
+   "h": "Fox News: Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+   "at": [
+    32,
+    49
+   ],
+   "place": "Ukraine",
+   "cov": [
+    "Fox News",
+    "UPI",
+    "NBC News"
+   ],
+   "es": {
+    "h": "Fox News: Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+    "place": "Ucrania",
+    "p": "Titulares relacionados: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”. NBC News: “Kiev sufre nuevos ataques al finalizar el alto el fuego entre Rusia y Ucrania”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: NBC News: “Kiev sufre nuevos ataques al finalizar el alto el fuego entre Rusia y Ucrania”.",
+    "center": "Titulares: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
+    "right": "Titulares: Fox News: “Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'”."
+   },
+   "p": "Related headlines: UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”. NBC News: “Kyiv hit with new attacks as Russia-Ukraine ceasefire ends”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: NBC News: “Kyiv hit with new attacks as Russia-Ukraine ceasefire ends”.",
+    [
+     [
+      "NBC News",
+      "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”.",
+    [
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'”.",
+    [
      [
       "Fox News",
       "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
@@ -114,166 +161,123 @@
    ]
   },
   {
-   "id": "trump-posts-christmas-message-focused-on-crime-immigrat",
+   "id": "el-sayed-cuba-buildup-is-a-diversion-from-epstein-files",
    "photo": null,
-   "h": "NBC News: Trump posts Christmas message focused on crime, immigration and midterm elections",
-   "at": [
-    -97,
-    38
-   ],
-   "place": "United States",
-   "cov": [
-    "NBC News",
-    "Fox News",
-    "HuffPost",
-    "MS NOW",
-    "Daily Caller",
-    "CBS News",
-    "UPI"
-   ],
-   "es": {
-    "h": "NBC News: Trump posts Christmas message focused on crime, immigration and midterm elections",
-    "place": "Estados Unidos",
-    "p": "Titulares relacionados: Fox News: “Trump administration warns American tourists of reported Christmas ban in Maldives”. HuffPost: “'He Doesn't Know Where He Is': Trump's Awareness Makes For A Perfect Christmas Gaffe”.",
-    "agree": "7 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: NBC News: “Trump posts Christmas message focused on crime, immigration and midterm elections”. HuffPost: “'He Doesn't Know Where He Is': Trump's Awareness Makes For A Perfect Christmas Gaffe”.",
-    "center": "Titulares: UPI: “Trump's Christmas message focuses on NYC crime, GOP midterm losses”.",
-    "right": "Titulares: Fox News: “Trump administration warns American tourists of reported Christmas ban in Maldives”. Daily Caller: “One Year After Trump’s Christmas Strikes, What Has Actually Changed For Nigeria’s Christians?”."
-   },
-   "p": "Related headlines: Fox News: “Trump administration warns American tourists of reported Christmas ban in Maldives”. HuffPost: “'He Doesn't Know Where He Is': Trump's Awareness Makes For A Perfect Christmas Gaffe”.",
-   "agree": "7 outlets have related headlines in this feed sample. Open the reports to check the details.",
-   "left": [
-    "Headlines: NBC News: “Trump posts Christmas message focused on crime, immigration and midterm elections”. HuffPost: “'He Doesn't Know Where He Is': Trump's Awareness Makes For A Perfect Christmas Gaffe”.",
-    [
-     [
-      "NBC News",
-      "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
-     ],
-     [
-      "HuffPost",
-      "https://www.huffpost.com/entry/trump-christmas-white-house-mar-a-lago_n_6b2e4aebe4b03813b7a6c316"
-     ]
-    ]
-   ],
-   "center": [
-    "Headlines: UPI: “Trump's Christmas message focuses on NYC crime, GOP midterm losses”.",
-    [
-     [
-      "UPI",
-      "https://www.upi.com/Top_News/US/2026/12/25/trump-christmas-message/2471798228003/"
-     ]
-    ]
-   ],
-   "right": [
-    "Headlines: Fox News: “Trump administration warns American tourists of reported Christmas ban in Maldives”. Daily Caller: “One Year After Trump’s Christmas Strikes, What Has Actually Changed For Nigeria’s Christians?”.",
-    [
-     [
-      "Fox News",
-      "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives"
-     ],
-     [
-      "Daily Caller",
-      "https://dailycaller.com/2026/12/25/nigeria-christian-persecution-continues-one-year-later-donald-trump-strike-christmas-sean-nelson-judd-saul-scott-morgan"
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears",
-   "photo": null,
-   "h": "HuffPost: Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+   "h": "Newsmax: El-Sayed: Cuba Buildup Is a Diversion From Epstein Files",
    "at": [
     -80,
     21.5
    ],
    "place": "Cuba",
    "cov": [
-    "HuffPost",
-    "NBC News",
-    "MS NOW",
-    "Fox News",
-    "UPI"
+    "Newsmax",
+    "The Hill"
    ],
    "es": {
-    "h": "HuffPost: Trinidad y Tobago retira a sus diplomáticos de Cuba mientras aumentan los temores de una intervención militar estadounidense",
+    "h": "Newsmax: El-Sayed: Cuba Buildup Is a Diversion From Epstein Files",
     "place": "Cuba",
-    "p": "Titulares relacionados: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. MS NOW: “U.S. sends warning shot to Cuba, raising fears of military action”.",
-    "agree": "5 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: HuffPost: “Trinidad y Tobago retira a sus diplomáticos de Cuba mientras aumentan los temores de una intervención militar estadounidense”. NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”.",
-    "center": "Titulares: UPI: “Trinidad and Tobago downgrades diplomatic relations with Cuba”.",
-    "right": "Titulares: Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”."
+    "p": "Titulares relacionados: The Hill: “El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": null,
+    "center": "Titulares: The Hill: “El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues”.",
+    "right": "Titulares: Newsmax: “El-Sayed: Cuba Buildup Is a Diversion From Epstein Files”."
    },
-   "p": "Related headlines: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. MS NOW: “U.S. sends warning shot to Cuba, raising fears of military action”.",
-   "agree": "5 outlets have related headlines in this feed sample. Open the reports to check the details.",
-   "left": [
-    "Headlines: HuffPost: “Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten”. NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”.",
-    [
-     [
-      "HuffPost",
-      "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216"
-     ],
-     [
-      "NBC News",
-      "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
-     ]
-    ]
-   ],
+   "p": "Related headlines: The Hill: “El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": null,
    "center": [
-    "Headlines: UPI: “Trinidad and Tobago downgrades diplomatic relations with Cuba”.",
+    "Headlines: The Hill: “El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues”.",
     [
      [
-      "UPI",
-      "https://www.upi.com/Top_News/World-News/2026/12/25/trinidad-downgrades-diplomatic-relations-Cuba/5421798227618/"
+      "The Hill",
+      "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/"
      ]
     ]
    ],
    "right": [
-    "Headlines: Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
+    "Headlines: Newsmax: “El-Sayed: Cuba Buildup Is a Diversion From Epstein Files”.",
     [
      [
-      "Fox News",
-      "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+      "Newsmax",
+      "https://www.newsmax.com/politics/abdul-el-sayed-cuba-epstein-files/2026/12/26/id/1280769"
      ]
     ]
    ]
   },
   {
-   "id": "trump-says-he-ll-sign-bill-restricting-chip-exports-to",
+   "id": "four-tankers-catch-fire-near-strait-of-hormuz-iran-s-mi",
    "photo": null,
-   "h": "CBS News: Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+   "h": "NewsNation: Four tankers catch fire near Strait of Hormuz, Iran's military says",
+   "at": [
+    53,
+    32
+   ],
+   "place": "Iran",
+   "cov": [
+    "NewsNation",
+    "Daily Caller"
+   ],
+   "es": {
+    "h": "NewsNation: Cuatro petroleros se incendian cerca del Estrecho de Ormuz, dice el ejército de Irán",
+    "place": "Iran",
+    "p": "Titulares relacionados: Daily Caller: “Los conductores aprovechan las vacaciones de Navidad para bajar los precios del gas, a pesar de que Irán afirma que un nuevo petrolero lo golpeó”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": null,
+    "center": "Titulares: NewsNation: “Cuatro petroleros se incendian cerca del Estrecho de Ormuz, dice el ejército de Irán”.",
+    "right": "Titulares: Daily Caller: “Los conductores aprovechan las vacaciones de Navidad para bajar los precios del gas, a pesar de que Irán afirma que un nuevo petrolero lo golpeó”."
+   },
+   "p": "Related headlines: Daily Caller: “Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": null,
+   "center": [
+    "Headlines: NewsNation: “Four tankers catch fire near Strait of Hormuz, Iran's military says”.",
+    [
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/world/four-tankers-fire-strait-of-hormuz/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Daily Caller: “Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits”.",
+    [
+     [
+      "Daily Caller",
+      "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "china-again-threatens-retaliation-if-trump-signs-chip-e",
+   "photo": null,
+   "h": "UPI: China again threatens retaliation if Trump signs chip export bill",
    "at": [
     105,
     35
    ],
    "place": "China",
    "cov": [
-    "CBS News",
-    "NBC News",
-    "MS NOW",
     "UPI",
-    "HuffPost"
+    "CBS News"
    ],
    "es": {
-    "h": "CBS News: Trump dice que firmará un proyecto de ley que restringe las exportaciones de chips a China; El Pentágono considera la acción en Cuba",
+    "h": "UPI: China amenaza de nuevo con represalias si Trump firma el proyecto de ley de exportación de chips",
     "place": "China",
-    "p": "Titulares relacionados: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. MS NOW: “U.S. sends warning shot to Cuba, raising fears of military action”.",
-    "agree": "5 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: CBS News: “Trump dice que firmará un proyecto de ley que restringe las exportaciones de chips a China; El Pentágono considera la acción en Cuba”. NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”.",
+    "p": "Titulares relacionados: CBS News: “Trump dice que firmará un proyecto de ley que restringe las exportaciones de chips a China; El Pentágono considera la acción en Cuba”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “Trump dice que firmará un proyecto de ley que restringe las exportaciones de chips a China; El Pentágono considera la acción en Cuba”.",
     "center": "Titulares: UPI: “China amenaza de nuevo con represalias si Trump firma el proyecto de ley de exportación de chips”.",
     "right": null
    },
-   "p": "Related headlines: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. MS NOW: “U.S. sends warning shot to Cuba, raising fears of military action”.",
-   "agree": "5 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "p": "Related headlines: CBS News: “Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
    "left": [
-    "Headlines: CBS News: “Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba”. NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”.",
+    "Headlines: CBS News: “Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba”.",
     [
      [
       "CBS News",
       "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
-     ],
-     [
-      "NBC News",
-      "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
      ]
     ]
    ],
@@ -287,104 +291,6 @@
     ]
    ],
    "right": null
-  },
-  {
-   "id": "eu-nato-leaders-stand-behind-finland-after-shooting-dow",
-   "photo": null,
-   "h": "The Hill: EU, NATO leaders stand behind Finland after shooting down Russian missile",
-   "at": [
-    26,
-    64
-   ],
-   "place": "Finland",
-   "cov": [
-    "The Hill",
-    "HuffPost",
-    "UPI"
-   ],
-   "es": {
-    "h": "The Hill: EU, NATO leaders stand behind Finland after shooting down Russian missile",
-    "place": "Finlandia",
-    "p": "Titulares relacionados: HuffPost: “Trump Questions Suspected Russian Sabotage Behind Serbia Blasts”. UPI: “Finlandia sospecha que aeronaves militares rusas han violado el espacio aéreo finlandés”.",
-    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: HuffPost: “Trump Questions Suspected Russian Sabotage Behind Serbia Blasts”.",
-    "center": "Titulares: The Hill: “EU, NATO leaders stand behind Finland after shooting down Russian missile”. UPI: “Finlandia sospecha que aeronaves militares rusas han violado el espacio aéreo finlandés”.",
-    "right": null
-   },
-   "p": "Related headlines: HuffPost: “Trump Questions Suspected Russian Sabotage Behind Serbia Blasts”. UPI: “Finland suspects Russian military craft of violating airspace”.",
-   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
-   "left": [
-    "Headlines: HuffPost: “Trump Questions Suspected Russian Sabotage Behind Serbia Blasts”.",
-    [
-     [
-      "HuffPost",
-      "https://www.huffpost.com/entry/trump-serbia-blast_n_6b2eb490e4b0a3316b8646ff"
-     ]
-    ]
-   ],
-   "center": [
-    "Headlines: The Hill: “EU, NATO leaders stand behind Finland after shooting down Russian missile”. UPI: “Finland suspects Russian military craft of violating airspace”.",
-    [
-     [
-      "The Hill",
-      "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/"
-     ],
-     [
-      "UPI",
-      "https://www.upi.com/Top_News/World-News/2026/12/25/finland-suspects-Russian-military-craft-violating-airspace/3241798238255/"
-     ]
-    ]
-   ],
-   "right": null
-  },
-  {
-   "id": "u-s-warship-spotted-off-coast-of-cuba",
-   "photo": null,
-   "h": "HuffPost: U.S. Warship Spotted Off Coast Of Cuba",
-   "at": [
-    -80,
-    21.5
-   ],
-   "place": "Cuba",
-   "cov": [
-    "HuffPost",
-    "NBC News",
-    "Fox News"
-   ],
-   "es": {
-    "h": "HuffPost: Buque de guerra estadounidense avistado frente a la costa de Cuba",
-    "place": "Cuba",
-    "p": "Titulares relacionados: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”.",
-    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”. NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”.",
-    "center": null,
-    "right": "Titulares: Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”."
-   },
-   "p": "Related headlines: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
-   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
-   "left": [
-    "Headlines: HuffPost: “U.S. Warship Spotted Off Coast Of Cuba”. NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”.",
-    [
-     [
-      "HuffPost",
-      "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c"
-     ],
-     [
-      "NBC News",
-      "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
-     ]
-    ]
-   ],
-   "center": null,
-   "right": [
-    "Headlines: Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
-    [
-     [
-      "Fox News",
-      "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
-     ]
-    ]
-   ]
   }
  ],
  "sources": [
@@ -689,10 +595,10 @@
   },
   {
    "s": "center",
-   "n": "NewsNation",
-   "t": "Trump enters lame-duck era with depleted ambassador corps",
-   "es": "Trump enters lame-duck era with depleted ambassador corps",
-   "u": "https://www.newsnationnow.com/politics/trump-lame-duck-presidency-embassy-ambassador/"
+   "n": "UPI",
+   "t": "Olivia Rodrigo's 'You Seem Pretty Sad' tops U.S. album chart",
+   "es": "Olivia Rodrigo's 'You Seem Pretty Sad' tops U.S. album chart",
+   "u": "https://www.upi.com/Entertainment_News/Music/2026/12/26/olivia-rodrigo-you-seem-pretty-sad-tops-album-chart/4551798301901/"
   }
  ],
  "watch": [
