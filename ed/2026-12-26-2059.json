@@ -1,0 +1,541 @@
+{
+ "updated": "2026-12-26T20:59:18+00:00",
+ "photos": {
+  "cuba": [
+   "Eastern Cuba from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "hormuz": [
+   "Strait of Hormuz from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "taiwan": [
+   "Taiwan at night, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "china": [
+   "City lights of northern China, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "khyber": [
+   "Khyber region, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "gulf": [
+   "Eastern Saudi Arabia and Qatar, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "turkey": [
+   "Western Turkey at night, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "kyiv": [
+   "Red Cross office in Kyiv after a strike, Dec 23, 2026",
+   "State Emergency Service of Ukraine, CC BY 4.0",
+   "2026-12-23"
+  ]
+ },
+ "blend": [
+  {
+   "id": "russian-strikes-pummel-ukraine-as-christmas-ceasefire-e",
+   "photo": null,
+   "h": "NBC News: Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "at": [
+    32,
+    49
+   ],
+   "place": "Ukraine",
+   "cov": [
+    "NBC News",
+    "Daily Wire",
+    "UPI",
+    "CBS News",
+    "Fox News"
+   ],
+   "es": {
+    "h": "NBC News: Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad",
+    "place": "Ucrania",
+    "p": "Titulares relacionados: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
+    "agree": "5 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: NBC News: “Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad”. CBS News: “Rusia ataca Kiev con misiles después de que finalice el alto el fuego, dice el alcalde”.",
+    "center": "Titulares: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
+    "right": "Titulares: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. Fox News: “Rusia lanza un ataque mortal con misiles balísticos contra Ucrania inmediatamente después de que termine el alto el fuego de Navidad”."
+   },
+   "p": "Related headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”.",
+   "agree": "5 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: NBC News: “Russian strikes pummel Ukraine as Christmas ceasefire expires”. CBS News: “Russia attacks Kyiv with missiles after ceasefire ends, mayor says”.",
+    [
+     [
+      "NBC News",
+      "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
+     ],
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”.",
+    [
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. Fox News: “Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends”.",
+    [
+     [
+      "Daily Wire",
+      "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends"
+     ],
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "u-s-warship-spotted-near-cuba-as-trump-weighs-military",
+   "photo": null,
+   "h": "NBC News: U.S. warship spotted near Cuba as Trump weighs military action",
+   "at": [
+    -80,
+    21.5
+   ],
+   "place": "Cuba",
+   "cov": [
+    "NBC News",
+    "HuffPost",
+    "Fox News"
+   ],
+   "es": {
+    "h": "NBC News: U.S. warship spotted near Cuba as Trump weighs military action",
+    "place": "Cuba",
+    "p": "Titulares relacionados: HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”. Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”.",
+    "center": null,
+    "right": "Titulares: Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”."
+   },
+   "p": "Related headlines: HuffPost: “U.S. Warship Spotted Off Coast Of Cuba”. Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. HuffPost: “U.S. Warship Spotted Off Coast Of Cuba”.",
+    [
+     [
+      "NBC News",
+      "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+     ],
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c"
+     ]
+    ]
+   ],
+   "center": null,
+   "right": [
+    "Headlines: Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "four-tankers-catch-fire-near-strait-of-hormuz-iran-s-mi",
+   "photo": null,
+   "h": "NewsNation: Four tankers catch fire near Strait of Hormuz, Iran's military says",
+   "at": [
+    53,
+    32
+   ],
+   "place": "Iran",
+   "cov": [
+    "NewsNation",
+    "Daily Caller"
+   ],
+   "es": {
+    "h": "NewsNation: Cuatro petroleros se incendian cerca del Estrecho de Ormuz, dice el ejército de Irán",
+    "place": "Iran",
+    "p": "Titulares relacionados: Daily Caller: “Los conductores aprovechan las vacaciones de Navidad para bajar los precios del gas, a pesar de que Irán afirma que un nuevo petrolero lo golpeó”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": null,
+    "center": "Titulares: NewsNation: “Cuatro petroleros se incendian cerca del Estrecho de Ormuz, dice el ejército de Irán”.",
+    "right": "Titulares: Daily Caller: “Los conductores aprovechan las vacaciones de Navidad para bajar los precios del gas, a pesar de que Irán afirma que un nuevo petrolero lo golpeó”."
+   },
+   "p": "Related headlines: Daily Caller: “Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": null,
+   "center": [
+    "Headlines: NewsNation: “Four tankers catch fire near Strait of Hormuz, Iran's military says”.",
+    [
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/world/four-tankers-fire-strait-of-hormuz/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Daily Caller: “Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits”.",
+    [
+     [
+      "Daily Caller",
+      "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": "MS NOW",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.ms.now",
+   "i": [
+    {
+     "t": "U.S. sends warning shot to Cuba, raising fears of military action",
+     "u": "https://www.ms.now/news/mike-waltz-trump-cuba-us-military-action",
+     "d": "2026-12-26T18:28:48+00:00"
+    },
+    {
+     "t": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
+     "u": "https://www.ms.now/news/kwanzaa-holiday-black-history-christmas",
+     "d": "2026-12-26T19:14:49+00:00"
+    },
+    {
+     "t": "Course-correcting at the Justice Department",
+     "u": "https://www.ms.now/criminal-justice/rachel-maddow-book-justice-department-integrity",
+     "d": "2026-12-26T12:32:02+00:00"
+    }
+   ]
+  },
+  {
+   "n": "HuffPost",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.huffpost.com",
+   "i": [
+    {
+     "t": "U.S. Warship Spotted Off Coast Of Cuba",
+     "u": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+     "d": "2026-12-26T01:33:49+00:00"
+    },
+    {
+     "t": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+     "u": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
+     "d": "2026-12-26T01:19:58+00:00"
+    },
+    {
+     "t": "Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends",
+     "u": "https://www.huffpost.com/entry/russia-ukraine-war-christmas-ceasefire-ends_n_6b2f04ece4b08783e2773b3c",
+     "d": "2026-12-26T00:14:40+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NBC News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.nbcnews.com",
+   "i": [
+    {
+     "t": "U.S. warship spotted near Cuba as Trump weighs military action",
+     "u": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+     "d": "2026-12-26T16:37:42+00:00"
+    },
+    {
+     "t": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "u": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+     "d": "2026-12-26T11:17:02+00:00"
+    },
+    {
+     "t": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+     "u": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+     "d": "2026-12-25T13:59:48+00:00"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.cbsnews.com",
+   "i": [
+    {
+     "t": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
+     "u": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
+     "d": "2026-12-26T20:01:47+00:00"
+    },
+    {
+     "t": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+     "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "d": "2026-12-26T15:53:03+00:00"
+    },
+    {
+     "t": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+     "u": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+     "d": "2026-12-26T15:50:00+00:00"
+    }
+   ]
+  },
+  {
+   "n": "The Hill",
+   "s": "center",
+   "r": "Center",
+   "w": "https://thehill.com",
+   "i": [
+    {
+     "t": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+     "u": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+     "d": "2026-12-26T19:39:27+00:00"
+    },
+    {
+     "t": "El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues",
+     "u": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
+     "d": "2026-12-26T17:05:06+00:00"
+    },
+    {
+     "t": "Trump enters lame-duck era with depleted ambassador corps",
+     "u": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
+     "d": "2026-12-26T17:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "n": "UPI",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.upi.com",
+   "i": [
+    {
+     "t": "4 dead in Ukraine as Russia attacks after Christmas truce ends",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/",
+     "d": "2026-12-26T16:16:53+00:00"
+    },
+    {
+     "t": "Finland suspects Russian military craft of violating airspace",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/25/finland-suspects-Russian-military-craft-violating-airspace/3241798238255/",
+     "d": "2026-12-25T23:24:04+00:00"
+    },
+    {
+     "t": "China again threatens retaliation if Trump signs chip export bill",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243/",
+     "d": "2026-12-25T21:23:48+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NewsNation",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.newsnationnow.com",
+   "i": [
+    {
+     "t": "Trump enters lame-duck era with depleted ambassador corps",
+     "u": "https://www.newsnationnow.com/politics/trump-lame-duck-presidency-embassy-ambassador/",
+     "d": "2026-12-26T18:55:45+00:00"
+    },
+    {
+     "t": "Four tankers catch fire near Strait of Hormuz, Iran's military says",
+     "u": "https://www.newsnationnow.com/world/four-tankers-fire-strait-of-hormuz/",
+     "d": "2026-12-26T14:24:19+00:00"
+    },
+    {
+     "t": "Russian attacks kill 1, injure 13 as Christmas ceasefire ends",
+     "u": "https://www.newsnationnow.com/world/russia-at-war/russian-attacks-christmas-ceasefire-ends/",
+     "d": "2026-12-26T11:45:31+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Euronews",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.euronews.com",
+   "i": [
+    {
+     "t": "Ukrainian families honour fallen soldiers in Lviv cemetery on Christmas Eve",
+     "u": "https://www.euronews.com/video/2026/12/25/ukrainian-families-honour-fallen-soldiers-in-lviv-cemetery-on-christmas-eve",
+     "d": "2026-12-25T09:59:02+00:00"
+    },
+    {
+     "t": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+     "u": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+     "d": "2026-12-25T09:03:19+00:00"
+    },
+    {
+     "t": "Syrian Christians celebrate third Christmas after al-Assad's fall",
+     "u": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
+     "d": "2026-12-24T16:11:33+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Fox News",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.foxnews.com",
+   "i": [
+    {
+     "t": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+     "u": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+     "d": "2026-12-26T18:57:04+00:00"
+    },
+    {
+     "t": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+     "u": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+     "d": "2026-12-26T15:25:28+00:00"
+    },
+    {
+     "t": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+     "u": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+     "d": "2026-12-26T13:32:25+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Wire",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.dailywire.com",
+   "i": [
+    {
+     "t": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+     "u": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
+     "d": "2026-12-26T09:44:43+00:00"
+    },
+    {
+     "t": "Qatari Cash Backs Hollywood Studio Pushing Anti-Israel Documentary",
+     "u": "https://www.dailywire.com/news/qatari-cash-backs-hollywood-studio-pushing-anti-israel-documentary",
+     "d": "2026-12-25T09:16:45+00:00"
+    },
+    {
+     "t": "Trump To Troops On Christmas: ‘I Love Being With All Of You’",
+     "u": "https://www.dailywire.com/news/trump-to-troops-on-christmas-i-love-being-with-all-of-you",
+     "d": "2026-12-24T20:05:23+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Newsmax",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://www.newsmax.com",
+   "i": [
+    {
+     "t": "Michael Savage to Newsmax: Eisenkot 'a Real War Hero'",
+     "u": "https://www.newsmax.com/politics/savage-israel-eisenkot/2026/12/26/id/1280770",
+     "d": "2026-12-26T18:23:55+00:00"
+    },
+    {
+     "t": "El-Sayed: Cuba Buildup Is a Diversion From Epstein Files",
+     "u": "https://www.newsmax.com/politics/abdul-el-sayed-cuba-epstein-files/2026/12/26/id/1280769",
+     "d": "2026-12-26T18:23:17+00:00"
+    },
+    {
+     "t": "Report: Carmakers Doubt Canada Car Tariff Will Double",
+     "u": "https://www.newsmax.com/politics/donald-trump-auto-canada/2026/12/25/id/1280728",
+     "d": "2026-12-25T21:50:00+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Caller",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://dailycaller.com",
+   "i": [
+    {
+     "t": "Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
+     "u": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation",
+     "d": "2026-12-26T20:00:33+00:00"
+    },
+    {
+     "t": "Russia Decrees Massive Military Draft On Christmas Day",
+     "u": "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree",
+     "d": "2026-12-26T16:34:17+00:00"
+    },
+    {
+     "t": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
+     "u": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
+     "d": "2026-12-25T17:05:40+00:00"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "s": "left",
+   "n": "CBS News",
+   "t": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
+   "es": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
+   "u": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/"
+  },
+  {
+   "s": "center",
+   "n": "Euronews",
+   "t": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+   "es": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+   "u": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles"
+  },
+  {
+   "s": "left",
+   "n": "MS NOW",
+   "t": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
+   "es": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
+   "u": "https://www.ms.now/news/kwanzaa-holiday-black-history-christmas"
+  },
+  {
+   "s": "center",
+   "n": "UPI",
+   "t": "Olivia Rodrigo's 'You Seem Pretty Sad' tops U.S. album chart",
+   "es": "Olivia Rodrigo's 'You Seem Pretty Sad' tops U.S. album chart",
+   "u": "https://www.upi.com/Entertainment_News/Music/2026/12/26/olivia-rodrigo-you-seem-pretty-sad-tops-album-chart/4551798301901/"
+  }
+ ],
+ "watch": [
+  {
+   "t": "Ukraine–Russia Christmas truce runs out",
+   "es": "Termina la tregua navideña entre Ucrania y Rusia",
+   "at": "2026-12-25T16:00:00-05:00",
+   "about": true
+  },
+  {
+   "t": "Second Ukraine–Russia holiday truce begins",
+   "es": "Empieza la segunda tregua entre Ucrania y Rusia",
+   "on": "2026-12-31"
+  },
+  {
+   "t": "Catherine Pollard takes over as interim UN chief",
+   "es": "Catherine Pollard asume como jefa interina de la ONU",
+   "on": "2027-01-01"
+  },
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
+  },
+  {
+   "t": "US–China trade truce expires",
+   "es": "Vence la tregua comercial entre EE. UU. y China",
+   "on": "2027-07-10"
+  }
+ ],
+ "alert": null,
+ "war": []
+}

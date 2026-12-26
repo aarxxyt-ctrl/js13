@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:57:56+00:00",
+ "updated": "2026-12-26T20:59:18+00:00",
  "photos": {
   "cuba": [
    "Eastern Cuba from space, Dec 24, 2026",
@@ -48,48 +48,47 @@
    "photo": null,
    "h": "NBC News: Russian strikes pummel Ukraine as Christmas ceasefire expires",
    "at": [
-    100,
-    60
+    32,
+    49
    ],
-   "place": "Russia",
+   "place": "Ukraine",
    "cov": [
     "NBC News",
     "Daily Wire",
-    "HuffPost",
+    "UPI",
     "CBS News",
-    "Fox News",
-    "NewsNation"
+    "Fox News"
    ],
    "es": {
     "h": "NBC News: Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad",
-    "place": "Rusia",
-    "p": "Titulares relacionados: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. HuffPost: “Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends”.",
-    "agree": "6 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: NBC News: “Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad”. HuffPost: “Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends”.",
-    "center": "Titulares: NewsNation: “Los ataques rusos matan a 1 persona e hirieron a 13 al finalizar el alto el fuego de Navidad”.",
+    "place": "Ucrania",
+    "p": "Titulares relacionados: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
+    "agree": "5 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: NBC News: “Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad”. CBS News: “Rusia ataca Kiev con misiles después de que finalice el alto el fuego, dice el alcalde”.",
+    "center": "Titulares: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
     "right": "Titulares: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. Fox News: “Rusia lanza un ataque mortal con misiles balísticos contra Ucrania inmediatamente después de que termine el alto el fuego de Navidad”."
    },
-   "p": "Related headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. HuffPost: “Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends”.",
-   "agree": "6 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "p": "Related headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”.",
+   "agree": "5 outlets have related headlines in this feed sample. Open the reports to check the details.",
    "left": [
-    "Headlines: NBC News: “Russian strikes pummel Ukraine as Christmas ceasefire expires”. HuffPost: “Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends”.",
+    "Headlines: NBC News: “Russian strikes pummel Ukraine as Christmas ceasefire expires”. CBS News: “Russia attacks Kyiv with missiles after ceasefire ends, mayor says”.",
     [
      [
       "NBC News",
       "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
      ],
      [
-      "HuffPost",
-      "https://www.huffpost.com/entry/russia-ukraine-war-christmas-ceasefire-ends_n_6b2f04ece4b08783e2773b3c"
+      "CBS News",
+      "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
      ]
     ]
    ],
    "center": [
-    "Headlines: NewsNation: “Russian attacks kill 1, injure 13 as Christmas ceasefire ends”.",
+    "Headlines: UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”.",
     [
      [
-      "NewsNation",
-      "https://www.newsnationnow.com/world/russia-at-war/russian-attacks-christmas-ceasefire-ends/"
+      "UPI",
+      "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/"
      ]
     ]
    ],
@@ -108,98 +107,50 @@
    ]
   },
   {
-   "id": "ukraine-s-zelenskyy-warns-russia-could-launch-massive-a",
+   "id": "u-s-warship-spotted-near-cuba-as-trump-weighs-military",
    "photo": null,
-   "h": "Fox News: Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
-   "at": [
-    32,
-    49
-   ],
-   "place": "Ukraine",
-   "cov": [
-    "Fox News",
-    "UPI",
-    "NBC News"
-   ],
-   "es": {
-    "h": "Fox News: Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
-    "place": "Ucrania",
-    "p": "Titulares relacionados: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”. NBC News: “Kiev sufre nuevos ataques al finalizar el alto el fuego entre Rusia y Ucrania”.",
-    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: NBC News: “Kiev sufre nuevos ataques al finalizar el alto el fuego entre Rusia y Ucrania”.",
-    "center": "Titulares: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
-    "right": "Titulares: Fox News: “Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'”."
-   },
-   "p": "Related headlines: UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”. NBC News: “Kyiv hit with new attacks as Russia-Ukraine ceasefire ends”.",
-   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
-   "left": [
-    "Headlines: NBC News: “Kyiv hit with new attacks as Russia-Ukraine ceasefire ends”.",
-    [
-     [
-      "NBC News",
-      "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
-     ]
-    ]
-   ],
-   "center": [
-    "Headlines: UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”.",
-    [
-     [
-      "UPI",
-      "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/"
-     ]
-    ]
-   ],
-   "right": [
-    "Headlines: Fox News: “Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'”.",
-    [
-     [
-      "Fox News",
-      "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "el-sayed-cuba-buildup-is-a-diversion-from-epstein-files",
-   "photo": null,
-   "h": "Newsmax: El-Sayed: Cuba Buildup Is a Diversion From Epstein Files",
+   "h": "NBC News: U.S. warship spotted near Cuba as Trump weighs military action",
    "at": [
     -80,
     21.5
    ],
    "place": "Cuba",
    "cov": [
-    "Newsmax",
-    "The Hill"
+    "NBC News",
+    "HuffPost",
+    "Fox News"
    ],
    "es": {
-    "h": "Newsmax: El-Sayed: Cuba Buildup Is a Diversion From Epstein Files",
+    "h": "NBC News: U.S. warship spotted near Cuba as Trump weighs military action",
     "place": "Cuba",
-    "p": "Titulares relacionados: The Hill: “El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues”.",
-    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": null,
-    "center": "Titulares: The Hill: “El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues”.",
-    "right": "Titulares: Newsmax: “El-Sayed: Cuba Buildup Is a Diversion From Epstein Files”."
+    "p": "Titulares relacionados: HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”. Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”.",
+    "center": null,
+    "right": "Titulares: Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”."
    },
-   "p": "Related headlines: The Hill: “El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues”.",
-   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
-   "left": null,
-   "center": [
-    "Headlines: The Hill: “El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues”.",
+   "p": "Related headlines: HuffPost: “U.S. Warship Spotted Off Coast Of Cuba”. Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. HuffPost: “U.S. Warship Spotted Off Coast Of Cuba”.",
     [
      [
-      "The Hill",
-      "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/"
+      "NBC News",
+      "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+     ],
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c"
      ]
     ]
    ],
+   "center": null,
    "right": [
-    "Headlines: Newsmax: “El-Sayed: Cuba Buildup Is a Diversion From Epstein Files”.",
+    "Headlines: Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
     [
      [
-      "Newsmax",
-      "https://www.newsmax.com/politics/abdul-el-sayed-cuba-epstein-files/2026/12/26/id/1280769"
+      "Fox News",
+      "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
      ]
     ]
    ]
@@ -247,50 +198,6 @@
      ]
     ]
    ]
-  },
-  {
-   "id": "china-again-threatens-retaliation-if-trump-signs-chip-e",
-   "photo": null,
-   "h": "UPI: China again threatens retaliation if Trump signs chip export bill",
-   "at": [
-    105,
-    35
-   ],
-   "place": "China",
-   "cov": [
-    "UPI",
-    "CBS News"
-   ],
-   "es": {
-    "h": "UPI: China amenaza de nuevo con represalias si Trump firma el proyecto de ley de exportación de chips",
-    "place": "China",
-    "p": "Titulares relacionados: CBS News: “Trump dice que firmará un proyecto de ley que restringe las exportaciones de chips a China; El Pentágono considera la acción en Cuba”.",
-    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: CBS News: “Trump dice que firmará un proyecto de ley que restringe las exportaciones de chips a China; El Pentágono considera la acción en Cuba”.",
-    "center": "Titulares: UPI: “China amenaza de nuevo con represalias si Trump firma el proyecto de ley de exportación de chips”.",
-    "right": null
-   },
-   "p": "Related headlines: CBS News: “Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba”.",
-   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
-   "left": [
-    "Headlines: CBS News: “Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba”.",
-    [
-     [
-      "CBS News",
-      "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
-     ]
-    ]
-   ],
-   "center": [
-    "Headlines: UPI: “China again threatens retaliation if Trump signs chip export bill”.",
-    [
-     [
-      "UPI",
-      "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243/"
-     ]
-    ]
-   ],
-   "right": null
   }
  ],
  "sources": [
