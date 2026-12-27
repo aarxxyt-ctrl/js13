@@ -1,0 +1,477 @@
+{
+ "updated": "2026-12-27T22:51:04+00:00",
+ "photos": {
+  "cuba": [
+   "Eastern Cuba from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "hormuz": [
+   "Strait of Hormuz from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "taiwan": [
+   "Taiwan at night, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "china": [
+   "City lights of northern China, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "khyber": [
+   "Khyber region, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "gulf": [
+   "Eastern Saudi Arabia and Qatar, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "turkey": [
+   "Western Turkey at night, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "kyiv": [
+   "Red Cross office in Kyiv after a strike, Dec 23, 2026",
+   "State Emergency Service of Ukraine, CC BY 4.0",
+   "2026-12-23"
+  ]
+ },
+ "blend": [
+  {
+   "id": "israeli-military-targets-hezbollah-s-chief-of-staff-in",
+   "photo": null,
+   "h": "Fox News: Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "at": [
+    35.13,
+    31.47
+   ],
+   "place": "Israel",
+   "cov": [
+    "Fox News",
+    "Euronews",
+    "CBS News"
+   ],
+   "es": {
+    "h": "Fox News: Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+    "place": "Israel",
+    "p": "Titulares relacionados: Euronews: “Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack”. CBS News: “Israel dice que atacó al jefe de Estado Mayor de Hezbolá en un ataque”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “Israel dice que atacó al jefe de Estado Mayor de Hezbolá en un ataque”.",
+    "center": "Titulares: Euronews: “Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack”.",
+    "right": "Titulares: Fox News: “Israeli military targets Hezbollah's chief of staff in major strike south of Beirut”."
+   },
+   "p": "Related headlines: Euronews: “Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack”. CBS News: “Israel says it targeted Hezbollah's chief of staff in strike”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “Israel says it targeted Hezbollah's chief of staff in strike”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: Euronews: “Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack”.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “Israeli military targets Hezbollah's chief of staff in major strike south of Beirut”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ukraine-uses-own-ballistic-missiles-in-russia-strike-ze",
+   "photo": null,
+   "h": "UPI: Ukraine uses own ballistic missiles in Russia strike, Zelensky says",
+   "at": [
+    32,
+    49
+   ],
+   "place": "Ukraine",
+   "cov": [
+    "UPI",
+    "HuffPost"
+   ],
+   "es": {
+    "h": "UPI: Ukraine uses own ballistic missiles in Russia strike, Zelensky says",
+    "place": "Ucrania",
+    "p": "Titulares relacionados: HuffPost: “Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: HuffPost: “Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1”.",
+    "center": "Titulares: UPI: “Ukraine uses own ballistic missiles in Russia strike, Zelensky says”.",
+    "right": null
+   },
+   "p": "Related headlines: HuffPost: “Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: HuffPost: “Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1”.",
+    [
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: UPI: “Ukraine uses own ballistic missiles in Russia strike, Zelensky says”.",
+    [
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/World-News/2026/12/27/ukraine-russia-zelensky-ballistic-missile/6401798397319/"
+     ]
+    ]
+   ],
+   "right": null
+  }
+ ],
+ "sources": [
+  {
+   "n": "MS NOW",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.ms.now",
+   "i": [
+    {
+     "t": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
+     "u": "https://www.ms.now/news/noreaster-poised-to-strike",
+     "d": "2026-12-27T19:53:29+00:00"
+    },
+    {
+     "t": "Cuba military operation prospect draws bipartisan skepticism from Capitol Hill",
+     "u": "https://www.ms.now/news/cuba-invasion-threat-bipartisan-skepticism",
+     "d": "2026-12-27T19:05:10+00:00"
+    },
+    {
+     "t": "Protest turns violent in Israel as Eisenkot warns against incitement",
+     "u": "https://www.ms.now/news/israel-eisenkot-warns-against-incitement",
+     "d": "2026-12-27T00:09:00+00:00"
+    }
+   ]
+  },
+  {
+   "n": "HuffPost",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.huffpost.com",
+   "i": [
+    {
+     "t": "Abdul El-Sayed Blasts 'Warlord' Trump Over Possible Military Action Against Cuba",
+     "u": "https://www.huffpost.com/entry/abdul-el-sayed-donald-trump-military-cuba_n_6b306098e4b03813b7a70547",
+     "d": "2026-12-27T14:12:41+00:00"
+    },
+    {
+     "t": "Russian Attacks Kill 10 In Ukraine As European Nations Report Drone Incursions, Crashes",
+     "u": "https://www.huffpost.com/entry/russia-attacks-ukraine-drone-crashes-incursions_n_6b30f880e4b08783e27788a9",
+     "d": "2026-12-27T11:45:25+00:00"
+    },
+    {
+     "t": "Dominican Republic Seizes Tens Of Thousands Of Gallons Of Diesel From Cuba-Bound Ship",
+     "u": "https://www.huffpost.com/entry/dominican-republican-seizes-diesel-cuba-ship-trump-administration_n_6b30e502e4b03813b7a72855",
+     "d": "2026-12-27T10:41:19+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NBC News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.nbcnews.com",
+   "i": [
+    {
+     "t": "Israel’s new leader escalates abroad amid turmoil at home",
+     "u": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+     "d": "2026-12-27T14:46:28+00:00"
+    },
+    {
+     "t": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+     "u": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+     "d": "2026-12-27T10:23:45+00:00"
+    },
+    {
+     "t": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "u": "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617",
+     "d": "2026-12-26T23:44:34+00:00"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.cbsnews.com",
+   "i": [
+    {
+     "t": "U.S. lawmakers warn Trump against military action in Cuba",
+     "u": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "d": "2026-12-27T17:52:46+00:00"
+    },
+    {
+     "t": "Russian attacks kill 10 in Ukraine",
+     "u": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+     "d": "2026-12-27T15:43:21+00:00"
+    },
+    {
+     "t": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "d": "2026-12-27T04:50:12+00:00"
+    }
+   ]
+  },
+  {
+   "n": "The Hill",
+   "s": "center",
+   "r": "Center",
+   "w": "https://thehill.com",
+   "i": [
+    {
+     "t": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+     "u": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+     "d": "2026-12-27T20:14:41+00:00"
+    },
+    {
+     "t": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+     "u": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+     "d": "2026-12-27T20:04:57+00:00"
+    },
+    {
+     "t": "Future of US military assistance to Israel in doubt with Trump threats",
+     "u": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
+     "d": "2026-12-27T17:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "n": "UPI",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.upi.com",
+   "i": [
+    {
+     "t": "Ukraine uses own ballistic missiles in Russia strike, Zelensky says",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/27/ukraine-russia-zelensky-ballistic-missile/6401798397319/",
+     "d": "2026-12-27T20:14:08+00:00"
+    },
+    {
+     "t": "Israeli airstrike kills Hezbollah military leader Bilal Abu Issa",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/27/lebanon-hezbollah-bilal-abu-issa-killed/1721798384129/",
+     "d": "2026-12-27T15:58:17+00:00"
+    },
+    {
+     "t": "Military helicopter crash kills 15 in South Sudan",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/26/south-sudan-military-helicopter-crash/5011798339413/",
+     "d": "2026-12-27T03:25:35+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NewsNation",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.newsnationnow.com",
+   "i": [
+    {
+     "t": "Cuba-bound diesel seized as US tanker planes move to Florida",
+     "u": "https://www.newsnationnow.com/world/cuba-diesel-military-planes-florida-trump/",
+     "d": "2026-12-27T20:38:29+00:00"
+    },
+    {
+     "t": "Iran says nuclear work will continue 'stronger than before'",
+     "u": "https://www.newsnationnow.com/world/iran-war-nuclear/",
+     "d": "2026-12-27T13:42:56+00:00"
+    },
+    {
+     "t": "China concludes probes on US trade barriers",
+     "u": "https://www.newsnationnow.com/world/china-investigation-us-trade-barriers/",
+     "d": "2026-12-27T11:47:31+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Euronews",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.euronews.com",
+   "i": [
+    {
+     "t": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+     "u": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+     "d": "2026-12-27T20:38:54+00:00"
+    },
+    {
+     "t": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+     "u": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+     "d": "2026-12-27T15:10:04+00:00"
+    },
+    {
+     "t": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
+     "u": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
+     "d": "2026-12-27T11:36:20+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Fox News",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.foxnews.com",
+   "i": [
+    {
+     "t": "Why Taiwan matters to America's national security as experts weigh threats from China",
+     "u": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
+     "d": "2026-12-27T14:08:00+00:00"
+    },
+    {
+     "t": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
+     "u": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
+     "d": "2026-12-27T13:00:25+00:00"
+    },
+    {
+     "t": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+     "u": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+     "d": "2026-12-27T12:43:23+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Wire",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.dailywire.com",
+   "i": [
+    {
+     "t": "Hamas Commander’s Memoir Wrecks Anti-Israel Lies About October 7 And Gaza",
+     "u": "https://www.dailywire.com/news/hamas-commanders-memoir-wrecks-anti-israel-lies-about-october-7-and-gaza",
+     "d": "2026-12-27T08:00:37+00:00"
+    },
+    {
+     "t": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+     "u": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
+     "d": "2026-12-26T09:44:43+00:00"
+    },
+    {
+     "t": "Qatari Cash Backs Hollywood Studio Pushing Anti-Israel Documentary",
+     "u": "https://www.dailywire.com/news/qatari-cash-backs-hollywood-studio-pushing-anti-israel-documentary",
+     "d": "2026-12-25T09:16:45+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Newsmax",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://www.newsmax.com",
+   "i": [
+    {
+     "t": "Sen. Schmitt: Cuba Sanctions Working, Military Action Unneeded",
+     "u": "https://www.newsmax.com/politics/communist-cuba-eric-schmitt/2026/12/27/id/1280821",
+     "d": "2026-12-27T19:01:19+00:00"
+    },
+    {
+     "t": "Trump Casts Doubt on $7.6 Billion in Israel Military Aid",
+     "u": "https://www.newsmax.com/politics/donald-trump-israel-military-aid/2026/12/27/id/1280819",
+     "d": "2026-12-27T18:50:59+00:00"
+    },
+    {
+     "t": "Blaine Holt to Newsmax: Cuba's Leaders Could Be Forced Into Exile",
+     "u": "https://www.newsmax.com/politics/communist-cuba-exile/2026/12/27/id/1280817",
+     "d": "2026-12-27T17:57:40+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Caller",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://dailycaller.com",
+   "i": [
+    {
+     "t": "Caribbean Nation Seizes Thousands Of Gallons Of Diesel Headed To Cuba As Trump Steps Up International Pressure",
+     "u": "https://dailycaller.com/2026/12/27/dominican-republic-seize-large-diesel-shipment-with-american-help-military-invasion-rumors",
+     "d": "2026-12-27T18:15:15+00:00"
+    },
+    {
+     "t": "Japan To Ramp Up Support For Continued US Military Presence By 50%",
+     "u": "https://dailycaller.com/2026/12/26/japan-increase-financial-support-united-states-military-presence",
+     "d": "2026-12-27T02:26:45+00:00"
+    },
+    {
+     "t": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
+     "u": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
+     "d": "2026-12-27T00:36:16+00:00"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "s": "center",
+   "n": "Euronews",
+   "t": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+   "es": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+   "u": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+  },
+  {
+   "s": "center",
+   "n": "NewsNation",
+   "t": "Cuba-bound diesel seized as US tanker planes move to Florida",
+   "es": "Cuba-bound diesel seized as US tanker planes move to Florida",
+   "u": "https://www.newsnationnow.com/world/cuba-diesel-military-planes-florida-trump/"
+  },
+  {
+   "s": "center",
+   "n": "The Hill",
+   "t": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+   "es": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+   "u": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
+  },
+  {
+   "s": "right",
+   "n": "Daily Caller",
+   "t": "GOP Rep Beth Van Duyne Calls Out ‘Abusive’ Visa Program For Undercutting American Workers",
+   "es": "GOP Rep Beth Van Duyne Calls Out ‘Abusive’ Visa Program For Undercutting American Workers",
+   "u": "https://dailycaller.com/2026/12/27/beth-van-duyne-calls-out-abusive-h-1b-visa-program-undercutting-american-workers-fox-news-sunday-cheryl-casone"
+  }
+ ],
+ "watch": [
+  {
+   "t": "Second Ukraine–Russia holiday truce begins",
+   "es": "Empieza la segunda tregua entre Ucrania y Rusia",
+   "on": "2026-12-31"
+  },
+  {
+   "t": "Catherine Pollard takes over as interim UN chief",
+   "es": "Catherine Pollard asume como jefa interina de la ONU",
+   "on": "2027-01-01"
+  },
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
+  },
+  {
+   "t": "US–China trade truce expires",
+   "es": "Vence la tregua comercial entre EE. UU. y China",
+   "on": "2027-07-10"
+  }
+ ],
+ "alert": null,
+ "war": [],
+ "feedAt": "2026-12-27T21:08:06+00:00"
+}
