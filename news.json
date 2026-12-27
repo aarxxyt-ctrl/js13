@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:15:02+00:00",
+ "updated": "2026-12-27T01:00:28+00:00",
  "photos": {
   "cuba": [
    "Eastern Cuba from space, Dec 24, 2026",
@@ -66,7 +66,7 @@
     "agree": "5 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
     "left": "Titulares: NBC News: “Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad”. CBS News: “Rusia ataca Kiev con misiles después de que finalice el alto el fuego, dice el alcalde”.",
     "center": "Titulares: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
-    "right": "Titulares: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. Fox News: “Rusia lanza un ataque mortal con misiles balísticos contra Ucrania inmediatamente después de que termine el alto el fuego de Navidad”."
+    "right": "Titulares: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. Fox News: “Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends”."
    },
    "p": "Related headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. CBS News: “Russia attacks Kyiv with missiles after ceasefire ends, mayor says”.",
    "agree": "5 outlets have related headlines in this feed sample. Open the reports to check the details.",
@@ -121,13 +121,13 @@
     "Fox News"
    ],
    "es": {
-    "h": "NBC News: U.S. warship spotted near Cuba as Trump weighs military action",
+    "h": "NBC News: Buque de guerra estadounidense avistado cerca de Cuba mientras Trump sopesa una acción militar",
     "place": "Cuba",
-    "p": "Titulares relacionados: HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”. Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”.",
+    "p": "Titulares relacionados: HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”. Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
     "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”.",
+    "left": "Titulares: NBC News: “Buque de guerra estadounidense avistado cerca de Cuba mientras Trump sopesa una acción militar”. HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”.",
     "center": null,
-    "right": "Titulares: Fox News: “Un buque de guerra de la Armada de Estados Unidos fue visto frente a las costas de Cuba en Nochebuena, mientras aumentan los temores de una invasión”."
+    "right": "Titulares: Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”."
    },
    "p": "Related headlines: HuffPost: “U.S. Warship Spotted Off Coast Of Cuba”. Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
    "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
@@ -151,50 +151,6 @@
      [
       "Fox News",
       "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "four-tankers-catch-fire-near-strait-of-hormuz-iran-s-mi",
-   "photo": null,
-   "h": "NewsNation: Four tankers catch fire near Strait of Hormuz, Iran's military says",
-   "at": [
-    53,
-    32
-   ],
-   "place": "Iran",
-   "cov": [
-    "NewsNation",
-    "Daily Caller"
-   ],
-   "es": {
-    "h": "NewsNation: Cuatro petroleros se incendian cerca del Estrecho de Ormuz, dice el ejército de Irán",
-    "place": "Iran",
-    "p": "Titulares relacionados: Daily Caller: “Los conductores aprovechan las vacaciones de Navidad para bajar los precios del gas, a pesar de que Irán afirma que un nuevo petrolero lo golpeó”.",
-    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": null,
-    "center": "Titulares: NewsNation: “Cuatro petroleros se incendian cerca del Estrecho de Ormuz, dice el ejército de Irán”.",
-    "right": "Titulares: Daily Caller: “Los conductores aprovechan las vacaciones de Navidad para bajar los precios del gas, a pesar de que Irán afirma que un nuevo petrolero lo golpeó”."
-   },
-   "p": "Related headlines: Daily Caller: “Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits”.",
-   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
-   "left": null,
-   "center": [
-    "Headlines: NewsNation: “Four tankers catch fire near Strait of Hormuz, Iran's military says”.",
-    [
-     [
-      "NewsNation",
-      "https://www.newsnationnow.com/world/four-tankers-fire-strait-of-hormuz/"
-     ]
-    ]
-   ],
-   "right": [
-    "Headlines: Daily Caller: “Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits”.",
-    [
-     [
-      "Daily Caller",
-      "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa"
      ]
     ]
    ]
@@ -277,6 +233,11 @@
    "w": "https://www.cbsnews.com",
    "i": [
     {
+     "t": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "d": "2026-12-26T22:32:03+00:00"
+    },
+    {
      "t": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
      "u": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
      "d": "2026-12-26T20:01:47+00:00"
@@ -285,11 +246,6 @@
      "t": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
      "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
      "d": "2026-12-26T15:53:03+00:00"
-    },
-    {
-     "t": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-     "u": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-     "d": "2026-12-26T15:50:00+00:00"
     }
    ]
   },
@@ -300,19 +256,19 @@
    "w": "https://thehill.com",
    "i": [
     {
+     "t": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+     "u": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+     "d": "2026-12-26T21:36:10+00:00"
+    },
+    {
+     "t": "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
+     "u": "https://thehill.com/media/6302774-bannon-warns-trump-cuba-action/",
+     "d": "2026-12-26T21:14:55+00:00"
+    },
+    {
      "t": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
      "u": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
      "d": "2026-12-26T19:39:27+00:00"
-    },
-    {
-     "t": "El-Sayed calls rising Cuba tensions 'a diversion' from US affordability issues",
-     "u": "https://thehill.com/homenews/senate/6302683-el-sayed-trump-cuba-threats/",
-     "d": "2026-12-26T17:05:06+00:00"
-    },
-    {
-     "t": "Trump enters lame-duck era with depleted ambassador corps",
-     "u": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
-     "d": "2026-12-26T17:00:00+00:00"
     }
    ]
   },
@@ -346,19 +302,19 @@
    "w": "https://www.newsnationnow.com",
    "i": [
     {
-     "t": "Trump enters lame-duck era with depleted ambassador corps",
-     "u": "https://www.newsnationnow.com/politics/trump-lame-duck-presidency-embassy-ambassador/",
-     "d": "2026-12-26T18:55:45+00:00"
+     "t": "Bipartisan lawmakers oppose Trump’s possible military action on Cuba",
+     "u": "https://www.newsnationnow.com/politics/lawmakers-oppose-trump-military-action-on-cuba/",
+     "d": "2026-12-26T22:22:32+00:00"
     },
     {
-     "t": "Four tankers catch fire near Strait of Hormuz, Iran's military says",
-     "u": "https://www.newsnationnow.com/world/four-tankers-fire-strait-of-hormuz/",
-     "d": "2026-12-26T14:24:19+00:00"
+     "t": "China threatens retaliation over US AI chip export bill",
+     "u": "https://www.newsnationnow.com/world/china/china-threatens-retaliation-over-us-ai-chip-export-bill/",
+     "d": "2026-12-26T21:42:15+00:00"
     },
     {
-     "t": "Russian attacks kill 1, injure 13 as Christmas ceasefire ends",
-     "u": "https://www.newsnationnow.com/world/russia-at-war/russian-attacks-christmas-ceasefire-ends/",
-     "d": "2026-12-26T11:45:31+00:00"
+     "t": "Iraq deploys security forces after militia threat to US embassy in Baghdad",
+     "u": "https://www.newsnationnow.com/world/iraq-deploys-security-forces-baghdad-united-states-embassy/",
+     "d": "2026-12-26T21:38:34+00:00"
     }
    ]
   },
@@ -392,6 +348,11 @@
    "w": "https://www.foxnews.com",
    "i": [
     {
+     "t": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+     "u": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+     "d": "2026-12-26T23:27:44+00:00"
+    },
+    {
      "t": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
      "u": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
      "d": "2026-12-26T18:57:04+00:00"
@@ -400,11 +361,6 @@
      "t": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
      "u": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
      "d": "2026-12-26T15:25:28+00:00"
-    },
-    {
-     "t": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
-     "u": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
-     "d": "2026-12-26T13:32:25+00:00"
     }
    ]
   },
@@ -481,31 +437,31 @@
  "spots": [
   {
    "s": "center",
+   "n": "NewsNation",
+   "t": "Prince Harry's security fight returns as UK MPs seek review",
+   "es": "Prince Harry's security fight returns as UK MPs seek review",
+   "u": "https://www.newsnationnow.com/entertainment-news/prince-harry-security-fight-uk-mps-review/"
+  },
+  {
+   "s": "right",
+   "n": "Fox News",
+   "t": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+   "es": "Demócrata advierte que la guerra con Cuba sería 'ilegal e inconstitucional' mientras aumenta la presión de Estados Unidos",
+   "u": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
+  },
+  {
+   "s": "center",
    "n": "UPI",
-   "t": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
-   "es": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
-   "u": "https://www.upi.com/Top_News/World-News/2026/12/26/pakistan-al-jazeera-banned/9741798318174/"
+   "t": "Christmas Day fire kills at least 14 at nursing home in Brazil",
+   "es": "Christmas Day fire kills at least 14 at nursing home in Brazil",
+   "u": "https://www.upi.com/Top_News/World-News/2026/12/26/latam-brazil-christmas-fire-retirement-home/7101798326506/"
   },
   {
    "s": "left",
    "n": "CBS News",
-   "t": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
-   "es": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
-   "u": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/"
-  },
-  {
-   "s": "center",
-   "n": "Euronews",
-   "t": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
-   "es": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
-   "u": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles"
-  },
-  {
-   "s": "left",
-   "n": "MS NOW",
-   "t": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
-   "es": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
-   "u": "https://www.ms.now/news/kwanzaa-holiday-black-history-christmas"
+   "t": "Israel says it targeted Hezbollah's chief of staff in strike",
+   "es": "Israel dice que atacó al jefe de Estado Mayor de Hezbolá en un ataque",
+   "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
   }
  ],
  "watch": [
@@ -532,5 +488,5 @@
  ],
  "alert": null,
  "war": [],
- "feedAt": "2026-12-26T21:14:21+00:00"
+ "feedAt": "2026-12-26T23:45:54+00:00"
 }
