@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:00:28+00:00",
+ "updated": "2026-12-27T19:06:07+00:00",
  "photos": {
   "cuba": [
    "Eastern Cuba from space, Dec 24, 2026",
@@ -54,28 +54,28 @@
    "place": "Ukraine",
    "cov": [
     "NBC News",
-    "Daily Wire",
+    "The Hill",
     "CBS News",
-    "UPI",
-    "Fox News"
+    "HuffPost",
+    "Daily Wire"
    ],
    "es": {
     "h": "NBC News: Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad",
     "place": "Ucrania",
-    "p": "Titulares relacionados: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. CBS News: “Rusia ataca Kiev con misiles después de que finalice el alto el fuego, dice el alcalde”.",
+    "p": "Titulares relacionados: The Hill: “Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions”. CBS News: “Rusia ataca Kiev con misiles después de que finalice el alto el fuego, dice el alcalde”.",
     "agree": "5 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
     "left": "Titulares: NBC News: “Los ataques rusos golpean a Ucrania mientras expira el alto el fuego de Navidad”. CBS News: “Rusia ataca Kiev con misiles después de que finalice el alto el fuego, dice el alcalde”.",
-    "center": "Titulares: UPI: “4 muertos en Ucrania cuando Rusia ataca después de que termine la tregua de Navidad”.",
-    "right": "Titulares: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”. Fox News: “Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends”."
+    "center": "Titulares: The Hill: “Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions”.",
+    "right": "Titulares: Daily Wire: “Rusia renueva los ataques contra Kiev inmediatamente después de que finalice la tregua de Navidad”."
    },
-   "p": "Related headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. CBS News: “Russia attacks Kyiv with missiles after ceasefire ends, mayor says”.",
+   "p": "Related headlines: The Hill: “Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions”. CBS News: “Russia attacks Kyiv with missiles after ceasefire ends, mayor says”.",
    "agree": "5 outlets have related headlines in this feed sample. Open the reports to check the details.",
    "left": [
     "Headlines: NBC News: “Russian strikes pummel Ukraine as Christmas ceasefire expires”. CBS News: “Russia attacks Kyiv with missiles after ceasefire ends, mayor says”.",
     [
      [
       "NBC News",
-      "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
+      "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617"
      ],
      [
       "CBS News",
@@ -84,73 +84,126 @@
     ]
    ],
    "center": [
-    "Headlines: UPI: “4 dead in Ukraine as Russia attacks after Christmas truce ends”.",
+    "Headlines: The Hill: “Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions”.",
     [
      [
-      "UPI",
-      "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/"
+      "The Hill",
+      "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
      ]
     ]
    ],
    "right": [
-    "Headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”. Fox News: “Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends”.",
+    "Headlines: Daily Wire: “Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends”.",
     [
      [
       "Daily Wire",
       "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends"
-     ],
-     [
-      "Fox News",
-      "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
      ]
     ]
    ]
   },
   {
-   "id": "u-s-warship-spotted-near-cuba-as-trump-weighs-military",
+   "id": "israeli-military-targets-hezbollah-s-chief-of-staff-in",
    "photo": null,
-   "h": "NBC News: U.S. warship spotted near Cuba as Trump weighs military action",
+   "h": "Fox News: Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "at": [
+    35.13,
+    31.47
+   ],
+   "place": "Israel",
+   "cov": [
+    "Fox News",
+    "Euronews",
+    "CBS News"
+   ],
+   "es": {
+    "h": "Fox News: El ejército israelí ataca al jefe de Estado Mayor de Hezbolá en un gran ataque al sur de Beirut",
+    "place": "Israel",
+    "p": "Titulares relacionados: Euronews: “Senior Hezbollah commander killed in Israeli strike on Lebanon”. CBS News: “Israel dice que atacó al jefe de Estado Mayor de Hezbolá en un ataque”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “Israel dice que atacó al jefe de Estado Mayor de Hezbolá en un ataque”.",
+    "center": "Titulares: Euronews: “Senior Hezbollah commander killed in Israeli strike on Lebanon”.",
+    "right": "Titulares: Fox News: “El ejército israelí ataca al jefe de Estado Mayor de Hezbolá en un gran ataque al sur de Beirut”."
+   },
+   "p": "Related headlines: Euronews: “Senior Hezbollah commander killed in Israeli strike on Lebanon”. CBS News: “Israel says it targeted Hezbollah's chief of staff in strike”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “Israel says it targeted Hezbollah's chief of staff in strike”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: Euronews: “Senior Hezbollah commander killed in Israeli strike on Lebanon”.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “Israeli military targets Hezbollah's chief of staff in major strike south of Beirut”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "abdul-el-sayed-cuba-invasion-about-epstein-files",
+   "photo": null,
+   "h": "Newsmax: Abdul El Sayed: Cuba Invasion About Epstein Files",
    "at": [
     -80,
     21.5
    ],
    "place": "Cuba",
    "cov": [
-    "NBC News",
-    "HuffPost",
-    "Fox News"
+    "Newsmax",
+    "MS NOW",
+    "NewsNation"
    ],
    "es": {
-    "h": "NBC News: Buque de guerra estadounidense avistado cerca de Cuba mientras Trump sopesa una acción militar",
+    "h": "Newsmax: Abdul El Sayed: La Invasión de Cuba Sobre los Archivos Epstein",
     "place": "Cuba",
-    "p": "Titulares relacionados: HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”. Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
+    "p": "Titulares relacionados: MS NOW: “El Sayed dice que el sable de Cuba de Trump es para distraer de los archivos de Epstein”. NewsNation: “Las Fuerzas Armadas de Cuba: ¿Podrían resistir una invasión moderna de Estados Unidos?”.",
     "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: NBC News: “Buque de guerra estadounidense avistado cerca de Cuba mientras Trump sopesa una acción militar”. HuffPost: “Buque de guerra estadounidense avistado frente a la costa de Cuba”.",
-    "center": null,
-    "right": "Titulares: Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”."
+    "left": "Titulares: MS NOW: “El Sayed dice que el sable de Cuba de Trump es para distraer de los archivos de Epstein”.",
+    "center": "Titulares: NewsNation: “Las Fuerzas Armadas de Cuba: ¿Podrían resistir una invasión moderna de Estados Unidos?”.",
+    "right": "Titulares: Newsmax: “Abdul El Sayed: La Invasión de Cuba Sobre los Archivos Epstein”."
    },
-   "p": "Related headlines: HuffPost: “U.S. Warship Spotted Off Coast Of Cuba”. Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
+   "p": "Related headlines: MS NOW: “El-Sayed says Trump’s Cuba saber-rattling is to distract from Epstein files”. NewsNation: “Cuba's military: Could it withstand a modern US invasion?”.",
    "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
    "left": [
-    "Headlines: NBC News: “U.S. warship spotted near Cuba as Trump weighs military action”. HuffPost: “U.S. Warship Spotted Off Coast Of Cuba”.",
+    "Headlines: MS NOW: “El-Sayed says Trump’s Cuba saber-rattling is to distract from Epstein files”.",
     [
      [
-      "NBC News",
-      "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
-     ],
-     [
-      "HuffPost",
-      "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c"
+      "MS NOW",
+      "https://www.ms.now/news/el-sayed-accuses-trump-distraction-epstein"
      ]
     ]
    ],
-   "center": null,
-   "right": [
-    "Headlines: Fox News: “US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount”.",
+   "center": [
+    "Headlines: NewsNation: “Cuba's military: Could it withstand a modern US invasion?”.",
     [
      [
-      "Fox News",
-      "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+      "NewsNation",
+      "https://www.newsnationnow.com/us-news/military/cuba-military-modern-us-invasion/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Newsmax: “Abdul El Sayed: Cuba Invasion About Epstein Files”.",
+    [
+     [
+      "Newsmax",
+      "https://www.newsmax.com/politics/abdul-el-sayed-cuba-epstein-files/2026/12/26/id/1280769"
      ]
     ]
    ]
@@ -164,19 +217,19 @@
    "w": "https://www.ms.now",
    "i": [
     {
+     "t": "Protest turns violent in Israel as Eisenkot warns against incitement",
+     "u": "https://www.ms.now/news/israel-eisenkot-warns-against-incitement",
+     "d": "2026-12-27T00:09:00+00:00"
+    },
+    {
+     "t": "El-Sayed says Trump’s Cuba saber-rattling is to distract from Epstein files",
+     "u": "https://www.ms.now/news/el-sayed-accuses-trump-distraction-epstein",
+     "d": "2026-12-26T23:04:00+00:00"
+    },
+    {
      "t": "U.S. sends warning shot to Cuba, raising fears of military action",
      "u": "https://www.ms.now/news/mike-waltz-trump-cuba-us-military-action",
      "d": "2026-12-26T18:28:48+00:00"
-    },
-    {
-     "t": "Kwanzaa marks 60 years as U.S. cities plan public celebrations",
-     "u": "https://www.ms.now/news/kwanzaa-holiday-black-history-christmas",
-     "d": "2026-12-26T19:14:49+00:00"
-    },
-    {
-     "t": "Course-correcting at the Justice Department",
-     "u": "https://www.ms.now/criminal-justice/rachel-maddow-book-justice-department-integrity",
-     "d": "2026-12-26T12:32:02+00:00"
     }
    ]
   },
@@ -187,19 +240,19 @@
    "w": "https://www.huffpost.com",
    "i": [
     {
-     "t": "'This Quagmire Must End': Sen. Duckworth Renews Calls To End Iran War",
-     "u": "https://www.huffpost.com/entry/tammy-duckworth-iran-war-christmas-day-post_n_6b2f2009e4b08783e2774661",
-     "d": "2026-12-26T04:49:04+00:00"
+     "t": "Abdul El-Sayed Blasts 'Warlord' Trump Over Possible Military Action Against Cuba",
+     "u": "https://www.huffpost.com/entry/abdul-el-sayed-donald-trump-military-cuba_n_6b306098e4b03813b7a70547",
+     "d": "2026-12-27T14:12:41+00:00"
     },
     {
-     "t": "U.S. Warship Spotted Off Coast Of Cuba",
-     "u": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
-     "d": "2026-12-26T01:33:49+00:00"
+     "t": "Russian Attacks Kill 10 In Ukraine As European Nations Report Drone Incursions, Crashes",
+     "u": "https://www.huffpost.com/entry/russia-attacks-ukraine-drone-crashes-incursions_n_6b30f880e4b08783e27788a9",
+     "d": "2026-12-27T11:45:25+00:00"
     },
     {
-     "t": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
-     "u": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
-     "d": "2026-12-26T01:19:58+00:00"
+     "t": "Dominican Republic Seizes Tens Of Thousands Of Gallons Of Diesel From Cuba-Bound Ship",
+     "u": "https://www.huffpost.com/entry/dominican-republican-seizes-diesel-cuba-ship-trump-administration_n_6b30e502e4b03813b7a72855",
+     "d": "2026-12-27T10:41:19+00:00"
     }
    ]
   },
@@ -210,19 +263,19 @@
    "w": "https://www.nbcnews.com",
    "i": [
     {
-     "t": "U.S. warship spotted near Cuba as Trump weighs military action",
-     "u": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
-     "d": "2026-12-26T16:37:42+00:00"
+     "t": "Israel’s new leader escalates abroad amid turmoil at home",
+     "u": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570",
+     "d": "2026-12-27T14:46:28+00:00"
+    },
+    {
+     "t": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+     "u": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+     "d": "2026-12-27T10:23:45+00:00"
     },
     {
      "t": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-     "u": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
-     "d": "2026-12-26T11:17:02+00:00"
-    },
-    {
-     "t": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-     "u": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
-     "d": "2026-12-25T13:59:48+00:00"
+     "u": "https://www.nbcnews.com/nightly-news/video/russian-strikes-pummel-ukraine-as-christmas-ceasefire-expires-275915845617",
+     "d": "2026-12-26T23:44:34+00:00"
     }
    ]
   },
@@ -233,19 +286,19 @@
    "w": "https://www.cbsnews.com",
    "i": [
     {
+     "t": "U.S. lawmakers warn Trump against military action in Cuba",
+     "u": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "d": "2026-12-27T16:17:11+00:00"
+    },
+    {
+     "t": "Russian attacks kill 10 in Ukraine",
+     "u": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+     "d": "2026-12-27T15:43:21+00:00"
+    },
+    {
      "t": "Israel says it targeted Hezbollah's chief of staff in strike",
      "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-     "d": "2026-12-26T22:32:03+00:00"
-    },
-    {
-     "t": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
-     "u": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
-     "d": "2026-12-26T20:01:47+00:00"
-    },
-    {
-     "t": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "d": "2026-12-26T15:53:03+00:00"
+     "d": "2026-12-27T04:50:12+00:00"
     }
    ]
   },
@@ -256,19 +309,19 @@
    "w": "https://thehill.com",
    "i": [
     {
-     "t": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
-     "u": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
-     "d": "2026-12-26T21:36:10+00:00"
+     "t": "Ernst voices concerns about Hegseth’s tenure, treatment of women in military",
+     "u": "https://thehill.com/homenews/senate/6302973-ernst-criticizes-hegseth-military-women/",
+     "d": "2026-12-27T15:47:47+00:00"
     },
     {
-     "t": "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
-     "u": "https://thehill.com/media/6302774-bannon-warns-trump-cuba-action/",
-     "d": "2026-12-26T21:14:55+00:00"
+     "t": "Putin says he has ‘a certain chemistry’ with Trump",
+     "u": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
+     "d": "2026-12-27T14:08:46+00:00"
     },
     {
-     "t": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-     "u": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
-     "d": "2026-12-26T19:39:27+00:00"
+     "t": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+     "u": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
+     "d": "2026-12-27T13:13:49+00:00"
     }
    ]
   },
@@ -279,19 +332,19 @@
    "w": "https://www.upi.com",
    "i": [
     {
-     "t": "Pakistan shuts down Al Jazeera bureau, drawing condemnation",
-     "u": "https://www.upi.com/Top_News/World-News/2026/12/26/pakistan-al-jazeera-banned/9741798318174/",
-     "d": "2026-12-26T20:55:22+00:00"
+     "t": "Israeli airstrike kills Hezbollah military leader Bilal Abu Issa",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/27/lebanon-hezbollah-bilal-abu-issa-killed/1721798384129/",
+     "d": "2026-12-27T15:58:17+00:00"
     },
     {
-     "t": "Trump administration signals moves on Cuba; senators ally against it",
-     "u": "https://www.upi.com/Top_News/US/2026/12/26/trump-signals-cuba-senators-ally/7311798316335/",
-     "d": "2026-12-26T20:36:43+00:00"
+     "t": "Military helicopter crash kills 15 in South Sudan",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/26/south-sudan-military-helicopter-crash/5011798339413/",
+     "d": "2026-12-27T03:25:35+00:00"
     },
     {
-     "t": "4 dead in Ukraine as Russia attacks after Christmas truce ends",
-     "u": "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/",
-     "d": "2026-12-26T16:16:53+00:00"
+     "t": "Dozens injured as pro-Netanyahu protesters clash with Israeli police",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/26/right-wing-protests-netanyahu-eisenkot/3181798334645/",
+     "d": "2026-12-27T01:37:38+00:00"
     }
    ]
   },
@@ -302,19 +355,19 @@
    "w": "https://www.newsnationnow.com",
    "i": [
     {
-     "t": "Bipartisan lawmakers oppose Trump’s possible military action on Cuba",
-     "u": "https://www.newsnationnow.com/politics/lawmakers-oppose-trump-military-action-on-cuba/",
-     "d": "2026-12-26T22:22:32+00:00"
+     "t": "Iran says nuclear work will continue 'stronger than before'",
+     "u": "https://www.newsnationnow.com/world/iran-war-nuclear/",
+     "d": "2026-12-27T13:42:56+00:00"
     },
     {
-     "t": "China threatens retaliation over US AI chip export bill",
-     "u": "https://www.newsnationnow.com/world/china/china-threatens-retaliation-over-us-ai-chip-export-bill/",
-     "d": "2026-12-26T21:42:15+00:00"
+     "t": "China concludes probes on US trade barriers",
+     "u": "https://www.newsnationnow.com/world/china-investigation-us-trade-barriers/",
+     "d": "2026-12-27T11:47:31+00:00"
     },
     {
-     "t": "Iraq deploys security forces after militia threat to US embassy in Baghdad",
-     "u": "https://www.newsnationnow.com/world/iraq-deploys-security-forces-baghdad-united-states-embassy/",
-     "d": "2026-12-26T21:38:34+00:00"
+     "t": "Cuba's military: Could it withstand a modern US invasion?",
+     "u": "https://www.newsnationnow.com/us-news/military/cuba-military-modern-us-invasion/",
+     "d": "2026-12-27T07:06:18+00:00"
     }
    ]
   },
@@ -325,19 +378,19 @@
    "w": "https://www.euronews.com",
    "i": [
     {
-     "t": "Ukrainian families honour fallen soldiers in Lviv cemetery on Christmas Eve",
-     "u": "https://www.euronews.com/video/2026/12/25/ukrainian-families-honour-fallen-soldiers-in-lviv-cemetery-on-christmas-eve",
-     "d": "2026-12-25T09:59:02+00:00"
+     "t": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+     "u": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+     "d": "2026-12-27T15:10:04+00:00"
     },
     {
-     "t": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
-     "u": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
-     "d": "2026-12-25T09:03:19+00:00"
+     "t": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
+     "u": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
+     "d": "2026-12-27T11:36:20+00:00"
     },
     {
-     "t": "Syrian Christians celebrate third Christmas after al-Assad's fall",
-     "u": "https://www.euronews.com/2026/12/24/syrian-christian-celebrate-third-christmas-after-assads-fall",
-     "d": "2026-12-24T16:11:33+00:00"
+     "t": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+     "u": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
+     "d": "2026-12-27T09:49:15+00:00"
     }
    ]
   },
@@ -348,19 +401,19 @@
    "w": "https://www.foxnews.com",
    "i": [
     {
-     "t": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-     "u": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
-     "d": "2026-12-26T23:27:44+00:00"
+     "t": "Why Taiwan matters to America's national security as experts weigh threats from China",
+     "u": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
+     "d": "2026-12-27T14:08:00+00:00"
     },
     {
-     "t": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
-     "u": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
-     "d": "2026-12-26T18:57:04+00:00"
+     "t": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
+     "u": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
+     "d": "2026-12-27T13:00:25+00:00"
     },
     {
-     "t": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
-     "u": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
-     "d": "2026-12-26T15:25:28+00:00"
+     "t": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+     "u": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+     "d": "2026-12-27T12:43:23+00:00"
     }
    ]
   },
@@ -371,6 +424,11 @@
    "w": "https://www.dailywire.com",
    "i": [
     {
+     "t": "Hamas Commander’s Memoir Wrecks Anti-Israel Lies About October 7 And Gaza",
+     "u": "https://www.dailywire.com/news/hamas-commanders-memoir-wrecks-anti-israel-lies-about-october-7-and-gaza",
+     "d": "2026-12-27T08:00:37+00:00"
+    },
+    {
      "t": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
      "u": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
      "d": "2026-12-26T09:44:43+00:00"
@@ -379,11 +437,6 @@
      "t": "Qatari Cash Backs Hollywood Studio Pushing Anti-Israel Documentary",
      "u": "https://www.dailywire.com/news/qatari-cash-backs-hollywood-studio-pushing-anti-israel-documentary",
      "d": "2026-12-25T09:16:45+00:00"
-    },
-    {
-     "t": "Trump To Troops On Christmas: ‘I Love Being With All Of You’",
-     "u": "https://www.dailywire.com/news/trump-to-troops-on-christmas-i-love-being-with-all-of-you",
-     "d": "2026-12-24T20:05:23+00:00"
     }
    ]
   },
@@ -394,19 +447,19 @@
    "w": "https://www.newsmax.com",
    "i": [
     {
-     "t": "Michael Savage to Newsmax: Eisenkot 'a Real War Hero'",
-     "u": "https://www.newsmax.com/politics/michael-savage-israel-gadi-eisenkot/2026/12/26/id/1280770",
-     "d": "2026-12-26T18:23:55+00:00"
+     "t": "Joni Ernst Criticizes Hegseth's Treatment of Military Women",
+     "u": "https://www.newsmax.com/politics/joni-ernst-pete-hegseth-military/2026/12/27/id/1280809",
+     "d": "2026-12-27T15:20:58+00:00"
     },
     {
-     "t": "Abdul El Sayed: Cuba Invasion About Epstein Files",
-     "u": "https://www.newsmax.com/politics/abdul-el-sayed-cuba-epstein-files/2026/12/26/id/1280769",
-     "d": "2026-12-26T18:23:17+00:00"
+     "t": "King, Kingston to Newsmax: Cuba Military Action Carries Risks",
+     "u": "https://www.newsmax.com/politics/cuba-donald-trump-pete-king/2026/12/27/id/1280803",
+     "d": "2026-12-27T13:42:08+00:00"
     },
     {
-     "t": "Report: Carmakers Doubt Canada Car Tariff Will Double",
-     "u": "https://www.newsmax.com/politics/donald-trump-auto-canada/2026/12/25/id/1280728",
-     "d": "2026-12-25T21:50:00+00:00"
+     "t": "Brent Sadler to Newsmax: Military Pressure Key to Cuba Deal",
+     "u": "https://www.newsmax.com/politics/cuba-donald-trump-military/2026/12/27/id/1280799",
+     "d": "2026-12-27T12:41:22+00:00"
     }
    ]
   },
@@ -417,51 +470,51 @@
    "w": "https://dailycaller.com",
    "i": [
     {
+     "t": "Japan To Ramp Up Support For Continued US Military Presence By 50%",
+     "u": "https://dailycaller.com/2026/12/26/japan-increase-financial-support-united-states-military-presence",
+     "d": "2026-12-27T02:26:45+00:00"
+    },
+    {
+     "t": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
+     "u": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
+     "d": "2026-12-27T00:36:16+00:00"
+    },
+    {
      "t": "Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
      "u": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation",
      "d": "2026-12-26T20:00:33+00:00"
-    },
-    {
-     "t": "Russia Decrees Massive Military Draft On Christmas Day",
-     "u": "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree",
-     "d": "2026-12-26T16:34:17+00:00"
-    },
-    {
-     "t": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
-     "u": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
-     "d": "2026-12-25T17:05:40+00:00"
     }
    ]
   }
  ],
  "spots": [
   {
-   "s": "center",
-   "n": "NewsNation",
-   "t": "Prince Harry's security fight returns as UK MPs seek review",
-   "es": "Prince Harry's security fight returns as UK MPs seek review",
-   "u": "https://www.newsnationnow.com/entertainment-news/prince-harry-security-fight-uk-mps-review/"
-  },
-  {
    "s": "right",
    "n": "Fox News",
-   "t": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-   "es": "Demócrata advierte que la guerra con Cuba sería 'ilegal e inconstitucional' mientras aumenta la presión de Estados Unidos",
-   "u": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
-  },
-  {
-   "s": "center",
-   "n": "UPI",
-   "t": "Christmas Day fire kills at least 14 at nursing home in Brazil",
-   "es": "Christmas Day fire kills at least 14 at nursing home in Brazil",
-   "u": "https://www.upi.com/Top_News/World-News/2026/12/26/latam-brazil-christmas-fire-retirement-home/7101798326506/"
+   "t": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
+   "es": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
+   "u": "https://www.foxnews.com/politics/christmas-uproar-exposes-clash-maldives-religious-rules-tourism-economy"
   },
   {
    "s": "left",
    "n": "CBS News",
-   "t": "Israel says it targeted Hezbollah's chief of staff in strike",
-   "es": "Israel dice que atacó al jefe de Estado Mayor de Hezbolá en un ataque",
-   "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+   "t": "U.S. lawmakers warn Trump against military action in Cuba",
+   "es": "Legisladores estadounidenses advierten a Trump contra una acción militar en Cuba",
+   "u": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+  },
+  {
+   "s": "center",
+   "n": "UPI",
+   "t": "Israeli airstrike kills Hezbollah military leader Bilal Abu Issa",
+   "es": "Israeli airstrike kills Hezbollah military leader Bilal Abu Issa",
+   "u": "https://www.upi.com/Top_News/World-News/2026/12/27/lebanon-hezbollah-bilal-abu-issa-killed/1721798384129/"
+  },
+  {
+   "s": "center",
+   "n": "Euronews",
+   "t": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+   "es": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+   "u": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
   }
  ],
  "watch": [
@@ -488,5 +541,5 @@
  ],
  "alert": null,
  "war": [],
- "feedAt": "2026-12-26T23:45:54+00:00"
+ "feedAt": "2026-12-27T16:50:07+00:00"
 }
