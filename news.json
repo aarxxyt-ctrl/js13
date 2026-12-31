@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:11:38+00:00",
+ "updated": "2026-12-31T20:09:58+00:00",
  "photos": {
   "cuba": [
    "Eastern Cuba from space, Dec 24, 2026",
@@ -44,82 +44,62 @@
  },
  "blend": [
   {
-   "id": "protests-erupt-in-rome-and-berlin-over-us-strikes-on-cu",
+   "id": "former-trump-staffer-vance-needs-to-weigh-in-on-cuba-st",
    "photo": null,
-   "h": "Euronews: Protests erupt in Rome and Berlin over US strikes on Cuba",
+   "h": "NewsNation: Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
    "at": [
     -80,
     21.5
    ],
    "place": "Cuba",
    "cov": [
-    "Euronews",
-    "CBS News",
-    "MS NOW",
-    "HuffPost",
-    "NBC News",
-    "Fox News",
-    "Newsmax",
-    "Daily Wire",
     "NewsNation",
-    "The Hill",
-    "Daily Caller"
+    "HuffPost",
+    "Daily Wire"
    ],
    "es": {
-    "h": "Euronews: Erupción de protestas en Roma y Berlín por los ataques estadounidenses contra Cuba",
+    "h": "NewsNation: Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
     "place": "Cuba",
-    "p": "Titulares relacionados: CBS News: “Trump afirma que la \"nueva y mortal amenaza\" llevó a los ataques estadounidenses contra Cuba”. MS NOW: ““Todas las herramientas disponibles”: los demócratas prometen detener los ataques de Trump contra Cuba durante una conferencia telefónica privada”.",
-    "agree": "11 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
-    "left": "Titulares: CBS News: “Trump afirma que la \"nueva y mortal amenaza\" llevó a los ataques estadounidenses contra Cuba”. MS NOW: ““Todas las herramientas disponibles”: los demócratas prometen detener los ataques de Trump contra Cuba durante una conferencia telefónica privada”.",
-    "center": "Titulares: Euronews: “Erupción de protestas en Roma y Berlín por los ataques estadounidenses contra Cuba”. NewsNation: “Las fotos muestran las secuelas de los ataques estadounidenses contra Cuba”.",
-    "right": "Titulares: Fox News: “Los ataques a Cuba ponen en alerta a Rusia, China e Irán mientras Trump reaviva la Doctrina Monroe”. Newsmax: “Rep. Haley Stevens Defends Trump's Cuba Strikes”."
+    "p": "Titulares relacionados: HuffPost: “Trump ha notificado formalmente al Congreso de los ataques a Cuba, llama al ataque 'limitado, medido, planificado'”. Daily Wire: “‘My Responsibility To Protect Americans’: Trump Formally Notifies Congress After Cuba Strikes”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: HuffPost: “Trump ha notificado formalmente al Congreso de los ataques a Cuba, llama al ataque 'limitado, medido, planificado'”.",
+    "center": "Titulares: NewsNation: “Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign”.",
+    "right": "Titulares: Daily Wire: “‘My Responsibility To Protect Americans’: Trump Formally Notifies Congress After Cuba Strikes”."
    },
-   "p": "Related headlines: CBS News: “Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba”. MS NOW: “‘Every single tool available’: Democrats vow to stop Trump’s Cuba strikes during private conference call”.",
-   "agree": "11 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "p": "Related headlines: HuffPost: “Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'”. Daily Wire: “‘My Responsibility To Protect Americans’: Trump Formally Notifies Congress After Cuba Strikes”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
    "left": [
-    "Headlines: CBS News: “Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba”. MS NOW: “‘Every single tool available’: Democrats vow to stop Trump’s Cuba strikes during private conference call”.",
+    "Headlines: HuffPost: “Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'”.",
     [
      [
-      "CBS News",
-      "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
-     ],
-     [
-      "MS NOW",
-      "https://www.ms.now/news/democrats-vow-action-cuba-strikes-private-conference-call"
+      "HuffPost",
+      "https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612"
      ]
     ]
    ],
    "center": [
-    "Headlines: Euronews: “Protests erupt in Rome and Berlin over US strikes on Cuba”. NewsNation: “Photos show aftermath of US strikes on Cuba”.",
+    "Headlines: NewsNation: “Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign”.",
     [
      [
-      "Euronews",
-      "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba"
-     ],
-     [
       "NewsNation",
-      "https://www.newsnationnow.com/world/photos-show-aftermath-us-strikes-cuba/"
+      "https://www.newsnationnow.com/world/jd-vance-cuba-strikes/"
      ]
     ]
    ],
    "right": [
-    "Headlines: Fox News: “Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine”. Newsmax: “Rep. Haley Stevens Defends Trump's Cuba Strikes”.",
+    "Headlines: Daily Wire: “‘My Responsibility To Protect Americans’: Trump Formally Notifies Congress After Cuba Strikes”.",
     [
      [
-      "Fox News",
-      "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine"
-     ],
-     [
-      "Newsmax",
-      "https://www.newsmax.com/politics/haley-stevens-cuba-abdul-el-sayed/2026/12/28/id/1280958"
+      "Daily Wire",
+      "https://www.dailywire.com/news/my-responsibility-to-protect-americans-trump-formally-notifies-congress-after-cuba-strikes"
      ]
     ]
    ]
   },
   {
-   "id": "us-military-strikes-iranian-sea-drone-possibly-trying-t",
+   "id": "tucker-carlson-blasts-hegseth-over-alleged-push-for-ren",
    "photo": null,
-   "h": "The Hill: US military strikes Iranian sea drone possibly trying 'to lay mines' in Strait of Hormuz",
+   "h": "The Hill: Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
    "at": [
     53,
     32
@@ -127,35 +107,134 @@
    "place": "Iran",
    "cov": [
     "The Hill",
-    "Fox News"
+    "Fox News",
+    "NewsNation",
+    "Euronews"
    ],
    "es": {
-    "h": "The Hill: El ejército estadounidense ataca un avión no tripulado marítimo iraní que posiblemente intentaba 'poner minas' en el Estrecho de Ormuz",
+    "h": "The Hill: Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
     "place": "Iran",
-    "p": "Titulares relacionados: Fox News: “Fuerzas estadounidenses destruyen un avión no tripulado marítimo iraní sospechoso de intentar plantar minas en una vía navegable crítica”.",
-    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "p": "Titulares relacionados: Fox News: “Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes”. NewsNation: “Trump weighs new Iran strikes and tougher economic pressure”.",
+    "agree": "4 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
     "left": null,
-    "center": "Titulares: The Hill: “El ejército estadounidense ataca un avión no tripulado marítimo iraní que posiblemente intentaba 'poner minas' en el Estrecho de Ormuz”.",
-    "right": "Titulares: Fox News: “Fuerzas estadounidenses destruyen un avión no tripulado marítimo iraní sospechoso de intentar plantar minas en una vía navegable crítica”."
+    "center": "Titulares: The Hill: “Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes”. NewsNation: “Trump weighs new Iran strikes and tougher economic pressure”.",
+    "right": "Titulares: Fox News: “Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes”."
    },
-   "p": "Related headlines: Fox News: “US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway”.",
-   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "p": "Related headlines: Fox News: “Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes”. NewsNation: “Trump weighs new Iran strikes and tougher economic pressure”.",
+   "agree": "4 outlets have related headlines in this feed sample. Open the reports to check the details.",
    "left": null,
    "center": [
-    "Headlines: The Hill: “US military strikes Iranian sea drone possibly trying 'to lay mines' in Strait of Hormuz”.",
+    "Headlines: The Hill: “Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes”. NewsNation: “Trump weighs new Iran strikes and tougher economic pressure”.",
     [
      [
       "The Hill",
-      "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/"
+      "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/"
+     ],
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/world/trump-weighs-new-iran-strikes-mar-a-lago/"
      ]
     ]
    ],
    "right": [
-    "Headlines: Fox News: “US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway”.",
+    "Headlines: Fox News: “Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes”.",
     [
      [
       "Fox News",
-      "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway"
+      "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "trump-bans-u-s-money-transfers-to-somalia-with-executiv",
+   "photo": null,
+   "h": "CBS News: Trump bans U.S. money transfers to Somalia with executive order",
+   "at": [
+    49,
+    10
+   ],
+   "place": "Somalia",
+   "cov": [
+    "CBS News",
+    "NBC News",
+    "Newsmax"
+   ],
+   "es": {
+    "h": "CBS News: Trump bans U.S. money transfers to Somalia with executive order",
+    "place": "Somalia",
+    "p": "Titulares relacionados: NBC News: “Trump signs order banning money transfers to Somalia from the U.S.”. Newsmax: “Trump Signs Order to End Money Transfers to Somalia From US”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “Trump bans U.S. money transfers to Somalia with executive order”. NBC News: “Trump signs order banning money transfers to Somalia from the U.S.”.",
+    "center": null,
+    "right": "Titulares: Newsmax: “Trump Signs Order to End Money Transfers to Somalia From US”."
+   },
+   "p": "Related headlines: NBC News: “Trump signs order banning money transfers to Somalia from the U.S.”. Newsmax: “Trump Signs Order to End Money Transfers to Somalia From US”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “Trump bans U.S. money transfers to Somalia with executive order”. NBC News: “Trump signs order banning money transfers to Somalia from the U.S.”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+     ],
+     [
+      "NBC News",
+      "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189"
+     ]
+    ]
+   ],
+   "center": null,
+   "right": [
+    "Headlines: Newsmax: “Trump Signs Order to End Money Transfers to Somalia From US”.",
+    [
+     [
+      "Newsmax",
+      "https://www.newsmax.com/politics/trump-somalia-remittances/2026/12/31/id/1281228"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "cia-assessed-cuban-made-drones-couldn-t-reach-u-s-offic",
+   "photo": null,
+   "h": "CBS News: CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+   "at": [
+    -97,
+    38
+   ],
+   "place": "United States",
+   "cov": [
+    "CBS News",
+    "Daily Wire"
+   ],
+   "es": {
+    "h": "CBS News: CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+    "place": "Estados Unidos",
+    "p": "Titulares relacionados: Daily Wire: “Cuban Regime Detains Opposition Leader Following U.S. Strikes”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “CIA assessed Cuban-made drones couldn't reach U.S., officials say”.",
+    "center": null,
+    "right": "Titulares: Daily Wire: “Cuban Regime Detains Opposition Leader Following U.S. Strikes”."
+   },
+   "p": "Related headlines: Daily Wire: “Cuban Regime Detains Opposition Leader Following U.S. Strikes”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “CIA assessed Cuban-made drones couldn't reach U.S., officials say”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/cia-cuba-made-drones-us/"
+     ]
+    ]
+   ],
+   "center": null,
+   "right": [
+    "Headlines: Daily Wire: “Cuban Regime Detains Opposition Leader Following U.S. Strikes”.",
+    [
+     [
+      "Daily Wire",
+      "https://www.dailywire.com/news/cuban-regime-detains-opposition-leader-following-u-s-strikes"
      ]
     ]
    ]
@@ -169,19 +248,20 @@
    "w": "https://www.ms.now",
    "i": [
     {
-     "t": "‘Every single tool available’: Democrats vow to stop Trump’s Cuba strikes during private conference call",
-     "u": "https://www.ms.now/news/democrats-vow-action-cuba-strikes-private-conference-call",
-     "d": "2026-12-29T00:00:40+00:00"
+     "t": "Trump signs bill banning Chinese vehicles in U.S. for 15 years",
+     "u": "https://www.ms.now/news/trump-signs-bill-banning-chinese-vehicles-in-u-s-for-15-years",
+     "d": "2026-12-31T14:38:52+00:00"
     },
     {
-     "t": "Trump’s military offensive in Cuba leads to mysteries that shouldn’t exist",
-     "u": "https://www.ms.now/rachel-maddow-show/maddowblog/trump-cuba-rationale-military-strike-mystery-speculation",
-     "d": "2026-12-28T21:04:58+00:00"
+     "t": "Why my Cuban-American family couldn’t celebrate Trump’s strike",
+     "u": "https://www.ms.now/opinion/trump-cuba-strike-cuban-americans",
+     "d": "2026-12-30T22:58:12+00:00",
+     "k": "Opinion"
     },
     {
-     "t": "Trump tries to connect Cuba to Minnesota protests and Black Lives Matter, despite reality",
-     "u": "https://www.ms.now/rachel-maddow-show/maddowblog/trump-cuba-strike-minnesota-protests-black-lives-matter-activism",
-     "d": "2026-12-28T20:17:12+00:00"
+     "t": "White House sells Georgia arms months after Trump family Tbilisi deal",
+     "u": "https://www.ms.now/news/white-house-arms-sale-georgia-trump-tower-tbilisi",
+     "d": "2026-12-31T10:00:00+00:00"
     }
    ]
   },
@@ -192,19 +272,19 @@
    "w": "https://www.huffpost.com",
    "i": [
     {
-     "t": "Trump Mum On Where Vance Stands On Cuba Strikes",
-     "u": "https://www.huffpost.com/entry/trump-jd-vance-stance-cuba-strikes_n_6b32466de4b01dd576d764b3",
-     "d": "2026-12-28T12:25:30+00:00"
+     "t": "47 Times Trump Said The Iran War He Started Was Almost Over",
+     "u": "https://www.huffpost.com/entry/47-times-trump-said-the-iran-war-was-almost-over_n_6b2a9d61e4b0c4efa9a38820",
+     "d": "2026-12-31T12:00:17+00:00"
     },
     {
-     "t": "Trump Attacks Cuba, Democrats Condemn Military Action: Live Updates",
-     "u": "https://www.huffpost.com/entry/live-updates_n_6b322d2fe4b08783e277c4a1",
-     "d": "2026-12-28T09:53:47+00:00"
+     "t": "Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'",
+     "u": "https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612",
+     "d": "2026-12-30T23:31:19+00:00"
     },
     {
-     "t": "Dems Blast Trump For Attack On Cuba: ‘Illegal, Dangerous Escalation’",
-     "u": "https://www.huffpost.com/entry/democrat-lawmakers-cuba-strikes_n_6b3217d0e4b08783e277bf8f",
-     "d": "2026-12-28T09:07:50+00:00"
+     "t": "‘Certainly A Choice’: Left Fumes As Pro-Israel Fetterman Tapped For Key Role",
+     "u": "https://www.huffpost.com/entry/certainly-a-choice-left-fumes-as-pro-israel-fetterman-tapped-for-key-role_n_6b3528b0e4b0a1b65003b5e4",
+     "d": "2026-12-30T19:23:06+00:00"
     }
    ]
   },
@@ -215,19 +295,19 @@
    "w": "https://www.nbcnews.com",
    "i": [
     {
-     "t": "Inside America’s decades-long conflict with Cuba",
-     "u": "https://www.nbcnews.com/nightly-news/video/inside-america-s-decades-long-conflict-with-cuba-275991621832",
-     "d": "2026-12-28T23:53:27+00:00"
+     "t": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+     "u": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625",
+     "d": "2026-12-31T17:08:05+00:00"
     },
     {
-     "t": "Trump faces bipartisan backlash over Cuba strikes",
-     "u": "https://www.nbcnews.com/nightly-news/video/trump-faces-bipartisan-backlash-over-cuba-strikes-275992133989",
-     "d": "2026-12-28T23:49:31+00:00"
+     "t": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
+     "u": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207",
+     "d": "2026-12-31T13:19:42+00:00"
     },
     {
-     "t": "Crowds in Little Havana shout for 'end of Castro' after U.S. strike in Cuba",
-     "u": "https://www.nbcnews.com/video/crowds-in-little-havana-shout-for-end-of-castro-after-u-s-strike-in-cuba-275967045703",
-     "d": "2026-12-28T18:08:21+00:00"
+     "t": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+     "u": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
+     "d": "2026-12-31T09:10:06+00:00"
     }
    ]
   },
@@ -238,19 +318,19 @@
    "w": "https://www.cbsnews.com",
    "i": [
     {
-     "t": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-     "u": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-     "d": "2026-12-29T00:57:00+00:00"
+     "t": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+     "u": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+     "d": "2026-12-31T16:19:15+00:00"
     },
     {
-     "t": "U.S. launches strikes against Cuba, Trump announces",
-     "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-     "d": "2026-12-29T00:27:23+00:00"
+     "t": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+     "u": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+     "d": "2026-12-31T15:02:57+00:00"
     },
     {
-     "t": "Photos show scenes in Havana after U.S. strikes on Cuba",
-     "u": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
-     "d": "2026-12-29T00:26:25+00:00"
+     "t": "Military plane crashes into building in Ecuador, killing 2 airmen",
+     "u": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/",
+     "d": "2026-12-31T14:55:24+00:00"
     }
    ]
   },
@@ -261,19 +341,19 @@
    "w": "https://thehill.com",
    "i": [
     {
-     "t": "US military strikes Iranian sea drone possibly trying 'to lay mines' in Strait of Hormuz",
-     "u": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/",
-     "d": "2026-12-29T00:45:52+00:00"
+     "t": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+     "u": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
+     "d": "2026-12-31T18:01:30+00:00"
     },
     {
-     "t": "Experts divided on Trump claims about Cuban drones",
-     "u": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
-     "d": "2026-12-28T23:54:42+00:00"
+     "t": "Jeffries won’t commit to China select panel in new Congress",
+     "u": "https://thehill.com/homenews/house/6310255-jeffries-evaluates-china-select-committee-future/",
+     "d": "2026-12-31T17:49:32+00:00"
     },
     {
-     "t": "Haley Stevens calls on Cuba to ‘disarm and stand down,' takes aim at socialism in America",
-     "u": "https://thehill.com/homenews/house/6305141-stevens-demands-cuba-disarm/",
-     "d": "2026-12-28T23:54:35+00:00"
+     "t": "Pentagon directs military to 'refine' contingency plans in case Cuba retaliates",
+     "u": "https://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans/",
+     "d": "2026-12-31T17:25:52+00:00"
     }
    ]
   },
@@ -284,19 +364,19 @@
    "w": "https://www.upi.com",
    "i": [
     {
-     "t": "Trump declares U.S. airstrikes on Cuban military targets a success",
-     "u": "https://www.upi.com/Top_News/World-News/2026/12/28/Trump-attack-Cuba/7481798443466/",
-     "d": "2026-12-29T01:26:53+00:00"
+     "t": "Driver shot after breaching checkpoint at Israel's Ben Gurion Airport",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/31/ben-gurion-airport-security-breach/2531798742509/",
+     "d": "2026-12-31T18:56:09+00:00"
     },
     {
-     "t": "U.S. strikes Iran sea drone; Iran calls U.S. letter calling for direct talks 'propaganda'",
-     "u": "https://www.upi.com/Top_News/World-News/2026/12/28/iran-us-direct-talks/4941798468899/",
-     "d": "2026-12-29T00:29:10+00:00"
+     "t": "Xi touts economic gains, military ambitions in New Year's address",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/31/xi-jinping-annual-address-new-year/2771798739423/",
+     "d": "2026-12-31T18:03:50+00:00"
     },
     {
-     "t": "Cuba severs diplomatic ties with U.S. after military attack",
-     "u": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991/",
-     "d": "2026-12-28T21:31:00+00:00"
+     "t": "Trump places 15% tariff on refined copper",
+     "u": "https://www.upi.com/Top_News/US/2026/12/31/latam-us-trump-refined-copper-tariff/6031798731674/",
+     "d": "2026-12-31T16:49:59+00:00"
     }
    ]
   },
@@ -307,19 +387,19 @@
    "w": "https://www.newsnationnow.com",
    "i": [
     {
-     "t": "Virginia Democrat vows Trump family probe, opposes war funding",
-     "u": "https://www.newsnationnow.com/politics/democrat-trump-family-probe-war-funding/",
-     "d": "2026-12-29T01:51:40+00:00"
+     "t": "Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
+     "u": "https://www.newsnationnow.com/world/jd-vance-cuba-strikes/",
+     "d": "2026-12-31T17:24:50+00:00"
     },
     {
-     "t": "Cuba poses ‘cumulative threat’ to US: Retired Lt. Gen. Richard Newton",
-     "u": "https://www.newsnationnow.com/world/richard-newton-us-strikes-cuba-justified/",
-     "d": "2026-12-29T00:06:40+00:00"
+     "t": "Americans should consider leaving Cuba, US Embassy says",
+     "u": "https://www.newsnationnow.com/world/americans-should-consider-leaving-cuba-us-embassy-says/",
+     "d": "2026-12-31T13:42:37+00:00"
     },
     {
-     "t": "Photos show aftermath of US strikes on Cuba",
-     "u": "https://www.newsnationnow.com/world/photos-show-aftermath-us-strikes-cuba/",
-     "d": "2026-12-28T18:13:37+00:00"
+     "t": "Trump threatened a bigger attack against Cuba: What that might look like",
+     "u": "https://www.newsnationnow.com/world/trump-threatened-a-bigger-attack-against-cuba-what-that-might-look-like/",
+     "d": "2026-12-31T13:10:01+00:00"
     }
    ]
   },
@@ -330,19 +410,19 @@
    "w": "https://www.euronews.com",
    "i": [
     {
-     "t": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-     "u": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
-     "d": "2026-12-28T19:10:34+00:00"
+     "t": "What will the withdrawal of UN peacekeepers mean for southern Lebanon's economy?",
+     "u": "https://www.euronews.com/2026/12/31/what-will-the-withdrawal-of-un-peacekeepers-mean-for-southern-lebanons-economy",
+     "d": "2026-12-31T11:51:13+00:00"
     },
     {
-     "t": "EU urges Trump to show restraint after US strikes on Cuba",
-     "u": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba",
-     "d": "2026-12-28T16:27:50+00:00"
+     "t": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "u": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+     "d": "2026-12-31T09:38:04+00:00"
     },
     {
-     "t": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
-     "u": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana",
-     "d": "2026-12-28T16:01:32+00:00"
+     "t": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+     "u": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+     "d": "2026-12-31T08:37:20+00:00"
     }
    ]
   },
@@ -353,19 +433,19 @@
    "w": "https://www.foxnews.com",
    "i": [
     {
-     "t": "After U.S. strikes on Havana, Florida official warns drone danger is far from over",
-     "u": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
-     "d": "2026-12-29T01:33:55+00:00"
+     "t": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address",
+     "u": "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address",
+     "d": "2026-12-31T17:11:56+00:00"
     },
     {
-     "t": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
-     "u": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
-     "d": "2026-12-29T01:15:45+00:00"
+     "t": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+     "u": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+     "d": "2026-12-31T16:00:50+00:00"
     },
     {
-     "t": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
-     "u": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
-     "d": "2026-12-28T20:52:52+00:00"
+     "t": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
+     "u": "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts",
+     "d": "2026-12-31T14:36:57+00:00"
     }
    ]
   },
@@ -376,19 +456,19 @@
    "w": "https://www.dailywire.com",
    "i": [
     {
-     "t": "Democrats Think Trump Bombed Cuba To Distract From Epstein Files",
-     "u": "https://www.dailywire.com/news/democrats-think-trump-bombed-cuba-to-distract-from-epstein-files",
-     "d": "2026-12-28T18:01:51+00:00"
+     "t": "Cuban Regime Detains Opposition Leader Following U.S. Strikes",
+     "u": "https://www.dailywire.com/news/cuban-regime-detains-opposition-leader-following-u-s-strikes",
+     "d": "2026-12-31T12:30:27+00:00"
     },
     {
-     "t": "The Havana Endgame",
-     "u": "https://www.dailywire.com/news/the-havana-endgame",
-     "d": "2026-12-28T17:01:39+00:00"
+     "t": "Drone Boats, Space Weapons, And AI Strikes: How 2026 Rewired America’s Military",
+     "u": "https://www.dailywire.com/news/drone-boats-space-weapons-and-ai-strikes-how-2026-rewired-americas-military",
+     "d": "2026-12-31T11:41:35+00:00"
     },
     {
-     "t": "Congress’s New Socialist Bloc Lashes Out At Trump Over Cuba Military Action",
-     "u": "https://www.dailywire.com/news/congresss-new-socialist-bloc-lashes-out-at-trump-over-cuba-military-action",
-     "d": "2026-12-28T16:02:47+00:00"
+     "t": "‘My Responsibility To Protect Americans’: Trump Formally Notifies Congress After Cuba Strikes",
+     "u": "https://www.dailywire.com/news/my-responsibility-to-protect-americans-trump-formally-notifies-congress-after-cuba-strikes",
+     "d": "2026-12-31T09:05:02+00:00"
     }
    ]
   },
@@ -399,19 +479,19 @@
    "w": "https://www.newsmax.com",
    "i": [
     {
-     "t": "Franklin Graham to Newsmax: Let Churches Deliver Cuba Aid",
-     "u": "https://www.newsmax.com/politics/franklin-graham-distribution-cuba/2026/12/28/id/1280968",
-     "d": "2026-12-29T00:11:03+00:00"
+     "t": "Trump Admin Ramps Up Nuclear Site Drone Defenses",
+     "u": "https://www.newsmax.com/politics/trump-administration-drones-nuclear-weapons/2026/12/31/id/1281249",
+     "d": "2026-12-31T14:45:36+00:00"
     },
     {
-     "t": "Castro's Daughter to Newsmax: Communism Ruined Cuba",
-     "u": "https://www.newsmax.com/politics/fidel-castro-cuba-regime/2026/12/28/id/1280967",
-     "d": "2026-12-29T00:03:34+00:00"
+     "t": "Rep. Stutzman to Newsmax: DSA Pushes Cuban Propaganda",
+     "u": "https://www.newsmax.com/politics/marlin-stutzman-socialism-communism/2026/12/31/id/1281237",
+     "d": "2026-12-31T12:42:04+00:00"
     },
     {
-     "t": "Rep. Diaz-Balart to Newsmax: Cuba Must Change for Sanctions to End",
-     "u": "https://www.newsmax.com/politics/mario-diaz-balart-sanctions-cuba/2026/12/28/id/1280966",
-     "d": "2026-12-28T23:58:22+00:00"
+     "t": "Trump Imposes 15% Refined Copper Tariff Beginning Jan. 1",
+     "u": "https://www.newsmax.com/politics/trump-copper-imports-tariff/2026/12/31/id/1281225",
+     "d": "2026-12-31T10:44:49+00:00"
     }
    ]
   },
@@ -422,51 +502,51 @@
    "w": "https://dailycaller.com",
    "i": [
     {
-     "t": "Trump Cited ‘Unbelievably Sophisticated’ Cuban Weapons To Justify Strikes — Experts Say They’re ‘Crude’ And ‘Limited’",
-     "u": "https://dailycaller.com/2026/12/28/donald-trump-drone-cuba-weapons-strike-suat-cubukcu-bill-edwards",
-     "d": "2026-12-28T23:06:04+00:00"
+     "t": "Trump Keeps Making The Same Foreign Policy Bet",
+     "u": "https://dailycaller.com/2026/12/31/trump-foreign-policy-bets-gamble-ukraine-venezuela-iran-war-no-strategy-military-supplies",
+     "d": "2026-12-31T18:11:40+00:00"
     },
     {
-     "t": "Iran War Has Left America Vulnerable To China, Secret Report Warns",
-     "u": "https://dailycaller.com/2026/12/28/secret-report-iran-war-us-vulnerable-china-rand-corporation",
-     "d": "2026-12-28T22:27:16+00:00"
+     "t": "EU Has Spent Over $200 Million Propping Up Cuban Regime: REPORT",
+     "u": "https://dailycaller.com/2026/12/31/european-union-over-200-million-dollars-grants-cuba-despite-us-sanctions",
+     "d": "2026-12-31T13:23:31+00:00"
     },
     {
-     "t": "Seems Like Ships Can’t Stop Getting Hit In Strait Of Hormuz",
-     "u": "https://dailycaller.com/2026/12/28/ships-struck-strait-hormuz-iran-ukmto-centcom",
-     "d": "2026-12-28T21:58:36+00:00"
+     "t": "Cuba’s Idle Cobalt Mine Needs US Approval To Reopen",
+     "u": "https://dailycaller.com/2026/12/30/cuba-moa-cobalt-mine-sherritt-us-license-trump-critical-minerals",
+     "d": "2026-12-30T21:14:15+00:00"
     }
    ]
   }
  ],
  "spots": [
   {
-   "s": "right",
-   "n": "Fox News",
-   "t": "After U.S. strikes on Havana, Florida official warns drone danger is far from over",
-   "es": "Después de los ataques estadounidenses a La Habana, un funcionario de Florida advierte que el peligro de los drones está lejos de haber terminado",
-   "u": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over"
+   "s": "left",
+   "n": "NBC News",
+   "t": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+   "es": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+   "u": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625"
+  },
+  {
+   "s": "left",
+   "n": "MS NOW",
+   "t": "Trump signs bill banning Chinese vehicles in U.S. for 15 years",
+   "es": "Trump signs bill banning Chinese vehicles in U.S. for 15 years",
+   "u": "https://www.ms.now/news/trump-signs-bill-banning-chinese-vehicles-in-u-s-for-15-years"
+  },
+  {
+   "s": "left",
+   "n": "HuffPost",
+   "t": "47 Times Trump Said The Iran War He Started Was Almost Over",
+   "es": "47 Times Trump Said The Iran War He Started Was Almost Over",
+   "u": "https://www.huffpost.com/entry/47-times-trump-said-the-iran-war-was-almost-over_n_6b2a9d61e4b0c4efa9a38820"
   },
   {
    "s": "center",
    "n": "UPI",
-   "t": "Trump declares U.S. airstrikes on Cuban military targets a success",
-   "es": "Trump declara un éxito los ataques aéreos estadounidenses contra objetivos militares cubanos",
-   "u": "https://www.upi.com/Top_News/World-News/2026/12/28/Trump-attack-Cuba/7481798443466/"
-  },
-  {
-   "s": "right",
-   "n": "Newsmax",
-   "t": "Franklin Graham to Newsmax: Let Churches Deliver Cuba Aid",
-   "es": "Franklin Graham a Newsmax: Dejen que las iglesias entreguen ayuda a Cuba",
-   "u": "https://www.newsmax.com/politics/franklin-graham-distribution-cuba/2026/12/28/id/1280968"
-  },
-  {
-   "s": "left",
-   "n": "NBC News",
-   "t": "Inside America’s decades-long conflict with Cuba",
-   "es": "Dentro del conflicto de décadas de Estados Unidos con Cuba",
-   "u": "https://www.nbcnews.com/nightly-news/video/inside-america-s-decades-long-conflict-with-cuba-275991621832"
+   "t": "Driver shot after breaching checkpoint at Israel's Ben Gurion Airport",
+   "es": "Driver shot after breaching checkpoint at Israel's Ben Gurion Airport",
+   "u": "https://www.upi.com/Top_News/World-News/2026/12/31/ben-gurion-airport-security-breach/2531798742509/"
   }
  ],
  "watch": [
@@ -493,5 +573,5 @@
  ],
  "alert": null,
  "war": [],
- "feedAt": "2026-12-29T01:59:08+00:00"
+ "feedAt": "2026-12-31T19:01:21+00:00"
 }
