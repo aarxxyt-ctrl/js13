@@ -1,0 +1,567 @@
+{
+ "updated": "2027-01-01T01:36:49+00:00",
+ "photos": {
+  "cuba": [
+   "Eastern Cuba from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "hormuz": [
+   "Strait of Hormuz from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "taiwan": [
+   "Taiwan at night, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "china": [
+   "City lights of northern China, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "khyber": [
+   "Khyber region, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "gulf": [
+   "Eastern Saudi Arabia and Qatar, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "turkey": [
+   "Western Turkey at night, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "kyiv": [
+   "Red Cross office in Kyiv after a strike, Dec 23, 2026",
+   "State Emergency Service of Ukraine, CC BY 4.0",
+   "2026-12-23"
+  ]
+ },
+ "blend": [
+  {
+   "id": "cuba-activates-nationwide-defense-system-as-regime-vows",
+   "photo": null,
+   "h": "Fox News: Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+   "at": [
+    -80,
+    21.5
+   ],
+   "place": "Cuba",
+   "cov": [
+    "Fox News",
+    "Newsmax",
+    "Daily Caller",
+    "HuffPost"
+   ],
+   "es": {
+    "h": "Fox News: Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+    "place": "Cuba",
+    "p": "Titulares relacionados: Newsmax: “Sen. Blumenthal Presses Polymarket Over Cuba Strike Bets”. Daily Caller: “Trump’s Cuba Strike Hits Near Routes For Most US Gas And Oil Exports”.",
+    "agree": "4 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: HuffPost: “Trump Pressured To Justify Cuba Attack As U.S. Vows To Drive Out Communism”.",
+    "center": null,
+    "right": "Titulares: Fox News: “Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike”. Newsmax: “Sen. Blumenthal Presses Polymarket Over Cuba Strike Bets”."
+   },
+   "p": "Related headlines: Newsmax: “Sen. Blumenthal Presses Polymarket Over Cuba Strike Bets”. Daily Caller: “Trump’s Cuba Strike Hits Near Routes For Most US Gas And Oil Exports”.",
+   "agree": "4 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: HuffPost: “Trump Pressured To Justify Cuba Attack As U.S. Vows To Drive Out Communism”.",
+    [
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/trump-cuba-attack-communism_n_6b347f97e4b01dd576d7ee50"
+     ]
+    ]
+   ],
+   "center": null,
+   "right": [
+    "Headlines: Fox News: “Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike”. Newsmax: “Sen. Blumenthal Presses Polymarket Over Cuba Strike Bets”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike"
+     ],
+     [
+      "Newsmax",
+      "https://www.newsmax.com/politics/richard-blumenthal-polymarket-cuba/2026/12/31/id/1281293"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "before-u-s-attacked-cia-determined-cuban-drones-incapab",
+   "photo": null,
+   "h": "MS NOW: Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says",
+   "at": [
+    -97,
+    38
+   ],
+   "place": "United States",
+   "cov": [
+    "MS NOW",
+    "CBS News",
+    "Daily Wire"
+   ],
+   "es": {
+    "h": "MS NOW: Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says",
+    "place": "Estados Unidos",
+    "p": "Titulares relacionados: CBS News: “La CIA determinó que los aviones no tripulados de fabricación cubana no podían llegar a Estados Unidos, dicen funcionarios”. Daily Wire: “El régimen cubano detiene a líder de la oposición tras los ataques estadounidenses”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: MS NOW: “Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says”. CBS News: “La CIA determinó que los aviones no tripulados de fabricación cubana no podían llegar a Estados Unidos, dicen funcionarios”.",
+    "center": null,
+    "right": "Titulares: Daily Wire: “El régimen cubano detiene a líder de la oposición tras los ataques estadounidenses”."
+   },
+   "p": "Related headlines: CBS News: “CIA assessed Cuban-made drones couldn't reach U.S., officials say”. Daily Wire: “Cuban Regime Detains Opposition Leader Following U.S. Strikes”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: MS NOW: “Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says”. CBS News: “CIA assessed Cuban-made drones couldn't reach U.S., officials say”.",
+    [
+     [
+      "MS NOW",
+      "https://www.ms.now/news/before-attack-cia-determined-cuban-drones-could-not-hit-u-s-mainland-source-says"
+     ],
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/cia-cuba-made-drones-us/"
+     ]
+    ]
+   ],
+   "center": null,
+   "right": [
+    "Headlines: Daily Wire: “Cuban Regime Detains Opposition Leader Following U.S. Strikes”.",
+    [
+     [
+      "Daily Wire",
+      "https://www.dailywire.com/news/cuban-regime-detains-opposition-leader-following-u-s-strikes"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ukraine-russia-begin-two-day-prisoner-exchange-during-c",
+   "photo": null,
+   "h": "UPI: Ukraine, Russia begin two-day prisoner exchange during cease-fire",
+   "at": [
+    32,
+    49
+   ],
+   "place": "Ukraine",
+   "cov": [
+    "UPI",
+    "NBC News"
+   ],
+   "es": {
+    "h": "UPI: Ukraine, Russia begin two-day prisoner exchange during cease-fire",
+    "place": "Ucrania",
+    "p": "Titulares relacionados: NBC News: “Rusia y Ucrania intercambian prisioneros, pero se acusan mutuamente de violar el alto el fuego”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: NBC News: “Rusia y Ucrania intercambian prisioneros, pero se acusan mutuamente de violar el alto el fuego”.",
+    "center": "Titulares: UPI: “Ukraine, Russia begin two-day prisoner exchange during cease-fire”.",
+    "right": null
+   },
+   "p": "Related headlines: NBC News: “Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: NBC News: “Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire”.",
+    [
+     [
+      "NBC News",
+      "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: UPI: “Ukraine, Russia begin two-day prisoner exchange during cease-fire”.",
+    [
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/World-News/2026/12/31/ukraine-russia-prisoner-exchange/2641798755951/"
+     ]
+    ]
+   ],
+   "right": null
+  },
+  {
+   "id": "oil-prices-surge-6-as-trump-weighs-renewed-strikes-on-i",
+   "photo": null,
+   "h": "UPI: Oil prices surge 6% as Trump weighs renewed strikes on Iran",
+   "at": [
+    53,
+    32
+   ],
+   "place": "Iran",
+   "cov": [
+    "UPI",
+    "Fox News",
+    "Euronews"
+   ],
+   "es": {
+    "h": "UPI: Oil prices surge 6% as Trump weighs renewed strikes on Iran",
+    "place": "Iran",
+    "p": "Titulares relacionados: Fox News: “Irán declara que está 'listo para la guerra' mientras Trump, según se informa, sopesa renovar los ataques militares”. Euronews: “Según los informes, Trump está considerando una nueva ola de ataques militares contra Irán, dicen los medios estadounidenses”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": null,
+    "center": "Titulares: UPI: “Oil prices surge 6% as Trump weighs renewed strikes on Iran”. Euronews: “Según los informes, Trump está considerando una nueva ola de ataques militares contra Irán, dicen los medios estadounidenses”.",
+    "right": "Titulares: Fox News: “Irán declara que está 'listo para la guerra' mientras Trump, según se informa, sopesa renovar los ataques militares”."
+   },
+   "p": "Related headlines: Fox News: “Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes”. Euronews: “Trump reportedly considering fresh wave of military strikes on Iran, US media say”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": null,
+   "center": [
+    "Headlines: UPI: “Oil prices surge 6% as Trump weighs renewed strikes on Iran”. Euronews: “Trump reportedly considering fresh wave of military strikes on Iran, US media say”.",
+    [
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/US/2026/12/31/oil-prices-iran-trump/9041798746658/"
+     ],
+     [
+      "Euronews",
+      "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": "MS NOW",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.ms.now",
+   "i": [
+    {
+     "t": "Trump slaps Canada with 35% tariffs on cars and auto parts",
+     "u": "https://www.ms.now/news/trump-canada-tariffs-cars-auto-parts",
+     "d": "2026-12-31T22:48:35+00:00"
+    },
+    {
+     "t": "Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says",
+     "u": "https://www.ms.now/news/before-attack-cia-determined-cuban-drones-could-not-hit-u-s-mainland-source-says",
+     "d": "2026-12-31T22:10:53+00:00"
+    },
+    {
+     "t": "Trump signs bill banning Chinese vehicles in U.S. for 15 years",
+     "u": "https://www.ms.now/news/trump-signs-bill-banning-chinese-vehicles-in-u-s-for-15-years",
+     "d": "2026-12-31T14:38:52+00:00"
+    }
+   ]
+  },
+  {
+   "n": "HuffPost",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.huffpost.com",
+   "i": [
+    {
+     "t": "47 Times Trump Said The Iran War He Started Was Almost Over",
+     "u": "https://www.huffpost.com/entry/47-times-trump-said-the-iran-war-was-almost-over_n_6b2a9d61e4b0c4efa9a38820",
+     "d": "2026-12-31T12:00:17+00:00"
+    },
+    {
+     "t": "Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'",
+     "u": "https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612",
+     "d": "2026-12-30T23:31:19+00:00"
+    },
+    {
+     "t": "‘Certainly A Choice’: Left Fumes As Pro-Israel Fetterman Tapped For Key Role",
+     "u": "https://www.huffpost.com/entry/certainly-a-choice-left-fumes-as-pro-israel-fetterman-tapped-for-key-role_n_6b3528b0e4b0a1b65003b5e4",
+     "d": "2026-12-30T19:23:06+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NBC News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.nbcnews.com",
+   "i": [
+    {
+     "t": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+     "u": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
+     "d": "2026-12-31T23:53:54+00:00"
+    },
+    {
+     "t": "Trump announces 35% tariff on Canadian cars and auto parts",
+     "u": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768",
+     "d": "2026-12-31T22:21:36+00:00"
+    },
+    {
+     "t": "Trump to slap 35% tariff on Canadian cars and auto parts",
+     "u": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+     "d": "2026-12-31T21:48:13+00:00"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.cbsnews.com",
+   "i": [
+    {
+     "t": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+     "u": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+     "d": "2026-12-31T23:36:45+00:00"
+    },
+    {
+     "t": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "u": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "d": "2026-12-31T23:29:39+00:00"
+    },
+    {
+     "t": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
+     "u": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/",
+     "d": "2026-12-31T21:41:38+00:00"
+    }
+   ]
+  },
+  {
+   "n": "The Hill",
+   "s": "center",
+   "r": "Center",
+   "w": "https://thehill.com",
+   "i": [
+    {
+     "t": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
+     "u": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
+     "d": "2026-12-31T22:29:12+00:00"
+    },
+    {
+     "t": "Stephen Miller says Trump’s domestic terrorism directive will be a priority in 2027",
+     "u": "https://thehill.com/homenews/administration/6310770-trump-directive-political-violence-2027-crackdown/",
+     "d": "2026-12-31T21:33:14+00:00"
+    },
+    {
+     "t": "Trump names Zeldin acting UN ambassador in addition to EPA role",
+     "u": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
+     "d": "2026-12-31T21:21:33+00:00"
+    }
+   ]
+  },
+  {
+   "n": "UPI",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.upi.com",
+   "i": [
+    {
+     "t": "Trump to increase tariffs on Canadian auto imports to 35% from 25%",
+     "u": "https://www.upi.com/Top_News/US/2026/12/31/canada-tariffs-autos-trump/1511798760494/",
+     "d": "2026-12-31T23:53:26+00:00"
+    },
+    {
+     "t": "Ukraine, Russia begin two-day prisoner exchange during cease-fire",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/31/ukraine-russia-prisoner-exchange/2641798755951/",
+     "d": "2026-12-31T22:43:18+00:00"
+    },
+    {
+     "t": "Oil prices surge 6% as Trump weighs renewed strikes on Iran",
+     "u": "https://www.upi.com/Top_News/US/2026/12/31/oil-prices-iran-trump/9041798746658/",
+     "d": "2026-12-31T20:12:38+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NewsNation",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.newsnationnow.com",
+   "i": [
+    {
+     "t": "DHS extends temporary protections for Ukrainians through April",
+     "u": "https://www.newsnationnow.com/politics/dhs-extends-temporary-protections-ukraine/",
+     "d": "2026-12-31T21:46:24+00:00"
+    },
+    {
+     "t": "What Cuba's ties to China and Russia mean after US strikes",
+     "u": "https://www.newsnationnow.com/politics/cuba-china-russia-us-strikes/",
+     "d": "2026-12-31T21:40:01+00:00"
+    },
+    {
+     "t": "Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
+     "u": "https://www.newsnationnow.com/world/jd-vance-cuba-strikes/",
+     "d": "2026-12-31T17:24:50+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Euronews",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.euronews.com",
+   "i": [
+    {
+     "t": "What will the withdrawal of UN peacekeepers mean for southern Lebanon's economy?",
+     "u": "https://www.euronews.com/2026/12/31/what-will-the-withdrawal-of-un-peacekeepers-mean-for-southern-lebanons-economy",
+     "d": "2026-12-31T11:51:13+00:00"
+    },
+    {
+     "t": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "u": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+     "d": "2026-12-31T09:38:04+00:00"
+    },
+    {
+     "t": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+     "u": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+     "d": "2026-12-31T08:37:20+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Fox News",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.foxnews.com",
+   "i": [
+    {
+     "t": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+     "u": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
+     "d": "2026-12-31T21:30:52+00:00"
+    },
+    {
+     "t": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+     "u": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+     "d": "2026-12-31T21:28:10+00:00"
+    },
+    {
+     "t": "Anti-Trump protesters blame US for Cuba’s lack of freedom, call criticism of communist rulers ‘absurd’",
+     "u": "https://www.foxnews.com/politics/anti-trump-protesters-blame-us-cuba-lack-freedom-call-criticism-communist-rulers-absurd",
+     "d": "2026-12-31T19:45:50+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Wire",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.dailywire.com",
+   "i": [
+    {
+     "t": "One Cuban General Controls A Multibillion-Dollar Cash Machine That Bankrolls The Communist Regime",
+     "u": "https://www.dailywire.com/news/one-cuban-general-controls-a-multibillion-dollar-cash-machine-that-bankrolls-the-communist-regime",
+     "d": "2026-12-31T16:25:00+00:00"
+    },
+    {
+     "t": "Navy Vet Beaten On Public Bus Dies, Attacker Now Charged With Murder",
+     "u": "https://www.dailywire.com/news/navy-vet-beaten-on-public-bus-dies-attacker-now-charged-with-murder",
+     "d": "2026-12-31T13:03:18+00:00"
+    },
+    {
+     "t": "Cuban Regime Detains Opposition Leader Following U.S. Strikes",
+     "u": "https://www.dailywire.com/news/cuban-regime-detains-opposition-leader-following-u-s-strikes",
+     "d": "2026-12-31T12:30:27+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Newsmax",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://www.newsmax.com",
+   "i": [
+    {
+     "t": "Generals to Newsmax: Iran's Leaders Could Be Targets",
+     "u": "https://www.newsmax.com/politics/chris-eddy-blaine-holt-iran/2026/12/31/id/1281301",
+     "d": "2026-12-31T22:09:13+00:00"
+    },
+    {
+     "t": "Trump Names EPA Chief Zeldin Acting UN Ambassador",
+     "u": "https://www.newsmax.com/politics/donald-trump-epa-lee-zeldin/2026/12/31/id/1281298",
+     "d": "2026-12-31T21:28:02+00:00"
+    },
+    {
+     "t": "Sen. Blumenthal Presses Polymarket Over Cuba Strike Bets",
+     "u": "https://www.newsmax.com/politics/richard-blumenthal-polymarket-cuba/2026/12/31/id/1281293",
+     "d": "2026-12-31T20:55:59+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Caller",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://dailycaller.com",
+   "i": [
+    {
+     "t": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
+     "u": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+     "d": "2026-12-31T21:53:33+00:00"
+    },
+    {
+     "t": "Trump Keeps Making The Same Foreign Policy Bet",
+     "u": "https://dailycaller.com/2026/12/31/trump-foreign-policy-bets-gamble-ukraine-venezuela-iran-war-no-strategy-military-supplies",
+     "d": "2026-12-31T18:11:40+00:00"
+    },
+    {
+     "t": "Trump’s Cuba Strike Hits Near Routes For Most US Gas And Oil Exports",
+     "u": "https://dailycaller.com/2026/12/31/trump-cuba-strike-us-oil-lng-exports-straits-of-florida-yucatan-europe-russian-gas-ban",
+     "d": "2026-12-31T16:54:25+00:00"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "s": "left",
+   "n": "CBS News",
+   "t": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+   "es": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+   "u": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/"
+  },
+  {
+   "s": "left",
+   "n": "MS NOW",
+   "t": "Trump slaps Canada with 35% tariffs on cars and auto parts",
+   "es": "Trump slaps Canada with 35% tariffs on cars and auto parts",
+   "u": "https://www.ms.now/news/trump-canada-tariffs-cars-auto-parts"
+  },
+  {
+   "s": "right",
+   "n": "Newsmax",
+   "t": "Generals to Newsmax: Iran's Leaders Could Be Targets",
+   "es": "Generals to Newsmax: Iran's Leaders Could Be Targets",
+   "u": "https://www.newsmax.com/politics/chris-eddy-blaine-holt-iran/2026/12/31/id/1281301"
+  },
+  {
+   "s": "center",
+   "n": "Euronews",
+   "t": "Hong Kong rings in 2027 with its longest-ever fireworks show",
+   "es": "Hong Kong rings in 2027 with its longest-ever fireworks show",
+   "u": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show"
+  }
+ ],
+ "watch": [
+  {
+   "t": "Catherine Pollard takes over as interim UN chief",
+   "es": "Catherine Pollard asume como jefa interina de la ONU",
+   "on": "2027-01-01"
+  },
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
+  },
+  {
+   "t": "US–China trade truce expires",
+   "es": "Vence la tregua comercial entre EE. UU. y China",
+   "on": "2027-07-10"
+  }
+ ],
+ "alert": null,
+ "war": [],
+ "feedAt": "2027-01-01T00:15:36+00:00"
+}
