@@ -1,0 +1,521 @@
+{
+ "updated": "2027-01-01T17:17:35+00:00",
+ "photos": {
+  "cuba": [
+   "Eastern Cuba from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "hormuz": [
+   "Strait of Hormuz from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "taiwan": [
+   "Taiwan at night, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "china": [
+   "City lights of northern China, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "khyber": [
+   "Khyber region, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "gulf": [
+   "Eastern Saudi Arabia and Qatar, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "turkey": [
+   "Western Turkey at night, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "kyiv": [
+   "Red Cross office in Kyiv after a strike, Dec 23, 2026",
+   "State Emergency Service of Ukraine, CC BY 4.0",
+   "2026-12-23"
+  ]
+ },
+ "blend": [
+  {
+   "id": "cuba-says-responsible-dialogue-possible-after-trump-str",
+   "photo": null,
+   "h": "The Hill: Cuba says 'responsible dialogue' possible after Trump strikes",
+   "at": [
+    -80,
+    21.5
+   ],
+   "place": "Cuba",
+   "cov": [
+    "The Hill",
+    "Fox News",
+    "HuffPost"
+   ],
+   "es": {
+    "h": "The Hill: Cuba dice que el 'diálogo responsable' es posible después del golpe de Trump",
+    "place": "Cuba",
+    "p": "Titulares relacionados: Fox News: “El primer ministro esloveno que sufrió el régimen comunista se enfrenta a Macron, los críticos europeos de los ataques de Trump a Cuba”. HuffPost: “Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: HuffPost: “Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'”.",
+    "center": "Titulares: The Hill: “Cuba dice que el 'diálogo responsable' es posible después del golpe de Trump”.",
+    "right": "Titulares: Fox News: “El primer ministro esloveno que sufrió el régimen comunista se enfrenta a Macron, los críticos europeos de los ataques de Trump a Cuba”."
+   },
+   "p": "Related headlines: Fox News: “Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes”. HuffPost: “Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: HuffPost: “Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'”.",
+    [
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: The Hill: “Cuba says 'responsible dialogue' possible after Trump strikes”.",
+    [
+     [
+      "The Hill",
+      "https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ukraine-accuses-russia-of-killing-6-people-during-new-y",
+   "photo": null,
+   "h": "CBS News: Ukraine accuses Russia of killing 6 people during New Year truce",
+   "at": [
+    32,
+    49
+   ],
+   "place": "Ukraine",
+   "cov": [
+    "CBS News",
+    "Euronews",
+    "UPI"
+   ],
+   "es": {
+    "h": "CBS News: Ucrania acusa a Rusia de matar a 6 personas durante la tregua de Año Nuevo",
+    "place": "Ucrania",
+    "p": "Titulares relacionados: Euronews: “Rusia y Ucrania intercambian 700 prisioneros de guerra en la tregua de Año Nuevo”. UPI: “Ukraine, Russia begin two-day prisoner exchange during cease-fire”.",
+    "agree": "3 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “Ucrania acusa a Rusia de matar a 6 personas durante la tregua de Año Nuevo”.",
+    "center": "Titulares: Euronews: “Rusia y Ucrania intercambian 700 prisioneros de guerra en la tregua de Año Nuevo”. UPI: “Ukraine, Russia begin two-day prisoner exchange during cease-fire”.",
+    "right": null
+   },
+   "p": "Related headlines: Euronews: “Russia and Ukraine exchange 700 prisoners of war in New Year truce”. UPI: “Ukraine, Russia begin two-day prisoner exchange during cease-fire”.",
+   "agree": "3 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “Ukraine accuses Russia of killing 6 people during New Year truce”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: Euronews: “Russia and Ukraine exchange 700 prisoners of war in New Year truce”. UPI: “Ukraine, Russia begin two-day prisoner exchange during cease-fire”.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
+     ],
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/World-News/2026/12/31/ukraine-russia-prisoner-exchange/2641798755951/"
+     ]
+    ]
+   ],
+   "right": null
+  },
+  {
+   "id": "iran-warns-it-is-ready-for-renewed-war-as-trump-weighs",
+   "photo": null,
+   "h": "HuffPost: Iran Warns It Is ‘Ready’ For Renewed War As Trump Weighs Resuming Strikes",
+   "at": [
+    53,
+    32
+   ],
+   "place": "Iran",
+   "cov": [
+    "HuffPost",
+    "Newsmax"
+   ],
+   "es": {
+    "h": "HuffPost: Iran Warns It Is ‘Ready’ For Renewed War As Trump Weighs Resuming Strikes",
+    "place": "Iran",
+    "p": "Titulares relacionados: Newsmax: “Republicanos advierten a Trump contra nuevos ataques a Irán”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: HuffPost: “Iran Warns It Is ‘Ready’ For Renewed War As Trump Weighs Resuming Strikes”.",
+    "center": null,
+    "right": "Titulares: Newsmax: “Republicanos advierten a Trump contra nuevos ataques a Irán”."
+   },
+   "p": "Related headlines: Newsmax: “Republicans Warn Trump Against Renewed Iran Strikes”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: HuffPost: “Iran Warns It Is ‘Ready’ For Renewed War As Trump Weighs Resuming Strikes”.",
+    [
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99"
+     ]
+    ]
+   ],
+   "center": null,
+   "right": [
+    "Headlines: Newsmax: “Republicans Warn Trump Against Renewed Iran Strikes”.",
+    [
+     [
+      "Newsmax",
+      "https://www.newsmax.com/politics/iran-republicans-peter-king/2026/12/31/id/1281310"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": "MS NOW",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.ms.now",
+   "i": [
+    {
+     "t": "Trump names EPA chief Lee Zeldin as acting ambassador to U.N., replacing Waltz",
+     "u": "https://www.ms.now/news/trump-names-epa-lee-zeldin-as-acting-u-n-ambassador-replacing-waltz",
+     "d": "2027-01-01T00:04:51+00:00"
+    },
+    {
+     "t": "Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says",
+     "u": "https://www.ms.now/news/before-attack-cia-determined-cuban-drones-could-not-hit-u-s-mainland-source-says",
+     "d": "2027-01-01T00:01:13+00:00"
+    },
+    {
+     "t": "Trump slaps Canada with 35% tariffs on cars and auto parts",
+     "u": "https://www.ms.now/news/trump-canada-tariffs-cars-auto-parts",
+     "d": "2026-12-31T22:48:35+00:00"
+    }
+   ]
+  },
+  {
+   "n": "HuffPost",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.huffpost.com",
+   "i": [
+    {
+     "t": "From Australia To Kenya To South Korea, Crowds Ring The New Year With Fireworks And Hopes For Peace",
+     "u": "https://www.huffpost.com/entry/from-australia-to-kenya-to-south-korea-crowds-ring-the-new-year-with-fireworks-and-hopes-for-peace_n_6b37264de4b0a1b65003f5c5",
+     "d": "2027-01-01T04:18:01+00:00"
+    },
+    {
+     "t": "Trump Hits Gas On Trade War With New Tariffs On Canadian Cars",
+     "u": "https://www.huffpost.com/entry/trump-hits-gas-on-trade-war-with-new-tariffs-on-canadian-cars_n_6b36d767e4b0871b5abf6a0c",
+     "d": "2026-12-31T22:39:27+00:00"
+    },
+    {
+     "t": "Katie Miller’s Praise For Pete Hegseth As A Husband Backfires Spectacularly",
+     "u": "https://www.huffpost.com/entry/katie-miller-pete-hegseth-husband-divorce-infidelity_n_6b369f11e4b0871b5abf625a",
+     "d": "2026-12-31T20:47:35+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NBC News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.nbcnews.com",
+   "i": [
+    {
+     "t": "Trump officials say China, possibly Russia are helping Cuba with drones",
+     "u": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+     "d": "2027-01-01T15:31:51+00:00"
+    },
+    {
+     "t": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+     "u": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
+     "d": "2027-01-01T00:11:45+00:00"
+    },
+    {
+     "t": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+     "u": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
+     "d": "2026-12-31T23:53:54+00:00"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.cbsnews.com",
+   "i": [
+    {
+     "t": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "u": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "d": "2027-01-01T13:59:28+00:00"
+    },
+    {
+     "t": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+     "u": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
+     "d": "2027-01-01T12:30:23+00:00"
+    },
+    {
+     "t": "Ukraine accuses Russia of killing 6 people during New Year truce",
+     "u": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+     "d": "2027-01-01T12:26:21+00:00"
+    }
+   ]
+  },
+  {
+   "n": "The Hill",
+   "s": "center",
+   "r": "Center",
+   "w": "https://thehill.com",
+   "i": [
+    {
+     "t": "Cuba says 'responsible dialogue' possible after Trump strikes",
+     "u": "https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes/",
+     "d": "2027-01-01T15:29:01+00:00"
+    },
+    {
+     "t": "Trump predicts Castros will leave Cuba",
+     "u": "https://thehill.com/homenews/administration/6311484-donald-trump-cuba-castro-family/",
+     "d": "2027-01-01T14:24:47+00:00"
+    },
+    {
+     "t": "Predictions for 2027: AI, presidential race, Trump and Iran",
+     "u": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/",
+     "d": "2027-01-01T14:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "n": "UPI",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.upi.com",
+   "i": [
+    {
+     "t": "Trump names EPA chief Lee Zeldin as acting U.N. ambassador",
+     "u": "https://www.upi.com/Top_News/US/2027/01/01/united-nations-donald-trump-lee-zeldin-ambassador/1121798814943/",
+     "d": "2027-01-01T14:56:18+00:00"
+    },
+    {
+     "t": "Trump seeks to use anti-communist law against Cuban regime defenders",
+     "u": "https://www.upi.com/Top_News/US/2026/12/31/cuba-trump-anti-communist-act/7561798767694/",
+     "d": "2027-01-01T01:51:34+00:00"
+    },
+    {
+     "t": "Trump to increase tariffs on Canadian auto imports to 35% from 25%",
+     "u": "https://www.upi.com/Top_News/US/2026/12/31/canada-tariffs-autos-trump/1511798760494/",
+     "d": "2026-12-31T23:53:26+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NewsNation",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.newsnationnow.com",
+   "i": [
+    {
+     "t": "Cuba was developing drones as early as 2022, intelligence memo says",
+     "u": "https://www.newsnationnow.com/world/cuba-developing-drones-2022-intelligence-memo/",
+     "d": "2027-01-01T15:30:29+00:00"
+    },
+    {
+     "t": "Senate Democrat questions Polymarket over 'suspicious' Cuba attack bets",
+     "u": "https://www.newsnationnow.com/politics/senate-democrat-questions-polymarket-over-suspicious-cuba-attack-bets/",
+     "d": "2027-01-01T15:29:38+00:00"
+    },
+    {
+     "t": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
+     "u": "https://www.newsnationnow.com/politics/trump-directs-officials-to-use-anti-communist-law-against-those-involved-with-cuban-regime/",
+     "d": "2027-01-01T14:32:28+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Euronews",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.euronews.com",
+   "i": [
+    {
+     "t": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+     "u": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+     "d": "2027-01-01T12:12:48+00:00"
+    },
+    {
+     "t": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+     "u": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+     "d": "2027-01-01T09:27:06+00:00"
+    },
+    {
+     "t": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+     "u": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+     "d": "2027-01-01T09:03:58+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Fox News",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.foxnews.com",
+   "i": [
+    {
+     "t": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
+     "u": "https://www.foxnews.com/politics/asra-nomani-why-anti-american-network-bans-saying-cuba-fundraising-efforts",
+     "d": "2027-01-01T13:37:55+00:00"
+    },
+    {
+     "t": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
+     "u": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+     "d": "2027-01-01T11:30:10+00:00"
+    },
+    {
+     "t": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+     "u": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+     "d": "2027-01-01T10:00:05+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Wire",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.dailywire.com",
+   "i": [
+    {
+     "t": "Cuba Is The Dead End Of Socialism",
+     "u": "https://www.dailywire.com/news/cuba-is-the-dead-end-of-socialism",
+     "d": "2027-01-01T04:46:11+00:00"
+    },
+    {
+     "t": "One Cuban General Controls A Multibillion-Dollar Cash Machine That Bankrolls The Communist Regime",
+     "u": "https://www.dailywire.com/news/one-cuban-general-controls-a-multibillion-dollar-cash-machine-that-bankrolls-the-communist-regime",
+     "d": "2026-12-31T16:25:00+00:00"
+    },
+    {
+     "t": "Navy Vet Beaten On Public Bus Dies, Attacker Now Charged With Murder",
+     "u": "https://www.dailywire.com/news/navy-vet-beaten-on-public-bus-dies-attacker-now-charged-with-murder",
+     "d": "2026-12-31T13:03:18+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Newsmax",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://www.newsmax.com",
+   "i": [
+    {
+     "t": "New Speaker Won't Commit to Keeping China Panel",
+     "u": "https://www.newsmax.com/politics/hakeem-jeffries-china-commitee/2026/12/31/id/1281311",
+     "d": "2026-12-31T23:46:17+00:00"
+    },
+    {
+     "t": "Republicans Warn Trump Against Renewed Iran Strikes",
+     "u": "https://www.newsmax.com/politics/iran-republicans-peter-king/2026/12/31/id/1281310",
+     "d": "2026-12-31T23:41:48+00:00"
+    },
+    {
+     "t": "Generals to Newsmax: Iran's Leaders Could Be Targets",
+     "u": "https://www.newsmax.com/politics/chris-eddy-blaine-holt-iran/2026/12/31/id/1281301",
+     "d": "2026-12-31T22:09:13+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Caller",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://dailycaller.com",
+   "i": [
+    {
+     "t": "Inside The Church That Israeli Settlers Attacked In Palestine",
+     "u": "https://dailycaller.com/2027/01/01/church-israeli-settlers-attack",
+     "d": "2027-01-01T15:24:01+00:00"
+    },
+    {
+     "t": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
+     "u": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+     "d": "2026-12-31T21:53:33+00:00"
+    },
+    {
+     "t": "Trump Keeps Making The Same Foreign Policy Bet",
+     "u": "https://dailycaller.com/2026/12/31/trump-foreign-policy-bets-gamble-ukraine-venezuela-iran-war-no-strategy-military-supplies",
+     "d": "2026-12-31T18:11:40+00:00"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "s": "left",
+   "n": "NBC News",
+   "t": "Trump officials say China, possibly Russia are helping Cuba with drones",
+   "es": "Funcionarios de Trump dicen que China y posiblemente Rusia están ayudando a Cuba con aviones no tripulados",
+   "u": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352"
+  },
+  {
+   "s": "center",
+   "n": "NewsNation",
+   "t": "Cuba was developing drones as early as 2022, intelligence memo says",
+   "es": "Cuba estaba desarrollando drones ya en 2022, dice un memorándum de inteligencia",
+   "u": "https://www.newsnationnow.com/world/cuba-developing-drones-2022-intelligence-memo/"
+  },
+  {
+   "s": "right",
+   "n": "Daily Caller",
+   "t": "Inside The Church That Israeli Settlers Attacked In Palestine",
+   "es": "Dentro de la iglesia que los colonos israelíes atacaron en Palestina",
+   "u": "https://dailycaller.com/2027/01/01/church-israeli-settlers-attack"
+  },
+  {
+   "s": "center",
+   "n": "Euronews",
+   "t": "Thousands take icy New Year plunge at Scheveningen beach in the Netherlands",
+   "es": "Thousands take icy New Year plunge at Scheveningen beach in the Netherlands",
+   "u": "https://www.euronews.com/video/2027/01/01/thousands-take-icy-new-year-plunge-at-scheveningen-beach-in-the-netherlands"
+  }
+ ],
+ "watch": [
+  {
+   "t": "Catherine Pollard takes over as interim UN chief",
+   "es": "Catherine Pollard asume como jefa interina de la ONU",
+   "on": "2027-01-01"
+  },
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
+  },
+  {
+   "t": "US–China trade truce expires",
+   "es": "Vence la tregua comercial entre EE. UU. y China",
+   "on": "2027-07-10"
+  }
+ ],
+ "alert": null,
+ "war": [],
+ "feedAt": "2027-01-01T15:54:21+00:00"
+}
