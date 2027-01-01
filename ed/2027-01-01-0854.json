@@ -1,0 +1,463 @@
+{
+ "updated": "2027-01-01T08:54:39+00:00",
+ "photos": {
+  "cuba": [
+   "Eastern Cuba from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "hormuz": [
+   "Strait of Hormuz from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "taiwan": [
+   "Taiwan at night, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "china": [
+   "City lights of northern China, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "khyber": [
+   "Khyber region, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "gulf": [
+   "Eastern Saudi Arabia and Qatar, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "turkey": [
+   "Western Turkey at night, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "kyiv": [
+   "Red Cross office in Kyiv after a strike, Dec 23, 2026",
+   "State Emergency Service of Ukraine, CC BY 4.0",
+   "2026-12-23"
+  ]
+ },
+ "blend": [
+  {
+   "id": "iran-warns-it-is-ready-for-return-to-war-as-trump-said",
+   "photo": null,
+   "h": "HuffPost: Iran Warns It Is Ready For Return To War As Trump Said To Mull Resuming Strikes",
+   "at": [
+    53,
+    32
+   ],
+   "place": "Iran",
+   "cov": [
+    "HuffPost",
+    "Newsmax"
+   ],
+   "es": {
+    "h": "HuffPost: Irán advierte que está listo para volver a la guerra mientras Trump le dice a Mull que reanude los ataques",
+    "place": "Iran",
+    "p": "Titulares relacionados: Newsmax: “Republicanos advierten a Trump contra nuevos ataques a Irán”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: HuffPost: “Irán advierte que está listo para volver a la guerra mientras Trump le dice a Mull que reanude los ataques”.",
+    "center": null,
+    "right": "Titulares: Newsmax: “Republicanos advierten a Trump contra nuevos ataques a Irán”."
+   },
+   "p": "Related headlines: Newsmax: “Republicans Warn Trump Against Renewed Iran Strikes”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: HuffPost: “Iran Warns It Is Ready For Return To War As Trump Said To Mull Resuming Strikes”.",
+    [
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99"
+     ]
+    ]
+   ],
+   "center": null,
+   "right": [
+    "Headlines: Newsmax: “Republicans Warn Trump Against Renewed Iran Strikes”.",
+    [
+     [
+      "Newsmax",
+      "https://www.newsmax.com/politics/iran-republicans-peter-king/2026/12/31/id/1281310"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "what-cuba-s-ties-to-china-and-russia-mean-after-us-stri",
+   "photo": null,
+   "h": "NewsNation: What Cuba's ties to China and Russia mean after US strikes",
+   "at": [
+    -80,
+    21.5
+   ],
+   "place": "Cuba",
+   "cov": [
+    "NewsNation",
+    "HuffPost"
+   ],
+   "es": {
+    "h": "NewsNation: Lo que significan los vínculos de Cuba con China y Rusia después de los ataques estadounidenses",
+    "place": "Cuba",
+    "p": "Titulares relacionados: HuffPost: “Trump ha notificado formalmente al Congreso de los ataques a Cuba, llama al ataque 'limitado, medido, planificado'”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: HuffPost: “Trump ha notificado formalmente al Congreso de los ataques a Cuba, llama al ataque 'limitado, medido, planificado'”.",
+    "center": "Titulares: NewsNation: “Lo que significan los vínculos de Cuba con China y Rusia después de los ataques estadounidenses”.",
+    "right": null
+   },
+   "p": "Related headlines: HuffPost: “Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: HuffPost: “Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'”.",
+    [
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: NewsNation: “What Cuba's ties to China and Russia mean after US strikes”.",
+    [
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/politics/cuba-china-russia-us-strikes/"
+     ]
+    ]
+   ],
+   "right": null
+  }
+ ],
+ "sources": [
+  {
+   "n": "MS NOW",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.ms.now",
+   "i": [
+    {
+     "t": "Trump names EPA chief Lee Zeldin as acting ambassador to U.N., replacing Waltz",
+     "u": "https://www.ms.now/news/trump-names-epa-lee-zeldin-as-acting-u-n-ambassador-replacing-waltz",
+     "d": "2027-01-01T00:04:51+00:00"
+    },
+    {
+     "t": "Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says",
+     "u": "https://www.ms.now/news/before-attack-cia-determined-cuban-drones-could-not-hit-u-s-mainland-source-says",
+     "d": "2027-01-01T00:01:13+00:00"
+    },
+    {
+     "t": "Trump slaps Canada with 35% tariffs on cars and auto parts",
+     "u": "https://www.ms.now/news/trump-canada-tariffs-cars-auto-parts",
+     "d": "2026-12-31T22:48:35+00:00"
+    }
+   ]
+  },
+  {
+   "n": "HuffPost",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.huffpost.com",
+   "i": [
+    {
+     "t": "Iran Warns It Is Ready For Return To War As Trump Said To Mull Resuming Strikes",
+     "u": "https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99",
+     "d": "2026-12-31T12:46:38+00:00"
+    },
+    {
+     "t": "Trump Has Formally Notified Congress Of Cuba Strikes, Calls Attack 'Limited, Measured, Planned'",
+     "u": "https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612",
+     "d": "2026-12-30T23:31:19+00:00"
+    },
+    {
+     "t": "‘Certainly A Choice’: Left Fumes As Pro-Israel Fetterman Tapped For Key Role",
+     "u": "https://www.huffpost.com/entry/certainly-a-choice-left-fumes-as-pro-israel-fetterman-tapped-for-key-role_n_6b3528b0e4b0a1b65003b5e4",
+     "d": "2026-12-30T19:23:06+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NBC News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.nbcnews.com",
+   "i": [
+    {
+     "t": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+     "u": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
+     "d": "2027-01-01T00:11:45+00:00"
+    },
+    {
+     "t": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+     "u": "https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724",
+     "d": "2026-12-31T23:53:54+00:00"
+    },
+    {
+     "t": "Trump announces 35% tariff on Canadian cars and auto parts",
+     "u": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768",
+     "d": "2026-12-31T22:21:36+00:00"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.cbsnews.com",
+   "i": [
+    {
+     "t": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "u": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "d": "2027-01-01T02:35:31+00:00"
+    },
+    {
+     "t": "Justice Department investigating former WilmerHale attorney for allegedly spying for China",
+     "u": "https://www.cbsnews.com/video/justice-department-investigating-former-wilmerhale-attorney-allegedly-spying-china/",
+     "d": "2027-01-01T00:52:07+00:00"
+    },
+    {
+     "t": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
+     "u": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/",
+     "d": "2027-01-01T00:35:10+00:00"
+    }
+   ]
+  },
+  {
+   "n": "The Hill",
+   "s": "center",
+   "r": "Center",
+   "w": "https://thehill.com",
+   "i": [
+    {
+     "t": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+     "u": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+     "d": "2027-01-01T03:48:24+00:00"
+    },
+    {
+     "t": "Carlson's claim Trump watches 'graphic war pornography' draws president's ire",
+     "u": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
+     "d": "2027-01-01T01:35:29+00:00"
+    },
+    {
+     "t": "Cuban drones could reach Mar-a-Lago, Trump says",
+     "u": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
+     "d": "2027-01-01T01:09:13+00:00"
+    }
+   ]
+  },
+  {
+   "n": "UPI",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.upi.com",
+   "i": [
+    {
+     "t": "Trump seeks to use anti-communist law against Cuban regime defenders",
+     "u": "https://www.upi.com/Top_News/US/2026/12/31/cuba-trump-anti-communist-act/7561798767694/",
+     "d": "2027-01-01T01:51:34+00:00"
+    },
+    {
+     "t": "Trump to increase tariffs on Canadian auto imports to 35% from 25%",
+     "u": "https://www.upi.com/Top_News/US/2026/12/31/canada-tariffs-autos-trump/1511798760494/",
+     "d": "2026-12-31T23:53:26+00:00"
+    },
+    {
+     "t": "Ukraine, Russia begin two-day prisoner exchange during cease-fire",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/31/ukraine-russia-prisoner-exchange/2641798755951/",
+     "d": "2026-12-31T22:43:18+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NewsNation",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.newsnationnow.com",
+   "i": [
+    {
+     "t": "Trump to NewsNation: Iran 'misbehaving,' all options on table with Cuba",
+     "u": "https://www.newsnationnow.com/politics/trump-iran-misbehaving-cuba/",
+     "d": "2027-01-01T03:41:21+00:00"
+    },
+    {
+     "t": "DHS extends temporary protections for Ukrainians through April",
+     "u": "https://www.newsnationnow.com/politics/dhs-extends-temporary-protections-ukraine/",
+     "d": "2026-12-31T21:46:24+00:00"
+    },
+    {
+     "t": "What Cuba's ties to China and Russia mean after US strikes",
+     "u": "https://www.newsnationnow.com/politics/cuba-china-russia-us-strikes/",
+     "d": "2026-12-31T21:40:01+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Euronews",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.euronews.com",
+   "i": [
+    {
+     "t": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+     "u": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
+     "d": "2027-01-01T05:45:45+00:00"
+    },
+    {
+     "t": "What will the withdrawal of UN peacekeepers mean for southern Lebanon's economy?",
+     "u": "https://www.euronews.com/2026/12/31/what-will-the-withdrawal-of-un-peacekeepers-mean-for-southern-lebanons-economy",
+     "d": "2026-12-31T11:51:13+00:00"
+    },
+    {
+     "t": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "u": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+     "d": "2026-12-31T09:38:04+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Fox News",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.foxnews.com",
+   "i": [
+    {
+     "t": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+     "u": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+     "d": "2027-01-01T00:28:50+00:00"
+    },
+    {
+     "t": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
+     "u": "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee",
+     "d": "2027-01-01T00:22:20+00:00"
+    },
+    {
+     "t": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
+     "u": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
+     "d": "2027-01-01T00:13:50+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Wire",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.dailywire.com",
+   "i": [
+    {
+     "t": "One Cuban General Controls A Multibillion-Dollar Cash Machine That Bankrolls The Communist Regime",
+     "u": "https://www.dailywire.com/news/one-cuban-general-controls-a-multibillion-dollar-cash-machine-that-bankrolls-the-communist-regime",
+     "d": "2026-12-31T16:25:00+00:00"
+    },
+    {
+     "t": "Navy Vet Beaten On Public Bus Dies, Attacker Now Charged With Murder",
+     "u": "https://www.dailywire.com/news/navy-vet-beaten-on-public-bus-dies-attacker-now-charged-with-murder",
+     "d": "2026-12-31T13:03:18+00:00"
+    },
+    {
+     "t": "Cuban Regime Detains Opposition Leader Following U.S. Strikes",
+     "u": "https://www.dailywire.com/news/cuban-regime-detains-opposition-leader-following-u-s-strikes",
+     "d": "2026-12-31T12:30:27+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Newsmax",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://www.newsmax.com",
+   "i": [
+    {
+     "t": "New Speaker Won't Commit to Keeping China Panel",
+     "u": "https://www.newsmax.com/politics/hakeem-jeffries-china-commitee/2026/12/31/id/1281311",
+     "d": "2026-12-31T23:46:17+00:00"
+    },
+    {
+     "t": "Republicans Warn Trump Against Renewed Iran Strikes",
+     "u": "https://www.newsmax.com/politics/iran-republicans-peter-king/2026/12/31/id/1281310",
+     "d": "2026-12-31T23:41:48+00:00"
+    },
+    {
+     "t": "Generals to Newsmax: Iran's Leaders Could Be Targets",
+     "u": "https://www.newsmax.com/politics/chris-eddy-blaine-holt-iran/2026/12/31/id/1281301",
+     "d": "2026-12-31T22:09:13+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Caller",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://dailycaller.com",
+   "i": [
+    {
+     "t": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
+     "u": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+     "d": "2026-12-31T21:53:33+00:00"
+    },
+    {
+     "t": "Trump Keeps Making The Same Foreign Policy Bet",
+     "u": "https://dailycaller.com/2026/12/31/trump-foreign-policy-bets-gamble-ukraine-venezuela-iran-war-no-strategy-military-supplies",
+     "d": "2026-12-31T18:11:40+00:00"
+    },
+    {
+     "t": "Trump’s Cuba Strike Hits Near Routes For Most US Gas And Oil Exports",
+     "u": "https://dailycaller.com/2026/12/31/trump-cuba-strike-us-oil-lng-exports-straits-of-florida-yucatan-europe-russian-gas-ban",
+     "d": "2026-12-31T16:54:25+00:00"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "s": "center",
+   "n": "The Hill",
+   "t": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+   "es": "Trump dice que 'no hay nada inminente' planeado para Irán, pero que están 'comportándose mal'",
+   "u": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+  },
+  {
+   "s": "center",
+   "n": "NewsNation",
+   "t": "Trump to NewsNation: Iran 'misbehaving,' all options on table with Cuba",
+   "es": "Trump a NewsNation: Irán se 'comporta mal', todas las opciones sobre la mesa con Cuba",
+   "u": "https://www.newsnationnow.com/politics/trump-iran-misbehaving-cuba/"
+  },
+  {
+   "s": "left",
+   "n": "MS NOW",
+   "t": "Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says",
+   "es": "Antes de que Estados Unidos atacara, la CIA determinó que los aviones no tripulados cubanos eran incapaces de golpear el territorio continental de Estados Unidos, dice la fuente",
+   "u": "https://www.ms.now/news/before-attack-cia-determined-cuban-drones-could-not-hit-u-s-mainland-source-says"
+  },
+  {
+   "s": "left",
+   "n": "HuffPost",
+   "t": "2026 Was The Year The American People Defeated Trump",
+   "es": "2026 Was The Year The American People Defeated Trump",
+   "u": "https://www.huffpost.com/entry/2026-was-the-year-the-american-people-defeated-trump_n_6b2a9562e4b0ab8a9209c7ef"
+  }
+ ],
+ "watch": [
+  {
+   "t": "Catherine Pollard takes over as interim UN chief",
+   "es": "Catherine Pollard asume como jefa interina de la ONU",
+   "on": "2027-01-01"
+  },
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
+  },
+  {
+   "t": "US–China trade truce expires",
+   "es": "Vence la tregua comercial entre EE. UU. y China",
+   "on": "2027-07-10"
+  }
+ ],
+ "alert": null,
+ "war": [],
+ "feedAt": "2027-01-01T07:15:17+00:00"
+}
