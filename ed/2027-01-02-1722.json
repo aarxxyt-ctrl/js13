@@ -1,0 +1,564 @@
+{
+ "updated": "2027-01-02T17:22:17+00:00",
+ "photos": {
+  "cuba": [
+   "Eastern Cuba from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "hormuz": [
+   "Strait of Hormuz from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "taiwan": [
+   "Taiwan at night, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "china": [
+   "City lights of northern China, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "khyber": [
+   "Khyber region, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "gulf": [
+   "Eastern Saudi Arabia and Qatar, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "turkey": [
+   "Western Turkey at night, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "kyiv": [
+   "Red Cross office in Kyiv after a strike, Dec 23, 2026",
+   "State Emergency Service of Ukraine, CC BY 4.0",
+   "2026-12-23"
+  ]
+ },
+ "blend": [
+  {
+   "id": "iran-launches-retaliatory-strikes-in-the-middle-east-af",
+   "photo": null,
+   "h": "NBC News: Iran launches retaliatory strikes in the Middle East after the U.S. and Israel's new attack",
+   "at": [
+    53,
+    32
+   ],
+   "place": "Iran",
+   "cov": [
+    "NBC News",
+    "CBS News",
+    "HuffPost",
+    "The Hill",
+    "Daily Caller",
+    "Newsmax",
+    "Fox News",
+    "Euronews",
+    "NewsNation"
+   ],
+   "es": {
+    "h": "NBC News: Iran launches retaliatory strikes in the Middle East after the U.S. and Israel's new attack",
+    "place": "Iran",
+    "p": "Titulares relacionados: CBS News: “Trump says strikes in Iran will continue until \"total victory\"”. HuffPost: “Trump Cites Threat Of 'Aerosolized Fentanyl' In Justifying New Iran Strikes”.",
+    "agree": "9 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: NBC News: “Iran launches retaliatory strikes in the Middle East after the U.S. and Israel's new attack”. CBS News: “Trump says strikes in Iran will continue until \"total victory\"”.",
+    "center": "Titulares: The Hill: “Democrat demands Trump provide end game on Iran war after new massive strikes”. Euronews: “Iran reels from deadly US-Israeli strikes as death toll rises to at least 58”.",
+    "right": "Titulares: Daily Caller: “Iranian Retaliatory Strikes Hit UAE, US Embassy In Baghdad”. Newsmax: “JD Vance tuitea apoyo a las tropas, no ataque a Irán”."
+   },
+   "p": "Related headlines: CBS News: “Trump says strikes in Iran will continue until \"total victory\"”. HuffPost: “Trump Cites Threat Of 'Aerosolized Fentanyl' In Justifying New Iran Strikes”.",
+   "agree": "9 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: NBC News: “Iran launches retaliatory strikes in the Middle East after the U.S. and Israel's new attack”. CBS News: “Trump says strikes in Iran will continue until \"total victory\"”.",
+    [
+     [
+      "NBC News",
+      "https://www.nbcnews.com/video/iran-launches-retaliatory-strikes-in-the-middle-east-after-the-u-s-and-israel-s-new-attack-276193861940"
+     ],
+     [
+      "CBS News",
+      "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: The Hill: “Democrat demands Trump provide end game on Iran war after new massive strikes”. Euronews: “Iran reels from deadly US-Israeli strikes as death toll rises to at least 58”.",
+    [
+     [
+      "The Hill",
+      "https://thehill.com/policy/defense/6312873-gottheimer-calls-trump-iran-strategy/"
+     ],
+     [
+      "Euronews",
+      "https://www.euronews.com/video/2027/01/02/iran-reels-from-deadly-us-israeli-strikes-as-death-toll-rises-to-at-least-58"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Daily Caller: “Iranian Retaliatory Strikes Hit UAE, US Embassy In Baghdad”. Newsmax: “JD Vance Tweets Support for Troops, Not Attack on Iran”.",
+    [
+     [
+      "Daily Caller",
+      "https://dailycaller.com/2027/01/02/baghdad-embassy-explosions-uae-intercepts-iran-missiles"
+     ],
+     [
+      "Newsmax",
+      "https://www.newsmax.com/politics/jd-vance-donald-trump-iran/2027/01/01/id/1281401"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "key-khamenei-adviser-saeed-jalili-killed-in-surgical-ta",
+   "photo": null,
+   "h": "Fox News: Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+   "at": [
+    35.13,
+    31.47
+   ],
+   "place": "Israel",
+   "cov": [
+    "Fox News",
+    "CBS News",
+    "Daily Caller",
+    "NBC News",
+    "MS NOW",
+    "NewsNation",
+    "Daily Wire"
+   ],
+   "es": {
+    "h": "Fox News: El asesor clave de Jamenei, Saeed Jalili, fue asesinado en un \"ataque quirúrgico\" en medio de los ataques estadounidenses e israelíes",
+    "place": "Israel",
+    "p": "Titulares relacionados: CBS News: “U.S. and Israel hit Iran with new wave of strikes”. Daily Caller: “Estados Unidos e Israel reanudan grandes ataques contra Irán”.",
+    "agree": "7 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “U.S. and Israel hit Iran with new wave of strikes”. NBC News: “Informe especial: Estados Unidos e Israel lanzaron múltiples ataques contra Irán según un funcionario estadounidense”.",
+    "center": "Titulares: NewsNation: “Los ataques estadounidenses e israelíes contra Irán durarán 'varios días': Newton”.",
+    "right": "Titulares: Fox News: “El asesor clave de Jamenei, Saeed Jalili, fue asesinado en un \"ataque quirúrgico\" en medio de los ataques estadounidenses e israelíes”. Daily Caller: “Estados Unidos e Israel reanudan grandes ataques contra Irán”."
+   },
+   "p": "Related headlines: CBS News: “U.S. and Israel hit Iran with new wave of strikes”. Daily Caller: “US, Israel Resume Major Strikes Against Iran”.",
+   "agree": "7 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “U.S. and Israel hit Iran with new wave of strikes”. NBC News: “Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/video/us-and-israel-hit-iran-with-new-wave-of-strikes/"
+     ],
+     [
+      "NBC News",
+      "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: NewsNation: “US, Israeli strikes on Iran will last 'several days': Newton”.",
+    [
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/us-news/us-israeli-strikes-iran-several-days-newton/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes”. Daily Caller: “US, Israel Resume Major Strikes Against Iran”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes"
+     ],
+     [
+      "Daily Caller",
+      "https://dailycaller.com/2027/01/01/us-israel-renew-strikes-iran-operation-true-alliance-mojtaba-khamenei-targeted"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "cuba-calls-drones-targeted-in-us-strikes-purely-defensi",
+   "photo": null,
+   "h": "Euronews: Cuba calls drones targeted in US strikes 'purely defensive'",
+   "at": [
+    -80,
+    21.5
+   ],
+   "place": "Cuba",
+   "cov": [
+    "Euronews",
+    "NewsNation",
+    "CBS News",
+    "Fox News"
+   ],
+   "es": {
+    "h": "Euronews: Cuba calls drones targeted in US strikes 'purely defensive'",
+    "place": "Cuba",
+    "p": "Titulares relacionados: NewsNation: “Florida Democrats walk political tightrope over Trump's Cuba strikes”. CBS News: “Cuba says drones at military site bombed by U.S. were defensive”.",
+    "agree": "4 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “Cuba says drones at military site bombed by U.S. were defensive”.",
+    "center": "Titulares: Euronews: “Cuba calls drones targeted in US strikes 'purely defensive'”. NewsNation: “Florida Democrats walk political tightrope over Trump's Cuba strikes”.",
+    "right": "Titulares: Fox News: “ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes”."
+   },
+   "p": "Related headlines: NewsNation: “Florida Democrats walk political tightrope over Trump's Cuba strikes”. CBS News: “Cuba says drones at military site bombed by U.S. were defensive”.",
+   "agree": "4 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “Cuba says drones at military site bombed by U.S. were defensive”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: Euronews: “Cuba calls drones targeted in US strikes 'purely defensive'”. NewsNation: “Florida Democrats walk political tightrope over Trump's Cuba strikes”.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive"
+     ],
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/us-news/southeast/florida-democrats-walk-political-tightrope-over-trumps-cuba-strikes/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes"
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": "MS NOW",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.ms.now",
+   "i": [
+    {
+     "t": "U.S. and Israel resume strikes on Iran, reigniting a war that had settled into a standoff",
+     "u": "https://www.ms.now/news/us-israel-resume-strikes-on-iran-trump-eisenkot",
+     "d": "2027-01-01T23:33:56+00:00"
+    },
+    {
+     "t": "Explosions heard in Tehran and other cities as U.S.-Iran tensions ratchet up",
+     "u": "https://www.ms.now/news/iranian-media-reports-explosions-in-tehran-mashhad",
+     "d": "2027-01-01T23:33:17+00:00"
+    },
+    {
+     "t": "Intelligence officials tell Congress of Cuba’s ‘rapid drone development capabilities’",
+     "u": "https://www.ms.now/news/cuba-drones-intelligence-letter-congress",
+     "d": "2027-01-01T19:27:28+00:00"
+    }
+   ]
+  },
+  {
+   "n": "HuffPost",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.huffpost.com",
+   "i": [
+    {
+     "t": "Trump Cites Threat Of 'Aerosolized Fentanyl' In Justifying New Iran Strikes",
+     "u": "https://www.huffpost.com/entry/ap-us-iran-us-war-chemical-weapons_n_6b388688e4b0282f1354f402",
+     "d": "2027-01-02T05:18:40+00:00"
+    },
+    {
+     "t": "A Look At The ‘Mother Of All Bombs’ That The U.S. Military Says It Used Against Iran",
+     "u": "https://www.huffpost.com/entry/iran-us-war-mother-of-all-bombs_n_6b387ea6e4b0282f1354f1d0",
+     "d": "2027-01-02T04:42:35+00:00"
+    },
+    {
+     "t": "Democrats Preparing War Powers Resolutions To Halt Trump In Iran, Cuba",
+     "u": "https://www.huffpost.com/entry/iran-us-war-congress-democrats_n_6b386745e4b0282f1354f0c4",
+     "d": "2027-01-02T03:05:56+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NBC News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.nbcnews.com",
+   "i": [
+    {
+     "t": "Trump calls Democrats Iran’s ‘best weapon’ following criticism of new major U.S.-Israeli strikes",
+     "u": "https://www.nbcnews.com/politics/donald-trump/trump-defends-strikes-iran-democrats-opposition-war-powers-impeachment-rcna617442",
+     "d": "2027-01-02T16:17:39+00:00"
+    },
+    {
+     "t": "How much power do Democrats have to stop the war in Iran?",
+     "u": "https://www.nbcnews.com/video/how-much-power-do-democrats-have-to-stop-the-war-in-iran-276194885543",
+     "d": "2027-01-02T16:05:05+00:00"
+    },
+    {
+     "t": "Iran launches retaliatory strikes in the Middle East after the U.S. and Israel's new attack",
+     "u": "https://www.nbcnews.com/video/iran-launches-retaliatory-strikes-in-the-middle-east-after-the-u-s-and-israel-s-new-attack-276193861940",
+     "d": "2027-01-02T16:00:18+00:00"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.cbsnews.com",
+   "i": [
+    {
+     "t": "Trump says strikes in Iran will continue until \"total victory\"",
+     "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "d": "2027-01-02T16:24:35+00:00"
+    },
+    {
+     "t": "U.S. releases reports on Iran's \"efforts to target US officials\"",
+     "u": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+     "d": "2027-01-02T16:20:40+00:00"
+    },
+    {
+     "t": "U.S. and Israel hit Iran with new wave of strikes",
+     "u": "https://www.cbsnews.com/video/us-and-israel-hit-iran-with-new-wave-of-strikes/",
+     "d": "2027-01-02T13:57:47+00:00"
+    }
+   ]
+  },
+  {
+   "n": "The Hill",
+   "s": "center",
+   "r": "Center",
+   "w": "https://thehill.com",
+   "i": [
+    {
+     "t": "Vance not at Iran war press conference as security precaution, Waltz suggests",
+     "u": "https://thehill.com/homenews/administration/6312891-vance-misses-iran-presser/",
+     "d": "2027-01-02T16:30:05+00:00"
+    },
+    {
+     "t": "Democrat demands Trump provide end game on Iran war after new massive strikes",
+     "u": "https://thehill.com/policy/defense/6312873-gottheimer-calls-trump-iran-strategy/",
+     "d": "2027-01-02T16:24:16+00:00"
+    },
+    {
+     "t": "Waltz makes debut in new role at Iran war press conference",
+     "u": "https://thehill.com/homenews/administration/6312862-waltz-defends-iran-strikes-debut/",
+     "d": "2027-01-02T16:08:38+00:00"
+    }
+   ]
+  },
+  {
+   "n": "UPI",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.upi.com",
+   "i": [
+    {
+     "t": "U.S., Israel launch wave of attacks against Iran; Tehran fires back",
+     "u": "https://www.upi.com/Top_News/US/2027/01/01/iran-israel-military-strikes/2821798826771/",
+     "d": "2027-01-02T01:51:04+00:00"
+    },
+    {
+     "t": "U.S. intel chiefs defend Cuba strike but don't cite imminent threat",
+     "u": "https://www.upi.com/Top_News/US/2027/01/01/intel-chiefs-defend-Cuba-strike-dont-cite-imminent-threat/7831798834529/",
+     "d": "2027-01-01T21:21:25+00:00"
+    },
+    {
+     "t": "At least 18 Palestinians killed in Israeli strikes, officials say",
+     "u": "https://www.upi.com/Top_News/World-News/2027/01/01/gaza-palestinians-air-strike-gadi-eisenkot/6741798822939/",
+     "d": "2027-01-01T17:10:25+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NewsNation",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.newsnationnow.com",
+   "i": [
+    {
+     "t": "Florida Democrats walk political tightrope over Trump's Cuba strikes",
+     "u": "https://www.newsnationnow.com/us-news/southeast/florida-democrats-walk-political-tightrope-over-trumps-cuba-strikes/",
+     "d": "2027-01-02T16:30:19+00:00"
+    },
+    {
+     "t": "US says it hit more than 1,000 targets in Iran",
+     "u": "https://www.newsnationnow.com/us-news/military/iran-strikes-war-nuclear/",
+     "d": "2027-01-02T16:23:15+00:00"
+    },
+    {
+     "t": "Why did the US bomb Iran? Trump cites assassination plots, weapons",
+     "u": "https://www.newsnationnow.com/world/us-bomb-iran-trump/",
+     "d": "2027-01-02T14:14:05+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Euronews",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.euronews.com",
+   "i": [
+    {
+     "t": "Trump says US will fight Iran until 'total victory' despite Democratic opposition",
+     "u": "https://www.euronews.com/2027/01/02/trump-says-us-will-fight-iran-until-total-victory-despite-democratic-opposition",
+     "d": "2027-01-02T15:17:49+00:00"
+    },
+    {
+     "t": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
+     "u": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
+     "d": "2027-01-02T14:34:51+00:00"
+    },
+    {
+     "t": "What is the 'Mother of All Bombs' that US forces dropped on Iran?",
+     "u": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+     "d": "2027-01-02T13:12:51+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Fox News",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.foxnews.com",
+   "i": [
+    {
+     "t": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+     "u": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+     "d": "2027-01-02T17:01:14+00:00"
+    },
+    {
+     "t": "Missing in Cuba, isolated in Russia, trapped in Iran: The Americans still held in hostile prisons",
+     "u": "https://www.foxnews.com/politics/missing-cuba-isolated-russia-trapped-iran-americans-held-hostile-prisons",
+     "d": "2027-01-02T16:00:18+00:00"
+    },
+    {
+     "t": "Trump accuses Dems of giving Iran its ‘single greatest weapon’ after massive new strikes",
+     "u": "https://www.foxnews.com/politics/trump-accuses-dems-giving-iran-single-greatest-weapon-massive-new-strikes",
+     "d": "2027-01-02T15:49:12+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Wire",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.dailywire.com",
+   "i": [
+    {
+     "t": "Secret U.S. Intel Reveals Iran’s Plots Against Top American Officials, Chemical Weapons Plans",
+     "u": "https://www.dailywire.com/news/secret-u-s-intel-reveals-irans-plots-against-top-american-officials-chemical-weapons-plans",
+     "d": "2027-01-02T09:46:37+00:00"
+    },
+    {
+     "t": "Ambassador Mike Huckabee Eviscerates Dems Over Iran After A Night Under Fire",
+     "u": "https://www.dailywire.com/news/ambassador-mike-huckabee-eviscerates-dems-over-iran-after-a-night-under-fire",
+     "d": "2027-01-02T09:14:02+00:00"
+    },
+    {
+     "t": "Video Shows Moment U.S. Drops ‘Mother Of All Bombs’ On Iran, Trump Admin Details Regime’s Plot",
+     "u": "https://www.dailywire.com/news/trump-admin-details-what-iran-was-plotting-before-u-s-dropped-mother-of-all-bombs",
+     "d": "2027-01-02T09:04:44+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Newsmax",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://www.newsmax.com",
+   "i": [
+    {
+     "t": "Rep. Fine to Newsmax: Trump Must Finish the Job in Iran",
+     "u": "https://www.newsmax.com/politics/randy-fine-iran-israel/2027/01/01/id/1281405",
+     "d": "2027-01-02T02:19:36+00:00"
+    },
+    {
+     "t": "JD Vance Tweets Support for Troops, Not Attack on Iran",
+     "u": "https://www.newsmax.com/politics/jd-vance-donald-trump-iran/2027/01/01/id/1281401",
+     "d": "2027-01-02T01:58:15+00:00"
+    },
+    {
+     "t": "Schlapp to Newsmax: Trump Must Explain Iran Strategy",
+     "u": "https://www.newsmax.com/politics/matt-schlapp-kurt-schlichter-newsmax/2027/01/01/id/1281395",
+     "d": "2027-01-02T00:58:14+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Caller",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://dailycaller.com",
+   "i": [
+    {
+     "t": "US Says It Is Suspending Shipping Protections In Strait Of Hormuz",
+     "u": "https://dailycaller.com/2027/01/02/united-states-announces-suspension-maritime-shipping-escort-protections-hormuz-strait",
+     "d": "2027-01-02T16:16:24+00:00"
+    },
+    {
+     "t": "Iranian Retaliatory Strikes Hit UAE, US Embassy In Baghdad",
+     "u": "https://dailycaller.com/2027/01/02/baghdad-embassy-explosions-uae-intercepts-iran-missiles",
+     "d": "2027-01-02T16:07:21+00:00"
+    },
+    {
+     "t": "US Drops ‘Mother Of All Bombs’ On Site Where Iran Previously Held Captured American Navy Sailors",
+     "u": "https://dailycaller.com/2027/01/02/united-states-military-drops-gbu-43-massive-ordnance-air-blast-mother-bomb-farsi-island-iran-outpost-american-sailors-held-captive",
+     "d": "2027-01-02T15:21:36+00:00"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "s": "right",
+   "n": "Fox News",
+   "t": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+   "es": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+   "u": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective"
+  },
+  {
+   "s": "center",
+   "n": "The Hill",
+   "t": "Vance not at Iran war press conference as security precaution, Waltz suggests",
+   "es": "Vance not at Iran war press conference as security precaution, Waltz suggests",
+   "u": "https://thehill.com/homenews/administration/6312891-vance-misses-iran-presser/"
+  },
+  {
+   "s": "center",
+   "n": "UPI",
+   "t": "Bing Crosby's 'Ultimate Christmas' tops U.S. album chart",
+   "es": "Bing Crosby's 'Ultimate Christmas' tops U.S. album chart",
+   "u": "https://www.upi.com/Entertainment_News/Music/2027/01/02/bing-crosby-ultimate-christmas-tops-album-chart/1881798902490/"
+  },
+  {
+   "s": "right",
+   "n": "Daily Wire",
+   "t": "Secret U.S. Intel Reveals Iran’s Plots Against Top American Officials, Chemical Weapons Plans",
+   "es": "Secret U.S. Intel Reveals Iran’s Plots Against Top American Officials, Chemical Weapons Plans",
+   "u": "https://www.dailywire.com/news/secret-u-s-intel-reveals-irans-plots-against-top-american-officials-chemical-weapons-plans"
+  }
+ ],
+ "watch": [
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
+  },
+  {
+   "t": "US–China trade truce expires",
+   "es": "Vence la tregua comercial entre EE. UU. y China",
+   "on": "2027-07-10"
+  }
+ ],
+ "alert": null,
+ "war": [],
+ "feedAt": "2027-01-02T16:31:41+00:00"
+}
