@@ -1,0 +1,610 @@
+{
+ "updated": "2027-01-02T03:20:59+00:00",
+ "photos": {
+  "cuba": [
+   "Eastern Cuba from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "hormuz": [
+   "Strait of Hormuz from space, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "taiwan": [
+   "Taiwan at night, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "china": [
+   "City lights of northern China, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "khyber": [
+   "Khyber region, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "gulf": [
+   "Eastern Saudi Arabia and Qatar, Dec 24, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-24"
+  ],
+  "turkey": [
+   "Western Turkey at night, Dec 23, 2026",
+   "NASA Worldview, NOAA-20",
+   "2026-12-23"
+  ],
+  "kyiv": [
+   "Red Cross office in Kyiv after a strike, Dec 23, 2026",
+   "State Emergency Service of Ukraine, CC BY 4.0",
+   "2026-12-23"
+  ]
+ },
+ "blend": [
+  {
+   "id": "u-s-and-israel-resume-strikes-on-iran-reigniting-a-war",
+   "photo": null,
+   "h": "MS NOW: U.S. and Israel resume strikes on Iran, reigniting a war that had settled into a standoff",
+   "at": [
+    35.13,
+    31.47
+   ],
+   "place": "Israel",
+   "cov": [
+    "MS NOW",
+    "Daily Caller",
+    "Euronews",
+    "Daily Wire",
+    "NBC News",
+    "NewsNation",
+    "UPI"
+   ],
+   "es": {
+    "h": "MS NOW: U.S. and Israel resume strikes on Iran, reigniting a war that had settled into a standoff",
+    "place": "Israel",
+    "p": "Titulares relacionados: Daily Caller: “US, Israel Resume Major Strikes Against Iran”. Euronews: “Los ataques israelíes en Gaza matan a 18 palestinos, entre ellos un niño, mientras los ataques continúan el día de Año Nuevo”.",
+    "agree": "7 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: MS NOW: “U.S. and Israel resume strikes on Iran, reigniting a war that had settled into a standoff”. NBC News: “Israel anticipating a retaliatory attack from Iran after new U.S. strikes”.",
+    "center": "Titulares: Euronews: “Los ataques israelíes en Gaza matan a 18 palestinos, entre ellos un niño, mientras los ataques continúan el día de Año Nuevo”. NewsNation: “US, Israel launch new strikes on Iran”.",
+    "right": "Titulares: Daily Caller: “US, Israel Resume Major Strikes Against Iran”. Daily Wire: “U.S., Israel Launch Major New Strikes Against Iran”."
+   },
+   "p": "Related headlines: Daily Caller: “US, Israel Resume Major Strikes Against Iran”. Euronews: “Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day”.",
+   "agree": "7 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: MS NOW: “U.S. and Israel resume strikes on Iran, reigniting a war that had settled into a standoff”. NBC News: “Israel anticipating a retaliatory attack from Iran after new U.S. strikes”.",
+    [
+     [
+      "MS NOW",
+      "https://www.ms.now/news/us-israel-resume-strikes-on-iran-trump-eisenkot"
+     ],
+     [
+      "NBC News",
+      "https://www.nbcnews.com/video/israel-anticipating-a-retaliatory-attack-from-iran-after-new-u-s-strikes-276183109563"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: Euronews: “Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day”. NewsNation: “US, Israel launch new strikes on Iran”.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+     ],
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/politics/explosions-iran-reports-us-strikes/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Daily Caller: “US, Israel Resume Major Strikes Against Iran”. Daily Wire: “U.S., Israel Launch Major New Strikes Against Iran”.",
+    [
+     [
+      "Daily Caller",
+      "https://dailycaller.com/2027/01/01/us-israel-renew-strikes-iran-operation-true-alliance-mojtaba-khamenei-targeted"
+     ],
+     [
+      "Daily Wire",
+      "https://www.dailywire.com/news/breaking-u-s-israel-launch-major-new-strikes-against-iran"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "democrats-furious-promise-swift-response-after-trump-re",
+   "photo": null,
+   "h": "Fox News: Democrats furious, promise swift response after Trump renews Iran strikes",
+   "at": [
+    53,
+    32
+   ],
+   "place": "Iran",
+   "cov": [
+    "Fox News",
+    "Daily Caller",
+    "The Hill",
+    "NewsNation",
+    "NBC News",
+    "Newsmax",
+    "HuffPost"
+   ],
+   "es": {
+    "h": "Fox News: Democrats furious, promise swift response after Trump renews Iran strikes",
+    "place": "Iran",
+    "p": "Titulares relacionados: Daily Caller: “Khanna Calls For Trump Impeachment After Renewed Strikes On Iran”. The Hill: “GOP's Cotton, Thune jump to defend New Year's Day strikes against Iran”.",
+    "agree": "7 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: NBC News: “NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes”. HuffPost: “Iran Warns It Is ‘Ready’ For Renewed War As Trump Weighs Resuming Strikes”.",
+    "center": "Titulares: The Hill: “GOP's Cotton, Thune jump to defend New Year's Day strikes against Iran”. NewsNation: “Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes”.",
+    "right": "Titulares: Fox News: “Democrats furious, promise swift response after Trump renews Iran strikes”. Daily Caller: “Khanna Calls For Trump Impeachment After Renewed Strikes On Iran”."
+   },
+   "p": "Related headlines: Daily Caller: “Khanna Calls For Trump Impeachment After Renewed Strikes On Iran”. The Hill: “GOP's Cotton, Thune jump to defend New Year's Day strikes against Iran”.",
+   "agree": "7 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: NBC News: “NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes”. HuffPost: “Iran Warns It Is ‘Ready’ For Renewed War As Trump Weighs Resuming Strikes”.",
+    [
+     [
+      "NBC News",
+      "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846"
+     ],
+     [
+      "HuffPost",
+      "https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: The Hill: “GOP's Cotton, Thune jump to defend New Year's Day strikes against Iran”. NewsNation: “Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes”.",
+    [
+     [
+      "The Hill",
+      "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/"
+     ],
+     [
+      "NewsNation",
+      "https://www.newsnationnow.com/politics/jeffries-schumer-vow-to-end-reckless-war-after-renewed-iran-strikes/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “Democrats furious, promise swift response after Trump renews Iran strikes”. Daily Caller: “Khanna Calls For Trump Impeachment After Renewed Strikes On Iran”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes"
+     ],
+     [
+      "Daily Caller",
+      "https://dailycaller.com/2027/01/01/ro-khanna-calls-for-trump-impeachment-after-renewed-strikes-on-iran"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "u-s-intel-officials-reveal-details-about-cuba-drone-pro",
+   "photo": null,
+   "h": "CBS News: U.S. intel officials reveal details about Cuba drone program",
+   "at": [
+    -80,
+    21.5
+   ],
+   "place": "Cuba",
+   "cov": [
+    "CBS News",
+    "MS NOW",
+    "UPI",
+    "Fox News"
+   ],
+   "es": {
+    "h": "CBS News: Funcionarios de inteligencia estadounidenses revelan detalles sobre el programa de aviones no tripulados de Cuba",
+    "place": "Cuba",
+    "p": "Titulares relacionados: MS NOW: “Funcionarios de inteligencia informan al Congreso de las “capacidades de desarrollo rápido de aviones no tripulados” de Cuba”. UPI: “Los jefes de inteligencia de Estados Unidos defienden el ataque a Cuba, pero no citan una amenaza inminente”.",
+    "agree": "4 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “Funcionarios de inteligencia estadounidenses revelan detalles sobre el programa de aviones no tripulados de Cuba”. MS NOW: “Funcionarios de inteligencia informan al Congreso de las “capacidades de desarrollo rápido de aviones no tripulados” de Cuba”.",
+    "center": "Titulares: UPI: “Los jefes de inteligencia de Estados Unidos defienden el ataque a Cuba, pero no citan una amenaza inminente”.",
+    "right": "Titulares: Fox News: “Inteligencia desclasificada revela la acumulación de aviones no tripulados aéreos y marítimos de Cuba antes de los ataques de Estados Unidos”."
+   },
+   "p": "Related headlines: MS NOW: “Intelligence officials tell Congress of Cuba’s ‘rapid drone development capabilities’”. UPI: “U.S. intel chiefs defend Cuba strike but don't cite imminent threat”.",
+   "agree": "4 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “U.S. intel officials reveal details about Cuba drone program”. MS NOW: “Intelligence officials tell Congress of Cuba’s ‘rapid drone development capabilities’”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/"
+     ],
+     [
+      "MS NOW",
+      "https://www.ms.now/news/cuba-drones-intelligence-letter-congress"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: UPI: “U.S. intel chiefs defend Cuba strike but don't cite imminent threat”.",
+    [
+     [
+      "UPI",
+      "https://www.upi.com/Top_News/US/2027/01/01/intel-chiefs-defend-Cuba-strike-dont-cite-imminent-threat/7831798834529/"
+     ]
+    ]
+   ],
+   "right": [
+    "Headlines: Fox News: “Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes”.",
+    [
+     [
+      "Fox News",
+      "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ukraine-accuses-russia-of-killing-6-people-during-new-y",
+   "photo": null,
+   "h": "CBS News: Ukraine accuses Russia of killing 6 people during New Year truce",
+   "at": [
+    32,
+    49
+   ],
+   "place": "Ukraine",
+   "cov": [
+    "CBS News",
+    "Euronews"
+   ],
+   "es": {
+    "h": "CBS News: Ukraine accuses Russia of killing 6 people during New Year truce",
+    "place": "Ucrania",
+    "p": "Titulares relacionados: Euronews: “Rusia y Ucrania intercambian 700 prisioneros de guerra en la tregua de Año Nuevo”.",
+    "agree": "2 medios tienen titulares relacionados en esta muestra. Consulta los artículos para comprobar los detalles.",
+    "left": "Titulares: CBS News: “Ukraine accuses Russia of killing 6 people during New Year truce”.",
+    "center": "Titulares: Euronews: “Rusia y Ucrania intercambian 700 prisioneros de guerra en la tregua de Año Nuevo”.",
+    "right": null
+   },
+   "p": "Related headlines: Euronews: “Russia and Ukraine exchange 700 prisoners of war in New Year truce”.",
+   "agree": "2 outlets have related headlines in this feed sample. Open the reports to check the details.",
+   "left": [
+    "Headlines: CBS News: “Ukraine accuses Russia of killing 6 people during New Year truce”.",
+    [
+     [
+      "CBS News",
+      "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+     ]
+    ]
+   ],
+   "center": [
+    "Headlines: Euronews: “Russia and Ukraine exchange 700 prisoners of war in New Year truce”.",
+    [
+     [
+      "Euronews",
+      "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce"
+     ]
+    ]
+   ],
+   "right": null
+  }
+ ],
+ "sources": [
+  {
+   "n": "MS NOW",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.ms.now",
+   "i": [
+    {
+     "t": "U.S. and Israel resume strikes on Iran, reigniting a war that had settled into a standoff",
+     "u": "https://www.ms.now/news/us-israel-resume-strikes-on-iran-trump-eisenkot",
+     "d": "2027-01-01T23:33:56+00:00"
+    },
+    {
+     "t": "Explosions heard in Tehran and other cities as U.S.-Iran tensions ratchet up",
+     "u": "https://www.ms.now/news/iranian-media-reports-explosions-in-tehran-mashhad",
+     "d": "2027-01-01T23:33:17+00:00"
+    },
+    {
+     "t": "Intelligence officials tell Congress of Cuba’s ‘rapid drone development capabilities’",
+     "u": "https://www.ms.now/news/cuba-drones-intelligence-letter-congress",
+     "d": "2027-01-01T19:27:28+00:00"
+    }
+   ]
+  },
+  {
+   "n": "HuffPost",
+   "s": "left",
+   "r": "Left",
+   "w": "https://www.huffpost.com",
+   "i": [
+    {
+     "t": "From Australia To Kenya To South Korea, Crowds Ring The New Year With Fireworks And Hopes For Peace",
+     "u": "https://www.huffpost.com/entry/from-australia-to-kenya-to-south-korea-crowds-ring-the-new-year-with-fireworks-and-hopes-for-peace_n_6b37264de4b0a1b65003f5c5",
+     "d": "2027-01-01T04:18:01+00:00"
+    },
+    {
+     "t": "Trump Threatens McCarthy-Style Crackdown Amid Fierce Backlash To Cuba Attack",
+     "u": "https://www.huffpost.com/entry/trump-threatens-mccarthy-style-crackdown-amid-fierce-backlash-to-cuba-attack_n_6b36f802e4b0871b5abf6d50",
+     "d": "2027-01-01T01:09:19+00:00"
+    },
+    {
+     "t": "Trump Hits Gas On Trade War With New Tariffs On Canadian Cars",
+     "u": "https://www.huffpost.com/entry/trump-hits-gas-on-trade-war-with-new-tariffs-on-canadian-cars_n_6b36d767e4b0871b5abf6a0c",
+     "d": "2026-12-31T22:39:27+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NBC News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.nbcnews.com",
+   "i": [
+    {
+     "t": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
+     "u": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
+     "d": "2027-01-02T00:36:35+00:00"
+    },
+    {
+     "t": "Israel anticipating a retaliatory attack from Iran after new U.S. strikes",
+     "u": "https://www.nbcnews.com/video/israel-anticipating-a-retaliatory-attack-from-iran-after-new-u-s-strikes-276183109563",
+     "d": "2027-01-01T23:49:16+00:00"
+    },
+    {
+     "t": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+     "u": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+     "d": "2027-01-01T23:35:16+00:00"
+    }
+   ]
+  },
+  {
+   "n": "CBS News",
+   "s": "left",
+   "r": "Lean left",
+   "w": "https://www.cbsnews.com",
+   "i": [
+    {
+     "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+     "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "d": "2027-01-02T02:21:06+00:00"
+    },
+    {
+     "t": "China vows to retaliate after U.S. bans Chinese cars until 2042",
+     "u": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+     "d": "2027-01-01T22:01:18+00:00"
+    },
+    {
+     "t": "Cuba says drones at military site bombed by U.S. were defensive",
+     "u": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+     "d": "2027-01-01T18:11:32+00:00"
+    }
+   ]
+  },
+  {
+   "n": "The Hill",
+   "s": "center",
+   "r": "Center",
+   "w": "https://thehill.com",
+   "i": [
+    {
+     "t": "GOP's Cotton, Thune jump to defend New Year's Day strikes against Iran",
+     "u": "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/",
+     "d": "2027-01-02T02:18:50+00:00"
+    },
+    {
+     "t": "Republican lawmakers line up behind Trump's action against Iran",
+     "u": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/",
+     "d": "2027-01-02T01:53:01+00:00"
+    },
+    {
+     "t": "Live updates: Trump will address US strikes against Iran in morning briefing; Dems pledge quick action against war",
+     "u": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+     "d": "2027-01-02T01:33:17+00:00"
+    }
+   ]
+  },
+  {
+   "n": "UPI",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.upi.com",
+   "i": [
+    {
+     "t": "U.S., Israel launch wave of attacks against Iran; Tehran fires back",
+     "u": "https://www.upi.com/Top_News/US/2027/01/01/iran-israel-military-strikes/2821798826771/",
+     "d": "2027-01-02T01:51:04+00:00"
+    },
+    {
+     "t": "U.S. intel chiefs defend Cuba strike but don't cite imminent threat",
+     "u": "https://www.upi.com/Top_News/US/2027/01/01/intel-chiefs-defend-Cuba-strike-dont-cite-imminent-threat/7831798834529/",
+     "d": "2027-01-01T21:21:25+00:00"
+    },
+    {
+     "t": "At least 18 Palestinians killed in Israeli strikes, officials say",
+     "u": "https://www.upi.com/Top_News/World-News/2027/01/01/gaza-palestinians-air-strike-gadi-eisenkot/6741798822939/",
+     "d": "2027-01-01T17:10:25+00:00"
+    }
+   ]
+  },
+  {
+   "n": "NewsNation",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.newsnationnow.com",
+   "i": [
+    {
+     "t": "Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes",
+     "u": "https://www.newsnationnow.com/politics/jeffries-schumer-vow-to-end-reckless-war-after-renewed-iran-strikes/",
+     "d": "2027-01-02T02:11:34+00:00"
+    },
+    {
+     "t": "Republican lawmakers line up behind Trump's action against Iran",
+     "u": "https://www.newsnationnow.com/world/republican-lawmakers-line-up-behind-trumps-action-against-iran/",
+     "d": "2027-01-02T02:10:20+00:00"
+    },
+    {
+     "t": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+     "u": "https://www.newsnationnow.com/politics/house-democrats-to-introduce-trump-impeachment-articles-sunday-over-iran-strikes/",
+     "d": "2027-01-02T02:05:42+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Euronews",
+   "s": "center",
+   "r": "Center",
+   "w": "https://www.euronews.com",
+   "i": [
+    {
+     "t": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+     "u": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+     "d": "2027-01-01T23:43:42+00:00"
+    },
+    {
+     "t": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+     "u": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+     "d": "2027-01-01T18:28:11+00:00"
+    },
+    {
+     "t": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+     "u": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+     "d": "2027-01-01T12:12:48+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Fox News",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.foxnews.com",
+   "i": [
+    {
+     "t": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes",
+     "u": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+     "d": "2027-01-02T01:26:32+00:00"
+    },
+    {
+     "t": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+     "u": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+     "d": "2027-01-02T01:11:40+00:00"
+    },
+    {
+     "t": "Democrats furious, promise swift response after Trump renews Iran strikes",
+     "u": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+     "d": "2027-01-02T00:23:08+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Wire",
+   "s": "right",
+   "r": "Right",
+   "w": "https://www.dailywire.com",
+   "i": [
+    {
+     "t": "Trump Admin Details What Iran Was Plotting Before U.S. Dropped ‘Mother Of All Bombs’",
+     "u": "https://www.dailywire.com/news/trump-admin-details-what-iran-was-plotting-before-u-s-dropped-mother-of-all-bombs",
+     "d": "2027-01-01T19:48:44+00:00"
+    },
+    {
+     "t": "U.S., Israel Launch Major New Strikes Against Iran",
+     "u": "https://www.dailywire.com/news/breaking-u-s-israel-launch-major-new-strikes-against-iran",
+     "d": "2027-01-01T17:16:47+00:00"
+    },
+    {
+     "t": "Cuba Is The Dead End Of Socialism",
+     "u": "https://www.dailywire.com/news/cuba-is-the-dead-end-of-socialism",
+     "d": "2027-01-01T04:46:11+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Newsmax",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://www.newsmax.com",
+   "i": [
+    {
+     "t": "Rep. Fallon to Newsmax: See Iran War 'Through to Victory'",
+     "u": "https://www.newsmax.com/politics/fallon-iranwar-strikes/2027/01/01/id/1281393",
+     "d": "2027-01-02T00:35:50+00:00"
+    },
+    {
+     "t": "Pape: Trump Faces 'Nixon Death Spiral,' Escalation With Iran Coming",
+     "u": "https://www.newsmax.com/politics/robert-pape-donald-trump-impeachment/2027/01/01/id/1281360",
+     "d": "2027-01-01T18:17:14+00:00"
+    },
+    {
+     "t": "Trump Renews Threat to Strike Iran's Pickaxe Mountain",
+     "u": "https://www.newsmax.com/politics/donald-trump-iran-pickaxe-mountain/2027/01/01/id/1281358",
+     "d": "2027-01-01T17:35:29+00:00"
+    }
+   ]
+  },
+  {
+   "n": "Daily Caller",
+   "s": "right",
+   "r": "Lean right",
+   "w": "https://dailycaller.com",
+   "i": [
+    {
+     "t": "Khanna Calls For Trump Impeachment After Renewed Strikes On Iran",
+     "u": "https://dailycaller.com/2027/01/01/ro-khanna-calls-for-trump-impeachment-after-renewed-strikes-on-iran",
+     "d": "2027-01-02T02:28:36+00:00"
+    },
+    {
+     "t": "US, Israel Resume Major Strikes Against Iran",
+     "u": "https://dailycaller.com/2027/01/01/us-israel-renew-strikes-iran-operation-true-alliance-mojtaba-khamenei-targeted",
+     "d": "2027-01-02T00:22:29+00:00"
+    },
+    {
+     "t": "Disney Kicks Off 2027 With ‘Star Wars: Ahsoka’ Trailer, Release Date Revealed",
+     "u": "https://dailycaller.com/2027/01/01/disney-trailer-star-wars-ahsoka-disney-lucasfilm",
+     "d": "2027-01-01T20:40:42+00:00"
+    }
+   ]
+  }
+ ],
+ "spots": [
+  {
+   "s": "left",
+   "n": "CBS News",
+   "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "es": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+  },
+  {
+   "s": "right",
+   "n": "Newsmax",
+   "t": "Rep. Fallon to Newsmax: See Iran War 'Through to Victory'",
+   "es": "Rep. Fallon to Newsmax: See Iran War 'Through to Victory'",
+   "u": "https://www.newsmax.com/politics/fallon-iranwar-strikes/2027/01/01/id/1281393"
+  },
+  {
+   "s": "center",
+   "n": "Euronews",
+   "t": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+   "es": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+   "u": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+  },
+  {
+   "s": "right",
+   "n": "Daily Wire",
+   "t": "Trump Admin Details What Iran Was Plotting Before U.S. Dropped ‘Mother Of All Bombs’",
+   "es": "Trump Admin Details What Iran Was Plotting Before U.S. Dropped ‘Mother Of All Bombs’",
+   "u": "https://www.dailywire.com/news/trump-admin-details-what-iran-was-plotting-before-u-s-dropped-mother-of-all-bombs"
+  }
+ ],
+ "watch": [
+  {
+   "t": "Third Ukraine–Russia holiday truce begins",
+   "es": "Empieza la tercera tregua entre Ucrania y Rusia",
+   "on": "2027-01-06"
+  },
+  {
+   "t": "US–China trade truce expires",
+   "es": "Vence la tregua comercial entre EE. UU. y China",
+   "on": "2027-07-10"
+  }
+ ],
+ "alert": null,
+ "war": [],
+ "feedAt": "2027-01-02T02:31:59+00:00"
+}
