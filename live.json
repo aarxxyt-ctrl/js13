@@ -1,0 +1,946 @@
+{
+ "at": "2027-01-02T16:31:41+00:00",
+ "sources": {
+  "MS NOW": [
+   {
+    "t": "U.S. and Israel resume strikes on Iran, reigniting a war that had settled into a standoff",
+    "u": "https://www.ms.now/news/us-israel-resume-strikes-on-iran-trump-eisenkot",
+    "d": "2027-01-01T23:33:56+00:00"
+   },
+   {
+    "t": "Explosions heard in Tehran and other cities as U.S.-Iran tensions ratchet up",
+    "u": "https://www.ms.now/news/iranian-media-reports-explosions-in-tehran-mashhad",
+    "d": "2027-01-01T23:33:17+00:00"
+   },
+   {
+    "t": "Intelligence officials tell Congress of Cuba’s ‘rapid drone development capabilities’",
+    "u": "https://www.ms.now/news/cuba-drones-intelligence-letter-congress",
+    "d": "2027-01-01T19:27:28+00:00"
+   }
+  ],
+  "HuffPost": [
+   {
+    "t": "Trump Cites Threat Of 'Aerosolized Fentanyl' In Justifying New Iran Strikes",
+    "u": "https://www.huffpost.com/entry/ap-us-iran-us-war-chemical-weapons_n_6b388688e4b0282f1354f402",
+    "d": "2027-01-02T05:18:40+00:00"
+   },
+   {
+    "t": "A Look At The ‘Mother Of All Bombs’ That The U.S. Military Says It Used Against Iran",
+    "u": "https://www.huffpost.com/entry/iran-us-war-mother-of-all-bombs_n_6b387ea6e4b0282f1354f1d0",
+    "d": "2027-01-02T04:42:35+00:00"
+   },
+   {
+    "t": "Democrats Preparing War Powers Resolutions To Halt Trump In Iran, Cuba",
+    "u": "https://www.huffpost.com/entry/iran-us-war-congress-democrats_n_6b386745e4b0282f1354f0c4",
+    "d": "2027-01-02T03:05:56+00:00"
+   }
+  ],
+  "NBC News": [
+   {
+    "t": "Trump calls Democrats Iran’s ‘best weapon’ following criticism of new major U.S.-Israeli strikes",
+    "u": "https://www.nbcnews.com/politics/donald-trump/trump-defends-strikes-iran-democrats-opposition-war-powers-impeachment-rcna617442",
+    "d": "2027-01-02T16:17:39+00:00"
+   },
+   {
+    "t": "How much power do Democrats have to stop the war in Iran?",
+    "u": "https://www.nbcnews.com/video/how-much-power-do-democrats-have-to-stop-the-war-in-iran-276194885543",
+    "d": "2027-01-02T16:05:05+00:00"
+   },
+   {
+    "t": "Iran launches retaliatory strikes in the Middle East after the U.S. and Israel's new attack",
+    "u": "https://www.nbcnews.com/video/iran-launches-retaliatory-strikes-in-the-middle-east-after-the-u-s-and-israel-s-new-attack-276193861940",
+    "d": "2027-01-02T16:00:18+00:00"
+   }
+  ],
+  "CBS News": [
+   {
+    "t": "Trump says strikes in Iran will continue until \"total victory\"",
+    "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "d": "2027-01-02T16:24:35+00:00"
+   },
+   {
+    "t": "U.S. releases reports on Iran's \"efforts to target US officials\"",
+    "u": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+    "d": "2027-01-02T16:20:40+00:00"
+   },
+   {
+    "t": "U.S. and Israel hit Iran with new wave of strikes",
+    "u": "https://www.cbsnews.com/video/us-and-israel-hit-iran-with-new-wave-of-strikes/",
+    "d": "2027-01-02T13:57:47+00:00"
+   }
+  ],
+  "The Hill": [
+   {
+    "t": "Vance not at Iran war press conference as security precaution, Waltz suggests",
+    "u": "https://thehill.com/homenews/administration/6312891-vance-misses-iran-presser/",
+    "d": "2027-01-02T16:30:05+00:00"
+   },
+   {
+    "t": "Democrat demands Trump provide end game on Iran war after new massive strikes",
+    "u": "https://thehill.com/policy/defense/6312873-gottheimer-calls-trump-iran-strategy/",
+    "d": "2027-01-02T16:24:16+00:00"
+   },
+   {
+    "t": "Waltz makes debut in new role at Iran war press conference",
+    "u": "https://thehill.com/homenews/administration/6312862-waltz-defends-iran-strikes-debut/",
+    "d": "2027-01-02T16:08:38+00:00"
+   }
+  ],
+  "UPI": [
+   {
+    "t": "U.S., Israel launch wave of attacks against Iran; Tehran fires back",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/iran-israel-military-strikes/2821798826771/",
+    "d": "2027-01-02T01:51:04+00:00"
+   },
+   {
+    "t": "U.S. intel chiefs defend Cuba strike but don't cite imminent threat",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/intel-chiefs-defend-Cuba-strike-dont-cite-imminent-threat/7831798834529/",
+    "d": "2027-01-01T21:21:25+00:00"
+   },
+   {
+    "t": "At least 18 Palestinians killed in Israeli strikes, officials say",
+    "u": "https://www.upi.com/Top_News/World-News/2027/01/01/gaza-palestinians-air-strike-gadi-eisenkot/6741798822939/",
+    "d": "2027-01-01T17:10:25+00:00"
+   }
+  ],
+  "NewsNation": [
+   {
+    "t": "Florida Democrats walk political tightrope over Trump's Cuba strikes",
+    "u": "https://www.newsnationnow.com/us-news/southeast/florida-democrats-walk-political-tightrope-over-trumps-cuba-strikes/",
+    "d": "2027-01-02T16:30:19+00:00"
+   },
+   {
+    "t": "US says it hit more than 1,000 targets in Iran",
+    "u": "https://www.newsnationnow.com/us-news/military/iran-strikes-war-nuclear/",
+    "d": "2027-01-02T16:23:15+00:00"
+   },
+   {
+    "t": "Why did the US bomb Iran? Trump cites assassination plots, weapons",
+    "u": "https://www.newsnationnow.com/world/us-bomb-iran-trump/",
+    "d": "2027-01-02T14:14:05+00:00"
+   }
+  ],
+  "Euronews": [
+   {
+    "t": "Trump says US will fight Iran until 'total victory' despite Democratic opposition",
+    "u": "https://www.euronews.com/2027/01/02/trump-says-us-will-fight-iran-until-total-victory-despite-democratic-opposition",
+    "d": "2027-01-02T15:17:49+00:00"
+   },
+   {
+    "t": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
+    "u": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
+    "d": "2027-01-02T14:34:51+00:00"
+   },
+   {
+    "t": "What is the 'Mother of All Bombs' that US forces dropped on Iran?",
+    "u": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+    "d": "2027-01-02T13:12:51+00:00"
+   }
+  ],
+  "Fox News": [
+   {
+    "t": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+    "u": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+    "d": "2027-01-02T17:01:14+00:00"
+   },
+   {
+    "t": "Missing in Cuba, isolated in Russia, trapped in Iran: The Americans still held in hostile prisons",
+    "u": "https://www.foxnews.com/politics/missing-cuba-isolated-russia-trapped-iran-americans-held-hostile-prisons",
+    "d": "2027-01-02T16:00:18+00:00"
+   },
+   {
+    "t": "Trump accuses Dems of giving Iran its ‘single greatest weapon’ after massive new strikes",
+    "u": "https://www.foxnews.com/politics/trump-accuses-dems-giving-iran-single-greatest-weapon-massive-new-strikes",
+    "d": "2027-01-02T15:49:12+00:00"
+   }
+  ],
+  "Daily Wire": [
+   {
+    "t": "Secret U.S. Intel Reveals Iran’s Plots Against Top American Officials, Chemical Weapons Plans",
+    "u": "https://www.dailywire.com/news/secret-u-s-intel-reveals-irans-plots-against-top-american-officials-chemical-weapons-plans",
+    "d": "2027-01-02T09:46:37+00:00"
+   },
+   {
+    "t": "Ambassador Mike Huckabee Eviscerates Dems Over Iran After A Night Under Fire",
+    "u": "https://www.dailywire.com/news/ambassador-mike-huckabee-eviscerates-dems-over-iran-after-a-night-under-fire",
+    "d": "2027-01-02T09:14:02+00:00"
+   },
+   {
+    "t": "Video Shows Moment U.S. Drops ‘Mother Of All Bombs’ On Iran, Trump Admin Details Regime’s Plot",
+    "u": "https://www.dailywire.com/news/trump-admin-details-what-iran-was-plotting-before-u-s-dropped-mother-of-all-bombs",
+    "d": "2027-01-02T09:04:44+00:00"
+   }
+  ],
+  "Newsmax": [
+   {
+    "t": "Rep. Fine to Newsmax: Trump Must Finish the Job in Iran",
+    "u": "https://www.newsmax.com/politics/randy-fine-iran-israel/2027/01/01/id/1281405",
+    "d": "2027-01-02T02:19:36+00:00"
+   },
+   {
+    "t": "JD Vance Tweets Support for Troops, Not Attack on Iran",
+    "u": "https://www.newsmax.com/politics/jd-vance-donald-trump-iran/2027/01/01/id/1281401",
+    "d": "2027-01-02T01:58:15+00:00"
+   },
+   {
+    "t": "Schlapp to Newsmax: Trump Must Explain Iran Strategy",
+    "u": "https://www.newsmax.com/politics/matt-schlapp-kurt-schlichter-newsmax/2027/01/01/id/1281395",
+    "d": "2027-01-02T00:58:14+00:00"
+   }
+  ],
+  "Daily Caller": [
+   {
+    "t": "US Says It Is Suspending Shipping Protections In Strait Of Hormuz",
+    "u": "https://dailycaller.com/2027/01/02/united-states-announces-suspension-maritime-shipping-escort-protections-hormuz-strait",
+    "d": "2027-01-02T16:16:24+00:00"
+   },
+   {
+    "t": "Iranian Retaliatory Strikes Hit UAE, US Embassy In Baghdad",
+    "u": "https://dailycaller.com/2027/01/02/baghdad-embassy-explosions-uae-intercepts-iran-missiles",
+    "d": "2027-01-02T16:07:21+00:00"
+   },
+   {
+    "t": "US Drops ‘Mother Of All Bombs’ On Site Where Iran Previously Held Captured American Navy Sailors",
+    "u": "https://dailycaller.com/2027/01/02/united-states-military-drops-gbu-43-massive-ordnance-air-blast-mother-bomb-farsi-island-iran-outpost-american-sailors-held-captive",
+    "d": "2027-01-02T15:21:36+00:00"
+   }
+  ]
+ },
+ "check": null,
+ "more": {
+  "MS NOW": [
+   {
+    "t": "Planning commission reconvenes after approving plans for Trump’s D.C. renovation projects",
+    "u": "https://www.ms.now/news/capital-planning-commission-trump-lincoln-memorial-democrats",
+    "d": "2027-01-02T13:00:00+00:00"
+   },
+   {
+    "t": "Trump’s new press secretary is another performer. America deserves answers.",
+    "u": "https://www.ms.now/opinion/mike-waltz-press-secretary-unqualified",
+    "d": "2027-01-02T11:00:00+00:00"
+   },
+   {
+    "t": "Linda McMahon demanded answers from college presidents. She got clichés.",
+    "u": "https://www.ms.now/opinion/linda-mcmahon-department-education-universities",
+    "d": "2027-01-02T11:00:00+00:00"
+   },
+   {
+    "t": "A record number of Black senators is worth celebrating — but it must come with real change",
+    "u": "https://www.ms.now/opinion/seven-black-senators-colom-stratton-filibuster",
+    "d": "2027-01-02T11:00:00+00:00"
+   },
+   {
+    "t": "Trump is breaking decades of U.S. policy on Taiwan",
+    "u": "https://www.ms.now/opinion/trump-taiwan-us-china-policy-chips-xi-jinping",
+    "d": "2027-01-02T11:00:00+00:00"
+   },
+   {
+    "t": "Trump’s Iran strikes can be read several ways. This may be the most worrying.",
+    "u": "https://www.ms.now/opinion/trump-iran-strikes-biggest-questions",
+    "d": "2027-01-02T11:00:00+00:00"
+   },
+   {
+    "t": "U.S. and Israel resume strikes on Iran, reigniting a war that had settled into a standoff",
+    "u": "https://www.ms.now/news/us-israel-resume-strikes-on-iran-trump-eisenkot",
+    "d": "2027-01-01T23:33:56+00:00"
+   },
+   {
+    "t": "Explosions heard in Tehran and other cities as U.S.-Iran tensions ratchet up",
+    "u": "https://www.ms.now/news/iranian-media-reports-explosions-in-tehran-mashhad",
+    "d": "2027-01-01T23:33:17+00:00"
+   },
+   {
+    "t": "Gavin Newsom enrolls California in Trump’s school scholarship program",
+    "u": "https://www.ms.now/news/newsom-california-trump-school-scholarship-program-2028",
+    "d": "2027-01-01T19:38:50+00:00"
+   },
+   {
+    "t": "Intelligence officials tell Congress of Cuba’s ‘rapid drone development capabilities’",
+    "u": "https://www.ms.now/news/cuba-drones-intelligence-letter-congress",
+    "d": "2027-01-01T19:27:28+00:00"
+   }
+  ],
+  "HuffPost": [
+   {
+    "t": "Trump Cites Threat Of 'Aerosolized Fentanyl' In Justifying New Iran Strikes",
+    "u": "https://www.huffpost.com/entry/ap-us-iran-us-war-chemical-weapons_n_6b388688e4b0282f1354f402",
+    "d": "2027-01-02T05:18:40+00:00"
+   },
+   {
+    "t": "A Look At The ‘Mother Of All Bombs’ That The U.S. Military Says It Used Against Iran",
+    "u": "https://www.huffpost.com/entry/iran-us-war-mother-of-all-bombs_n_6b387ea6e4b0282f1354f1d0",
+    "d": "2027-01-02T04:42:35+00:00"
+   },
+   {
+    "t": "Democrats Preparing War Powers Resolutions To Halt Trump In Iran, Cuba",
+    "u": "https://www.huffpost.com/entry/iran-us-war-congress-democrats_n_6b386745e4b0282f1354f0c4",
+    "d": "2027-01-02T03:05:56+00:00"
+   },
+   {
+    "t": "Britain Attempts Smoke-Free Generation With Lifetime Cigarette Ban",
+    "u": "https://www.huffpost.com/entry/britain-attempts-smoke-free-generation-with-lifetime-cigarette-ban_n_6b3849fee4b0919c2d91cc5d",
+    "d": "2027-01-02T00:57:38+00:00"
+   },
+   {
+    "t": "Nancy Mace’s Incest Comment Gets Absolutely Brutal Backlash",
+    "u": "https://www.huffpost.com/entry/nancy-maces-incest-comment-gets-absolutely-brutal-backlash_n_6b380fefe4b0282f1354e7a7",
+    "d": "2027-01-01T22:10:28+00:00"
+   },
+   {
+    "t": "Outgoing Wisconsin Governor Commutes Sentence Of 'Making A Murderer' Subject",
+    "u": "https://www.huffpost.com/entry/making-a-murderer-subject-gets-sentence-commuted-in-wisconsinr-dassey_n_6b37fad4e4b0a1b65004196c",
+    "d": "2027-01-01T19:19:29+00:00"
+   },
+   {
+    "t": "Lauren Boebert Claims She’s ‘Probably The No. 1 Request’ For ‘Weirdo Liberal Perverts’ On Cameo",
+    "u": "https://www.huffpost.com/entry/lauren-boebert-cameo-newsmax-onlyfans_n_6b37d236e4b0282f1354e17f",
+    "d": "2027-01-01T17:59:42+00:00"
+   },
+   {
+    "t": "U.S. Intel Agencies Brief Congress But Provide No Evidence Cuba Was Planning An Imminent Drone Attack",
+    "u": "https://www.huffpost.com/entry/united-states-cuba-intel-agencies-brief-congress_n_6b37cec5e4b0a1b6500414b9",
+    "d": "2027-01-01T16:12:45+00:00"
+   },
+   {
+    "t": "Congress Just Killed Hemp. Could Gambling Be Next?",
+    "u": "https://www.huffpost.com/entry/congress-prediction-markets-sportsbetting_n_6b230083e4b040544100a3f5",
+    "d": "2027-01-01T11:00:19+00:00"
+   },
+   {
+    "t": "'It's True!': Andy Cohen Hits MAGA With Brutal Reality Check In Final Minutes Of 2026",
+    "u": "https://www.huffpost.com/entry/andy-cohen-maga-is-dead_n_6b37459fe4b0a1b65003f962",
+    "d": "2027-01-01T07:20:35+00:00"
+   },
+   {
+    "t": "From Australia To Kenya To South Korea, Crowds Ring The New Year With Fireworks And Hopes For Peace",
+    "u": "https://www.huffpost.com/entry/from-australia-to-kenya-to-south-korea-crowds-ring-the-new-year-with-fireworks-and-hopes-for-peace_n_6b37264de4b0a1b65003f5c5",
+    "d": "2027-01-01T04:18:01+00:00"
+   },
+   {
+    "t": "Trump Threatens McCarthy-Style Crackdown Amid Fierce Backlash To Cuba Attack",
+    "u": "https://www.huffpost.com/entry/trump-threatens-mccarthy-style-crackdown-amid-fierce-backlash-to-cuba-attack_n_6b36f802e4b0871b5abf6d50",
+    "d": "2027-01-01T01:09:19+00:00"
+   }
+  ],
+  "NBC News": [
+   {
+    "t": "Trump calls Democrats Iran’s ‘best weapon’ following criticism of new major U.S.-Israeli strikes",
+    "u": "https://www.nbcnews.com/politics/donald-trump/trump-defends-strikes-iran-democrats-opposition-war-powers-impeachment-rcna617442",
+    "d": "2027-01-02T16:17:39+00:00"
+   },
+   {
+    "t": "How much power do Democrats have to stop the war in Iran?",
+    "u": "https://www.nbcnews.com/video/how-much-power-do-democrats-have-to-stop-the-war-in-iran-276194885543",
+    "d": "2027-01-02T16:05:05+00:00"
+   },
+   {
+    "t": "Iran launches retaliatory strikes in the Middle East after the U.S. and Israel's new attack",
+    "u": "https://www.nbcnews.com/video/iran-launches-retaliatory-strikes-in-the-middle-east-after-the-u-s-and-israel-s-new-attack-276193861940",
+    "d": "2027-01-02T16:00:18+00:00"
+   },
+   {
+    "t": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+    "u": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
+    "d": "2027-01-02T04:00:43+00:00"
+   },
+   {
+    "t": "California Supreme Court rejects Newsom’s death row commutations",
+    "u": "https://www.nbcnews.com/nightly-news/video/california-supreme-court-rejects-newsom-s-death-row-commutations-276183621984",
+    "d": "2027-01-02T00:57:06+00:00"
+   },
+   {
+    "t": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
+    "u": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
+    "d": "2027-01-02T00:36:35+00:00"
+   },
+   {
+    "t": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+    "u": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+    "d": "2027-01-01T23:35:16+00:00"
+   },
+   {
+    "t": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+    "u": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+    "d": "2027-01-01T21:27:18+00:00"
+   },
+   {
+    "t": "Trump officials say China, possibly Russia are helping Cuba with drones",
+    "u": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+    "d": "2027-01-01T15:31:51+00:00"
+   },
+   {
+    "t": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+    "u": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+    "d": "2027-01-01T12:52:29+00:00"
+   },
+   {
+    "t": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
+    "u": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656",
+    "d": "2027-01-01T00:42:49+00:00"
+   },
+   {
+    "t": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+    "u": "https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920",
+    "d": "2027-01-01T00:11:45+00:00"
+   }
+  ],
+  "CBS News": [
+   {
+    "t": "Trump says strikes in Iran will continue until \"total victory\"",
+    "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "d": "2027-01-02T16:24:35+00:00"
+   },
+   {
+    "t": "U.S. releases reports on Iran's \"efforts to target US officials\"",
+    "u": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+    "d": "2027-01-02T16:20:40+00:00"
+   },
+   {
+    "t": "U.S. and Israel hit Iran with new wave of strikes",
+    "u": "https://www.cbsnews.com/video/us-and-israel-hit-iran-with-new-wave-of-strikes/",
+    "d": "2027-01-02T13:57:47+00:00"
+   },
+   {
+    "t": "Mike Johnson says he thinks history will be kind to Trump",
+    "u": "https://www.cbsnews.com/news/mike-johnson-house-speaker-interview-trump-republican-future/",
+    "d": "2027-01-02T12:58:37+00:00"
+   },
+   {
+    "t": "1/1: CBS Evening News",
+    "u": "https://www.cbsnews.com/video/010127-cbs-evening-news/",
+    "d": "2027-01-01T23:30:00+00:00"
+   },
+   {
+    "t": "China vows to retaliate after U.S. bans Chinese cars until 2042",
+    "u": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+    "d": "2027-01-01T22:01:18+00:00"
+   },
+   {
+    "t": "Cuba says drones at military site bombed by U.S. were defensive",
+    "u": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+    "d": "2027-01-01T18:11:32+00:00"
+   },
+   {
+    "t": "U.S. intel officials reveal details about Cuba drone program",
+    "u": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
+    "d": "2027-01-01T17:47:27+00:00"
+   },
+   {
+    "t": "Mourners mark 1 year since deadly Swiss nightclub fire killed 41 people",
+    "u": "https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
+    "d": "2027-01-01T17:22:30+00:00"
+   },
+   {
+    "t": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+    "u": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+    "d": "2027-01-01T16:45:03+00:00"
+   },
+   {
+    "t": "Pope in New Year's message condemns recent slaughter of Christians",
+    "u": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
+    "d": "2027-01-01T14:07:00+00:00"
+   },
+   {
+    "t": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+    "u": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+    "d": "2027-01-01T13:59:28+00:00"
+   }
+  ],
+  "The Hill": [
+   {
+    "t": "Vance not at Iran war press conference as security precaution, Waltz suggests",
+    "u": "https://thehill.com/homenews/administration/6312891-vance-misses-iran-presser/",
+    "d": "2027-01-02T16:30:05+00:00"
+   },
+   {
+    "t": "Democrat demands Trump provide end game on Iran war after new massive strikes",
+    "u": "https://thehill.com/policy/defense/6312873-gottheimer-calls-trump-iran-strategy/",
+    "d": "2027-01-02T16:24:16+00:00"
+   },
+   {
+    "t": "Waltz makes debut in new role at Iran war press conference",
+    "u": "https://thehill.com/homenews/administration/6312862-waltz-defends-iran-strikes-debut/",
+    "d": "2027-01-02T16:08:38+00:00"
+   },
+   {
+    "t": "Trump claims 'new threat' of weaponized fentanyl from Iran",
+    "u": "https://thehill.com/policy/defense/6312874-trump-justifies-iran-strikes-fentanyl/",
+    "d": "2027-01-02T16:07:54+00:00"
+   },
+   {
+    "t": "Corrections is a mirror of our choices — and our budgets",
+    "u": "https://thehill.com/opinion/criminal-justice/6310902-improving-corrections-systems/",
+    "d": "2027-01-02T16:00:00+00:00"
+   },
+   {
+    "t": "Rubio attacks Iran war critics as Vance notably absent",
+    "u": "https://thehill.com/policy/defense/6312843-rubio-defends-iran-strikes/",
+    "d": "2027-01-02T15:57:56+00:00"
+   },
+   {
+    "t": "What world leaders are saying about the US's newest attack on Iran",
+    "u": "https://thehill.com/policy/international/6312829-what-world-leaders-are-saying-about-the-uss-newest-attack-on-iran/",
+    "d": "2027-01-02T15:56:24+00:00"
+   },
+   {
+    "t": "Live updates: Trump defends strikes, blames Democrats for Iran's ability to fight",
+    "u": "https://thehill.com/homenews/administration/6312494-live-updates-trump-iran-strikes-new-congress/",
+    "d": "2027-01-02T15:30:00+00:00"
+   },
+   {
+    "t": "Trump responds to Democrats' calls for impeachment",
+    "u": "https://thehill.com/homenews/administration/6312781-trump-responds-impeachment-iran/",
+    "d": "2027-01-02T15:00:57+00:00"
+   },
+   {
+    "t": "New York's Phoenix and the left's self-combustion over Harry Potter",
+    "u": "https://thehill.com/opinion/campaign/6310265-new-yorks-phoenix-and-the-lefts-self-combustion-over-harry-potter/",
+    "d": "2027-01-02T15:00:00+00:00"
+   },
+   {
+    "t": "Iranian president promises 'crushing response' to US strikes",
+    "u": "https://thehill.com/policy/defense/6312755-iran-promises-crushing-response/",
+    "d": "2027-01-02T14:55:47+00:00"
+   },
+   {
+    "t": "Watch Live: Trump holds press conference on Iran strikes",
+    "u": "https://thehill.com/homenews/administration/6312723-watch-live-trump-holds-press-conference-on-iran-strikes/",
+    "d": "2027-01-02T14:05:34+00:00"
+   }
+  ],
+  "UPI": [
+   {
+    "t": "Bing Crosby's 'Ultimate Christmas' tops U.S. album chart",
+    "u": "https://www.upi.com/Entertainment_News/Music/2027/01/02/bing-crosby-ultimate-christmas-tops-album-chart/1881798902490/",
+    "d": "2027-01-02T15:43:11+00:00"
+   },
+   {
+    "t": "On This Day, Jan. 2: Timothy Pickering is first U.S. senator to be censured",
+    "u": "https://www.upi.com/Top_News/2027/01/02/On-This-Day-Timothy-Pickering-is-first-US-senator-to-be-censured/2771798825291/",
+    "d": "2027-01-02T08:00:06+00:00"
+   },
+   {
+    "t": "Famous birthdays for Jan. 2: Tia Carrere, Ruth Gemmell",
+    "u": "https://www.upi.com/Entertainment_News/2027/01/02/Famous-birthdays-for-Jan-2-Tia-Carrere-Ruth-Gemmell/1141798825299/",
+    "d": "2027-01-02T08:00:06+00:00"
+   },
+   {
+    "t": "U.S., Israel launch wave of attacks against Iran; Tehran fires back",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/iran-israel-military-strikes/2821798826771/",
+    "d": "2027-01-02T01:51:04+00:00"
+   },
+   {
+    "t": "L.A. area inundated by heavy rains, flash flooding and tornadoes",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/LA-area-inundated-heavy-rains-flash-flooding-tornadoes/8681798841985/",
+    "d": "2027-01-01T23:17:32+00:00"
+   },
+   {
+    "t": "Federal commission advances Trump's Lincoln Memorial promenade plan",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/dc-trump-lincoln-memorial-promenade/3101798843573/",
+    "d": "2027-01-01T22:55:19+00:00"
+   },
+   {
+    "t": "8 hurt in NYC truck explosion likely caused by propane tank",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/8-hurt-when-truck-explodes-NYC-likely-caused-propane-tank/6311798839141/",
+    "d": "2027-01-01T21:58:57+00:00"
+   },
+   {
+    "t": "U.S. intel chiefs defend Cuba strike but don't cite imminent threat",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/intel-chiefs-defend-Cuba-strike-dont-cite-imminent-threat/7831798834529/",
+    "d": "2027-01-01T21:21:25+00:00"
+   },
+   {
+    "t": "Rose Bowl game delayed to Saturday due to heaving rains, flooding",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/california-texas-wake-forest-rose-bowl-postponed-pasadena/4501798836386/",
+    "d": "2027-01-01T21:15:52+00:00"
+   },
+   {
+    "t": "Storm Eric pummels France, Britain with heavy rains, snow, winds",
+    "u": "https://www.upi.com/Top_News/World-News/2027/01/01/france-Storm-Eric-pummels-heavy-rains-snow-winds/6891798831074/",
+    "d": "2027-01-01T20:03:38+00:00"
+   },
+   {
+    "t": "California Supreme Court rejects Newsom's bid to clear death row",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/california-death-row-gavin-newsom/1331798832316/",
+    "d": "2027-01-01T19:51:08+00:00"
+   },
+   {
+    "t": "New Year's celebration gunfire in Houston injures 6, including 2 kids",
+    "u": "https://www.upi.com/Top_News/US/2027/01/01/New-Years-celebration-gunfire-Houston-injure-6-including-2-kids/8421798828085/",
+    "d": "2027-01-01T19:10:34+00:00"
+   }
+  ],
+  "NewsNation": [
+   {
+    "t": "Florida Democrats walk political tightrope over Trump's Cuba strikes",
+    "u": "https://www.newsnationnow.com/us-news/southeast/florida-democrats-walk-political-tightrope-over-trumps-cuba-strikes/",
+    "d": "2027-01-02T16:30:19+00:00"
+   },
+   {
+    "t": "US says it hit more than 1,000 targets in Iran",
+    "u": "https://www.newsnationnow.com/us-news/military/iran-strikes-war-nuclear/",
+    "d": "2027-01-02T16:23:15+00:00"
+   },
+   {
+    "t": "Why did the US bomb Iran? Trump cites assassination plots, weapons",
+    "u": "https://www.newsnationnow.com/world/us-bomb-iran-trump/",
+    "d": "2027-01-02T14:14:05+00:00"
+   },
+   {
+    "t": "White House releases intelligence on alleged Iranian plots to kill Trump",
+    "u": "https://www.newsnationnow.com/politics/white-house-intelligence-threats-trump-iran/",
+    "d": "2027-01-02T13:20:02+00:00"
+   },
+   {
+    "t": "Kashmir avalanches death toll rises to 72, several still missing",
+    "u": "https://www.newsnationnow.com/world/ap-kashmir-avalanches-death-toll-rises-to-72-several-still-missing/",
+    "d": "2027-01-02T12:40:15+00:00"
+   },
+   {
+    "t": "What is the 'mother of all bombs?'",
+    "u": "https://www.newsnationnow.com/us-news/military/what-is-mother-of-all-bombs/",
+    "d": "2027-01-02T12:01:14+00:00"
+   },
+   {
+    "t": "US embassies in Saudi Arabia and Iraq attacked",
+    "u": "https://www.newsnationnow.com/world/us-embassy-saudi-arabia-iraq-attacked/",
+    "d": "2027-01-02T09:42:44+00:00"
+   },
+   {
+    "t": "US spy agencies: Iran may have hit Israel with bioweapons within weeks",
+    "u": "https://www.newsnationnow.com/politics/iran-plot-attack-telaviv-chemical-weapons/",
+    "d": "2027-01-02T04:28:43+00:00"
+   },
+   {
+    "t": "US, Israeli strikes on Iran will last 'several days': Newton",
+    "u": "https://www.newsnationnow.com/us-news/us-israeli-strikes-iran-several-days-newton/",
+    "d": "2027-01-02T03:04:05+00:00"
+   },
+   {
+    "t": "Live updates: Trump says US military will continue until Iran's war machine is destroyed",
+    "u": "https://www.newsnationnow.com/politics/live-updates-mother-of-all-bombs-used-in-new-iran-strikes/",
+    "d": "2027-01-02T02:53:42+00:00"
+   },
+   {
+    "t": "Pope Leo XIV speaks out after Christian beheadings in Mozambique",
+    "u": "https://www.newsnationnow.com/us-news/pope-leo-xivchristian-beheadings-mozambique/",
+    "d": "2027-01-02T02:47:37+00:00"
+   },
+   {
+    "t": "Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes",
+    "u": "https://www.newsnationnow.com/politics/jeffries-schumer-vow-to-end-reckless-war-after-renewed-iran-strikes/",
+    "d": "2027-01-02T02:11:34+00:00"
+   }
+  ],
+  "Euronews": [
+   {
+    "t": "Trump says US will fight Iran until 'total victory' despite Democratic opposition",
+    "u": "https://www.euronews.com/2027/01/02/trump-says-us-will-fight-iran-until-total-victory-despite-democratic-opposition",
+    "d": "2027-01-02T15:17:49+00:00"
+   },
+   {
+    "t": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
+    "u": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
+    "d": "2027-01-02T14:34:51+00:00"
+   },
+   {
+    "t": "What is the 'Mother of All Bombs' that US forces dropped on Iran?",
+    "u": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+    "d": "2027-01-02T13:12:51+00:00"
+   },
+   {
+    "t": "Trump says US will keep fighting Iran until “total victory,” as Iran war widens",
+    "u": "https://www.euronews.com/2027/01/02/tehran-vows-crushing-response-as-us-and-israel-relaunch-war-now-engulfing-the-region",
+    "d": "2027-01-02T12:07:58+00:00"
+   },
+   {
+    "t": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
+    "u": "https://www.euronews.com/video/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites",
+    "d": "2027-01-02T12:01:26+00:00"
+   },
+   {
+    "t": "'Glad to be walking': California man survives tornado that hit his trailer",
+    "u": "https://www.euronews.com/2027/01/02/glad-to-be-walking-california-man-survives-tornado-that-hit-his-trailer",
+    "d": "2027-01-02T12:00:15+00:00"
+   },
+   {
+    "t": "Middle East flight cancellations and airspace closures: What travellers need to know",
+    "u": "https://www.euronews.com/2027/01/02/middle-east-airspace-closures-and-flight-cancellations-what-travellers-need-to-know",
+    "d": "2027-01-02T11:58:21+00:00"
+   },
+   {
+    "t": "Iran reels from deadly US-Israeli strikes as death toll rises to at least 58",
+    "u": "https://www.euronews.com/video/2027/01/02/iran-reels-from-deadly-us-israeli-strikes-as-death-toll-rises-to-at-least-58",
+    "d": "2027-01-02T11:43:32+00:00"
+   },
+   {
+    "t": "US releases footage of 'mother of all bombs' strike on Iranian island",
+    "u": "https://www.euronews.com/2027/01/02/us-releases-footage-of-mother-of-all-bombs-strike-on-iranian-island",
+    "d": "2027-01-02T11:22:35+00:00"
+   },
+   {
+    "t": "Latest news bulletin | January 2nd, 2027 – Midday",
+    "u": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-midday",
+    "d": "2027-01-02T11:00:15+00:00"
+   },
+   {
+    "t": "Cuba calls drones targeted in US strikes 'purely defensive'",
+    "u": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive",
+    "d": "2027-01-02T09:50:02+00:00"
+   },
+   {
+    "t": "31 killed in Colombian military strike on drug-trafficking group",
+    "u": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+    "d": "2027-01-02T07:02:46+00:00"
+   }
+  ],
+  "Fox News": [
+   {
+    "t": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+    "u": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+    "d": "2027-01-02T17:01:14+00:00"
+   },
+   {
+    "t": "Missing in Cuba, isolated in Russia, trapped in Iran: The Americans still held in hostile prisons",
+    "u": "https://www.foxnews.com/politics/missing-cuba-isolated-russia-trapped-iran-americans-held-hostile-prisons",
+    "d": "2027-01-02T16:00:18+00:00"
+   },
+   {
+    "t": "Trump accuses Dems of giving Iran its ‘single greatest weapon’ after massive new strikes",
+    "u": "https://www.foxnews.com/politics/trump-accuses-dems-giving-iran-single-greatest-weapon-massive-new-strikes",
+    "d": "2027-01-02T15:49:12+00:00"
+   },
+   {
+    "t": "READ IT: White House declassifies documents detailing Iran's alleged global terror plots",
+    "u": "https://www.foxnews.com/politics/white-house-declassifies-documents-detailing-irans-alleged-global-terror-plots",
+    "d": "2027-01-02T14:02:25+00:00"
+   },
+   {
+    "t": "Rescuers brave freezing cold in third day of searching after Kashmir avalanches kill 72",
+    "u": "https://www.foxnews.com/world/rescuers-brave-freezing-cold-third-day-searching-after-kashmir-avalanches-kill-72",
+    "d": "2027-01-02T13:17:12+00:00"
+   },
+   {
+    "t": "Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never said this publicly’",
+    "u": "https://www.foxnews.com/politics/outgoing-lawmaker-upended-gop-stronghold-reveals-red-state-got-right-never-said-publicly",
+    "d": "2027-01-02T11:00:06+00:00"
+   },
+   {
+    "t": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "u": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+    "d": "2027-01-02T04:16:13+00:00"
+   },
+   {
+    "t": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+    "u": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+    "d": "2027-01-02T03:29:27+00:00"
+   },
+   {
+    "t": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+    "u": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+    "d": "2027-01-02T03:00:56+00:00"
+   },
+   {
+    "t": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+    "u": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+    "d": "2027-01-02T02:54:48+00:00"
+   },
+   {
+    "t": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+    "u": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+    "d": "2027-01-02T01:26:32+00:00"
+   },
+   {
+    "t": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+    "u": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+    "d": "2027-01-02T01:11:40+00:00"
+   }
+  ],
+  "Daily Wire": [
+   {
+    "t": "Secret U.S. Intel Reveals Iran’s Plots Against Top American Officials, Chemical Weapons Plans",
+    "u": "https://www.dailywire.com/news/secret-u-s-intel-reveals-irans-plots-against-top-american-officials-chemical-weapons-plans",
+    "d": "2027-01-02T09:46:37+00:00"
+   },
+   {
+    "t": "Ambassador Mike Huckabee Eviscerates Dems Over Iran After A Night Under Fire",
+    "u": "https://www.dailywire.com/news/ambassador-mike-huckabee-eviscerates-dems-over-iran-after-a-night-under-fire",
+    "d": "2027-01-02T09:14:02+00:00"
+   },
+   {
+    "t": "Video Shows Moment U.S. Drops ‘Mother Of All Bombs’ On Iran, Trump Admin Details Regime’s Plot",
+    "u": "https://www.dailywire.com/news/trump-admin-details-what-iran-was-plotting-before-u-s-dropped-mother-of-all-bombs",
+    "d": "2027-01-02T09:04:44+00:00"
+   },
+   {
+    "t": "Trump Defines Vision For Victory In Iran, Says Operations Will Continue",
+    "u": "https://www.dailywire.com/news/watch-live-trump-hegseth-address-americans-after-u-s-drops-mother-of-all-bombs-on-iran",
+    "d": "2027-01-02T09:01:57+00:00"
+   },
+   {
+    "t": "Best Of 2026: Reality Vs. Political Narrative: Daily Wire Goes To The Front Lines Of ICE At Airports",
+    "u": "https://www.dailywire.com/news/best-of-2026-reality-vs-political-narrative-daily-wire-goes-to-the-front-lines-of-ice-at-airports",
+    "d": "2027-01-02T09:00:44+00:00"
+   },
+   {
+    "t": "Please, Boomers, Stop Trying To Be Cool",
+    "u": "https://www.dailywire.com/news/please-boomers-stop-trying-to-be-cool",
+    "d": "2027-01-02T06:00:47+00:00"
+   },
+   {
+    "t": "Weekend Plans With Harris Faulkner, The Faith-Driven Host Who Loves Hallmark Movies",
+    "u": "https://www.dailywire.com/news/weekend-plans-with-harris-faulkner-the-faith-driven-host-who-loves-hallmark-movies",
+    "d": "2027-01-02T05:00:58+00:00"
+   },
+   {
+    "t": "Best Of 2026: Here Lie The Groypers",
+    "u": "https://www.dailywire.com/news/best-of-2026-here-lie-the-groypers",
+    "d": "2027-01-02T05:00:57+00:00"
+   },
+   {
+    "t": "Best Of 2026: To Catch A Fraudster: Watch Us Bust A Refugee Medicaid Scammer Red-Handed",
+    "u": "https://www.dailywire.com/news/best-of-2026-to-catch-a-fraudster-watch-us-bust-a-refugee-medicaid-scammer-red-handed",
+    "d": "2027-01-02T05:00:46+00:00"
+   },
+   {
+    "t": "The Death Of The Review: How Partisanship Broke Pop Culture Criticism",
+    "u": "https://www.dailywire.com/news/the-death-of-the-review-how-partisanship-broke-pop-culture-criticism",
+    "d": "2027-01-02T05:00:08+00:00"
+   },
+   {
+    "t": "How Washington Turned The Tide At Trenton",
+    "u": "https://www.dailywire.com/news/how-washington-turned-the-tide-at-trenton",
+    "d": "2027-01-02T04:00:14+00:00"
+   },
+   {
+    "t": "U.S., Israel Launch Major New Strikes Against Iran",
+    "u": "https://www.dailywire.com/news/breaking-u-s-israel-launch-major-new-strikes-against-iran",
+    "d": "2027-01-01T17:16:47+00:00"
+   }
+  ],
+  "Newsmax": [
+   {
+    "t": "Rep. Fine to Newsmax: Trump Must Finish the Job in Iran",
+    "u": "https://www.newsmax.com/politics/randy-fine-iran-israel/2027/01/01/id/1281405",
+    "d": "2027-01-02T02:19:36+00:00"
+   },
+   {
+    "t": "JD Vance Tweets Support for Troops, Not Attack on Iran",
+    "u": "https://www.newsmax.com/politics/jd-vance-donald-trump-iran/2027/01/01/id/1281401",
+    "d": "2027-01-02T01:58:15+00:00"
+   },
+   {
+    "t": "Schlapp to Newsmax: Trump Must Explain Iran Strategy",
+    "u": "https://www.newsmax.com/politics/matt-schlapp-kurt-schlichter-newsmax/2027/01/01/id/1281395",
+    "d": "2027-01-02T00:58:14+00:00"
+   },
+   {
+    "t": "Rep. Fallon to Newsmax: See Iran War 'Through to Victory'",
+    "u": "https://www.newsmax.com/politics/fallon-iranwar-strikes/2027/01/01/id/1281393",
+    "d": "2027-01-02T00:35:50+00:00"
+   },
+   {
+    "t": "RFK Jr. Courts Democrats as Oversight Looms",
+    "u": "https://www.newsmax.com/politics/robert-f-kennedy-jr-maha-democrats/2027/01/01/id/1281392",
+    "d": "2027-01-02T00:29:24+00:00"
+   },
+   {
+    "t": "Former Rep. Martin Frost Was the Complete Politician",
+    "u": "https://www.newsmax.com/politics/frost-texas-complete/2027/01/01/id/1281391",
+    "d": "2027-01-02T00:25:43+00:00"
+   },
+   {
+    "t": "Rep. Khanna: Trump Impeachment Articles Coming Sunday",
+    "u": "https://www.newsmax.com/politics/khanna-trump-impeachment/2027/01/01/id/1281386",
+    "d": "2027-01-01T23:31:23+00:00"
+   },
+   {
+    "t": "Report: DOJ Eyes Florida for Anti-Communist Probe",
+    "u": "https://www.newsmax.com/politics/doj-cuba-florida/2027/01/01/id/1281383",
+    "d": "2027-01-01T23:01:07+00:00"
+   },
+   {
+    "t": "Ed Martin to Newsmax: Communist Law Is About Nation's Survival",
+    "u": "https://www.newsmax.com/politics/martin-communist-law/2027/01/01/id/1281381",
+    "d": "2027-01-01T22:32:37+00:00"
+   },
+   {
+    "t": "Rep. Andy Harris to Newsmax: Newsom Right on School Choice",
+    "u": "https://www.newsmax.com/politics/andy-harris-school-choice-california/2027/01/01/id/1281380",
+    "d": "2027-01-01T22:14:04+00:00"
+   },
+   {
+    "t": "Morriss to Newsmax: DSA Poses Constitutional Threat",
+    "u": "https://www.newsmax.com/politics/trey-morriss-dsa-cuba/2027/01/01/id/1281373",
+    "d": "2027-01-01T20:47:55+00:00"
+   },
+   {
+    "t": "Supreme Court Weighs Gun Bans, Deportations, Voting",
+    "u": "https://www.newsmax.com/politics/supreme-court-ar-15-second-amendment/2027/01/01/id/1281371",
+    "d": "2027-01-01T20:24:05+00:00"
+   }
+  ],
+  "Daily Caller": [
+   {
+    "t": "US Says It Is Suspending Shipping Protections In Strait Of Hormuz",
+    "u": "https://dailycaller.com/2027/01/02/united-states-announces-suspension-maritime-shipping-escort-protections-hormuz-strait",
+    "d": "2027-01-02T16:16:24+00:00"
+   },
+   {
+    "t": "Iranian Retaliatory Strikes Hit UAE, US Embassy In Baghdad",
+    "u": "https://dailycaller.com/2027/01/02/baghdad-embassy-explosions-uae-intercepts-iran-missiles",
+    "d": "2027-01-02T16:07:21+00:00"
+   },
+   {
+    "t": "US Drops ‘Mother Of All Bombs’ On Site Where Iran Previously Held Captured American Navy Sailors",
+    "u": "https://dailycaller.com/2027/01/02/united-states-military-drops-gbu-43-massive-ordnance-air-blast-mother-bomb-farsi-island-iran-outpost-american-sailors-held-captive",
+    "d": "2027-01-02T15:21:36+00:00"
+   },
+   {
+    "t": "2026 Was Brutal Year For Fast-Food, Mom And Pop Restaurant Bankruptcies. Will 2027 Be Worse?",
+    "u": "https://dailycaller.com/2027/01/02/a-bankrupt-franchisee-planned-to-close-10-kfcs-by-christmas-eve-kfc-agreed-to-cover-januarys-rent-to-give-the-restaurants-time-to-find-buyers",
+    "d": "2027-01-02T15:03:42+00:00"
+   },
+   {
+    "t": "Young Men Ditching Bar Scene At Levels Unheard Of In Prior Generations",
+    "u": "https://dailycaller.com/2027/01/02/no-bars-drinking-dates-or-sex-for-american-men",
+    "d": "2027-01-02T14:05:23+00:00"
+   },
+   {
+    "t": "Khanna Calls For Trump Impeachment After Renewed Strikes On Iran",
+    "u": "https://dailycaller.com/2027/01/01/ro-khanna-calls-for-trump-impeachment-after-renewed-strikes-on-iran",
+    "d": "2027-01-02T02:28:36+00:00"
+   },
+   {
+    "t": "US, Israel Resume Major Strikes Against Iran",
+    "u": "https://dailycaller.com/2027/01/01/us-israel-renew-strikes-iran-operation-true-alliance-mojtaba-khamenei-targeted",
+    "d": "2027-01-02T00:22:29+00:00"
+   },
+   {
+    "t": "Disney Kicks Off 2027 With ‘Star Wars: Ahsoka’ Trailer, Release Date Revealed",
+    "u": "https://dailycaller.com/2027/01/01/disney-trailer-star-wars-ahsoka-disney-lucasfilm",
+    "d": "2027-01-01T20:40:42+00:00"
+   },
+   {
+    "t": "Nancy Mace Says She Won’t Repay $11,000 In Reimbursements To Congress, Despite Ethics Report",
+    "u": "https://dailycaller.com/2027/01/01/nancy-mace-house-ethics-congress-reimbursement",
+    "d": "2027-01-01T19:04:52+00:00"
+   },
+   {
+    "t": "UK Lives Up To Nanny State Stereotype With Landmark Generational Ban",
+    "u": "https://dailycaller.com/2027/01/01/united-kingdom-cigarettes-smoking-ban-generational-national-health-service",
+    "d": "2027-01-01T18:42:17+00:00"
+   },
+   {
+    "t": "Congress Accuses US Hospital Of Signing Deals To Sell Organs To Foreign Nationals",
+    "u": "https://dailycaller.com/2027/01/01/congress-accuses-montefiore-medical-center-signing-deals-organs-transplant-united-arab-emirates-saudi-arabia-committee-on-ways-and-means-report",
+    "d": "2027-01-01T18:38:07+00:00"
+   },
+   {
+    "t": "Guyana Now Sells America More Oil Than Saudi Arabia",
+    "u": "https://dailycaller.com/2027/01/01/guyana-oil-imports-saudi-arabia-exxonmobil-crude-chris-wright",
+    "d": "2027-01-01T17:52:45+00:00"
+   }
+  ]
+ }
+}
